@@ -530,6 +530,120 @@
    "id": "f35",
    "q": "Que comparação os apresentadores do Petit Invest 139 fazem entre a possível crise da IA e 2008?",
    "t": "f"
+  },
+  {
+   "ans": "C",
+   "ctx": "Tribunal do Mar rejeita, por 18 a 3, pedido argentino para barrar o petróleo de Sea Lion, nas Malvinas",
+   "exp": "O ITLOS está previsto no Anexo VI da CNUDM (Montego Bay, 1982) e funciona em Hamburgo desde 1996. A Argentina e o Reino Unido são partes da Convenção.",
+   "id": "c36",
+   "s": "O Tribunal Internacional do Direito do Mar, sediado em Hamburgo, foi criado pela Convenção das Nações Unidas sobre o Direito do Mar, de 1982.",
+   "t": "c"
+  },
+  {
+   "a": "Rejeitou o pedido por 18 a 3: a questão de fundo é territorial, e um tribunal do mar não é o foro para decidir soberania.",
+   "exp": "A decisão é preliminar, e o mérito pode ir a arbitragem em 2027. Milei anunciou sanções a cinco envolvidos.",
+   "id": "f36",
+   "q": "O que decidiu o ITLOS sobre o pedido argentino contra o projeto Sea Lion, nas Malvinas?",
+   "t": "f"
+  },
+  {
+   "ans": "C",
+   "ctx": "Zelensky aceita cessar-fogo na linha de contato, mas rejeita acordo mediado pelos EUA que 'faz a Ucrânia pagar pela guerra'",
+   "exp": "A Resolução 68/262 (março de 2014) afirmou a integridade territorial da Ucrânia e disse que o referendo não tinha validade. Por ser da AGNU, ela não vincula os Estados.",
+   "id": "c37",
+   "s": "Em 2014, a Assembleia Geral da ONU aprovou resolução afirmando a integridade territorial da Ucrânia e declarando sem validade o referendo na Crimeia.",
+   "t": "c"
+  },
+  {
+   "a": "Aceita parar na atual linha de contato, mas não reconhece formalmente as anexações russas (cerca de 19% do território).",
+   "exp": "Pede mais sanções contra Moscou e diz que trabalhará direto com o novo Congresso dos EUA, de maioria democrata, a partir de 3/1.",
+   "id": "f37",
+   "q": "Qual a posição de Zelensky sobre um cessar-fogo, segundo a entrevista de 29/11?",
+   "t": "f"
+  },
+  {
+   "ans": "C",
+   "ctx": "Partido de Lai dobra prefeituras nas eleições locais de Taiwan, e Pequim responde que nada muda o rumo da 'reunificação'",
+   "exp": "A Resolução 2758 transferiu o assento da China, inclusive o permanente no Conselho de Segurança, da República da China (Taiwan) para a RPC. O Brasil reconheceu a RPC em 1974, no governo Geisel.",
+   "id": "c38",
+   "s": "Pela Resolução 2758, de 1971, a Assembleia Geral da ONU reconheceu os representantes da República Popular da China como os únicos representantes legítimos da China nas Nações Unidas.",
+   "t": "c"
+  },
+  {
+   "a": "Venceu 10 das 22 prefeituras e condados, o dobro de 2022, e retomou Taichung; o KMT manteve Taipei.",
+   "exp": "Pequim disse que nada muda o rumo da 'reunificação'. Taipei pediu diálogo com o governo eleito.",
+   "id": "f38",
+   "q": "Como foi o PDP de Lai nas eleições locais de Taiwan de 28/11?",
+   "t": "f"
+  },
+  {
+   "ans": "E",
+   "ctx": "Acnur pede US$ 7,1 bilhões para 2027 depois de arrecadar só US$ 2,9 bilhões dos US$ 8,5 bilhões pedidos para 2026",
+   "exp": "Só uma parcela mínima vem do orçamento regular; quase todo o dinheiro do Acnur vem de contribuições voluntárias de Estados, da UE e de doadores privados. Por isso a arrecadação de 2026 ficou em US$ 2,9 bilhões dos 8,5 bilhões pedidos.",
+   "id": "c39",
+   "s": "O Acnur é financiado majoritariamente pelo orçamento regular da ONU, o que o protege das oscilações nas doações dos Estados.",
+   "t": "c"
+  },
+  {
+   "a": "Pede US$ 7,1 bilhões; do apelo de US$ 8,5 bilhões de 2026, recebeu só US$ 2,9 bilhões.",
+   "exp": "A Conferência Anual de Compromissos começa em 1º/12, em Genebra.",
+   "id": "f39",
+   "q": "Quanto o Acnur pede para 2027 e quanto arrecadou em 2026?",
+   "t": "f"
+  },
+  {
+   "ans": "C",
+   "ctx": "FAO e PMA apontam 16 focos críticos de fome até maio de 2027, agravados pelo El Niño, e citam riscos para o Brasil",
+   "exp": "É o padrão clássico do El Niño no Brasil. A La Niña, resfriamento do Pacífico equatorial, tende a produzir o efeito inverso, com seca no Sul.",
+   "id": "c40",
+   "s": "O El Niño corresponde ao aquecimento anormal das águas superficiais do Pacífico equatorial e costuma associar-se, no Brasil, a secas no Norte e no Nordeste e a chuvas acima da média no Sul.",
+   "t": "c"
+  },
+  {
+   "a": "16, três a mais que em junho, com o El Niño agravando a seca na África Austral.",
+   "exp": "Sudão, Sudão do Sul, norte da Nigéria, Somália e Iêmen são os casos mais graves; Moçambique tem 1,8 milhão em risco agudo.",
+   "id": "f40",
+   "q": "Quantos focos críticos de fome o relatório FAO–PMA de novembro aponta?",
+   "t": "f"
+  },
+  {
+   "ans": 0,
+   "exp": "A UNFCCC nunca aprovou regras de votação, e por isso as COPs decidem por consenso. Petroestados vetaram a menção aos combustíveis fósseis. Edital 13.4.",
+   "id": "m1",
+   "opts": [
+    "As decisões das COPs são tomadas por consenso, e poucos países podem bloquear o texto",
+    "Faltou a maioria de dois terços exigida pelo Acordo de Paris",
+    "O Conselho de Segurança vetou o texto final",
+    "Cada decisão precisa ser ratificada antes pelos parlamentos nacionais"
+   ],
+   "q": "A COP31 terminou em 22/11 sem decisão final. Qual regra da UNFCCC explica esse desfecho?",
+   "t": "m"
+  },
+  {
+   "ans": 0,
+   "exp": "Pelo art. 6.1 do ESC, o painel só pode ser bloqueado no primeiro pedido; no segundo, só um consenso contrário o impede. Edital 13.8.",
+   "id": "m2",
+   "opts": [
+    "O painel é estabelecido, salvo consenso contrário (consenso negativo)",
+    "Os EUA podem bloqueá-lo indefinidamente",
+    "O painel depende do aval do Órgão de Apelação",
+    "O Conselho Geral decide por maioria simples"
+   ],
+   "q": "No contencioso Brasil × EUA na OMC (DS646), o que acontece quando o Brasil reapresenta o pedido de painel?",
+   "t": "m"
+  },
+  {
+   "ans": 0,
+   "exp": "A Argentina é parte da CNUDM desde 1995. O ITLOS (18 a 3) disse não ser o foro para soberania; o mérito pode ir a arbitragem. Edital 4 e 13.1.",
+   "id": "m3",
+   "opts": [
+    "Entendeu que a questão de fundo é territorial e não cabe a um tribunal do mar",
+    "A Argentina não é parte da CNUDM",
+    "A soberania britânica já fora confirmada por arbitragem",
+    "O pedido foi feito fora do prazo previsto na Convenção"
+   ],
+   "q": "Por que o Tribunal Internacional do Direito do Mar rejeitou o pedido argentino contra o petróleo das Malvinas?",
+   "t": "m"
   }
  ],
  "kind": "deck",
@@ -537,7 +651,7 @@
  "notionUrl": "",
  "resumo": [
   {
-   "b": "COP31 sem acordo, tarifas dos EUA, Mercosul–UE e Caribe, Argentina, ONU, Ucrânia e Golfo",
+   "b": "COP31 sem acordo, tarifas dos EUA, Mercosul, Malvinas, ONU, Ucrânia, Golfo e fome",
    "k": "capa"
   },
   {
@@ -570,14 +684,14 @@
    "t": "Brasil × UE: carne e normas"
   },
   {
-   "b": "Na cúpula de 3–4/12, a Argentina assume o Mercosul, e o Brasil quer levar o bloco ao Caribe via Guiana e Suriname. Bitelli não volta a Buenos Aires. A Colômbia desistiu do NDB e do BRICS.",
+   "b": "Na cúpula de 3–4/12, a Argentina assume o Mercosul, e o Brasil quer levar o bloco ao Caribe. O ITLOS negou o pedido argentino contra o petróleo das Malvinas. A Colômbia desistiu do NDB e do BRICS.",
    "l": [
     "Panamá é associado ao Mercosul desde 2024",
-    "Quirno pôs em dúvida a eleição brasileira",
+    "ITLOS, 18 a 3: tribunal do mar não julga soberania",
     "NDB: Acordo de Fortaleza (2014), sede em Xangai",
-    "Equador vota em 29/11 sem o partido de Correa"
+    "Bitelli não volta a Buenos Aires"
    ],
-   "t": "Vizinhos: Mercosul, Argentina, Colômbia"
+   "t": "Vizinhos: Mercosul, Malvinas, Colômbia"
   },
   {
    "b": "Lula quer uma mulher latino-americana na Secretaria-Geral, e a Celac escreveu ao Conselho de Segurança. As sondagens seguem sem consenso, e o mandato de Guterres acaba em 31/12.",
@@ -590,12 +704,12 @@
    "t": "ONU: quem sucede Guterres"
   },
   {
-   "b": "O Kremlin rejeita europeus na mesa de Abu Dhabi. A cúpula da UE de 26–27/11 discute € 45 bi extras para Kiev e o QFP 2028–2034. Na OPAQ, 34 países e a UE cobram a Rússia por agentes químicos.",
+   "b": "O Kremlin rejeita europeus na mesa de Abu Dhabi. Zelensky aceita cessar-fogo na linha de contato, mas sem reconhecer anexações. A UE discute € 45 bi extras para Kiev; na OPAQ, 34 países cobram a Rússia.",
    "l": [
     "QFP: unanimidade no Conselho + aval do PE",
     "Decisão sobre Kiev deve ir a 17–18/12",
-    "CAQ veda gás CS 'como método de guerra'",
-    "Polônia quer zona de exclusão aérea na fronteira"
+    "Rússia ocupa cerca de 19% da Ucrânia",
+    "AGNU 68/262 (2014): integridade territorial"
    ],
    "t": "Ucrânia e Europa"
   },
@@ -610,27 +724,27 @@
    "t": "Golfo em chamas"
   },
   {
-   "b": "A Costa Rica barrou a relatora da ONU Francesca Albanese. A OMS pediu o fim do bloqueio de combustível a Cuba. A Malásia vai devolver 6.800 nacionais de Mianmar após a sentença da CIJ sobre os rohingya.",
+   "b": "A Costa Rica barrou a relatora Francesca Albanese. O Acnur pede US$ 7,1 bi para 2027, após receber só 2,9 dos 8,5 bi de 2026. FAO e PMA veem 16 focos de fome, com o El Niño agravando a seca.",
    "l": [
     "Relatores: peritos independentes do CDH",
-    "Resoluções da AGNU contra o embargo não vinculam",
+    "Acnur vive de contribuições voluntárias",
     "Non-refoulement: art. 33 da Convenção de 1951",
-    "Salomão elegeu a Austrália parceira primária"
+    "Moçambique: 1,8 milhão em risco agudo"
    ],
-   "t": "Direitos humanos e Pacífico"
+   "t": "Direitos humanos, refúgio e fome"
   },
   {
    "k": "fim",
    "l": [
     "COP decide por consenso, não por maioria",
     "Na OMC, o painel só pode ser bloqueado no 1º pedido",
-    "O NDB aceita membros que não são do BRICS",
-    "A CAQ veda gás lacrimogêneo na guerra, não no policiamento",
+    "O ITLOS não decidiu a soberania das Malvinas",
+    "O Acnur depende de doações, não do orçamento regular",
     "SG da ONU: nomeado pela AGNU, com veto dos P5 na recomendação"
    ],
    "t": "Pegadinhas que caem"
   }
  ],
- "updatedAt": "2026-11-28",
+ "updatedAt": "2026-11-29",
  "week": "2026-W48"
 }

@@ -1,0 +1,96 @@
+{
+ "kind": "news",
+ "date": "2026-11-29",
+ "cards": [
+  {
+   "id": "2026-11-29-1",
+   "materia": "Política Internacional",
+   "edital": "4; 13.1; Direito (DIP)",
+   "titulo": "Tribunal do Mar rejeita, por 18 a 3, pedido argentino para barrar o petróleo de Sea Lion, nas Malvinas",
+   "resumo": "Em 28/11, o Tribunal Internacional do Direito do Mar (ITLOS), em Hamburgo, negou o pedido da Argentina para suspender o projeto de petróleo Sea Lion, a cerca de 209 km das Malvinas, com reservas estimadas em 1,7 bilhão de barris e operado pela britânica Rockhopper e pela israelense Navitas. Buenos Aires alegava que, havendo disputa de soberania, nada deveria alterar a situação na área; o tribunal respondeu que a questão de fundo é territorial e que uma corte do mar não é o foro adequado. Milei disse que a decisão 'não é a palavra final' e anunciou sanções a cinco envolvidos; Londres falou em 'clara vitória' e pediu o fim da pressão econômica argentina sobre as ilhas.",
+   "porque": "É a nova frente de uma disputa que remonta a 1833 e à guerra de 1982, agora levada à via jurídica da Convenção das Nações Unidas sobre o Direito do Mar (CNUDM). A decisão é preliminar: o mérito pode ir a um tribunal arbitral em 2027. O Brasil apoia historicamente a soberania argentina sobre as Malvinas, posição reiterada no Mercosul e na OEA, e tem interesse direto em exploração de petróleo no Atlântico Sul e na Zona de Paz e Cooperação do Atlântico Sul (Zopacas). Liga Argentina e PEB, direito do mar e energia.",
+   "fonte": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/c84gnq3qq9rno",
+   "img": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/1615/live/b6e6bd30-eb1d-11f1-8743-3f686b14075c.jpg",
+   "imgCredit": "Foto: BBC",
+   "curso": false,
+   "ce": {
+    "s": "O Tribunal Internacional do Direito do Mar, sediado em Hamburgo, foi criado pela Convenção das Nações Unidas sobre o Direito do Mar, de 1982.",
+    "ans": "C",
+    "exp": "O ITLOS está previsto no Anexo VI da CNUDM (Montego Bay, 1982) e funciona em Hamburgo desde 1996. A Argentina e o Reino Unido são partes da Convenção."
+   }
+  },
+  {
+   "id": "2026-11-29-2",
+   "materia": "Política Internacional",
+   "edital": "13.1; 13.15; 6",
+   "titulo": "Zelensky aceita cessar-fogo na linha de contato, mas rejeita acordo mediado pelos EUA que 'faz a Ucrânia pagar pela guerra'",
+   "resumo": "Em entrevista à Al Jazeera exibida em 29/11, Volodymyr Zelensky disse que Kiev está pronta para pausar os combates na atual 'linha de contato', mas não reconhecerá formalmente a anexação russa de territórios ocupados, cerca de 19% do país, incluindo a Crimeia. Ele afirmou que os EUA querem sinceramente o fim da guerra, mas pediu mais sanções contra Moscou e um novo pacote de ajuda militar, e disse que trabalhará direto com o novo Congresso de maioria democrata, que toma posse em 3/1. Também defendeu os ataques ucranianos a navios russos na Líbia, inclusive no porto de Benghazi, como alvos legítimos, mas disse respeitar a soberania líbia.",
+   "porque": "A guerra se aproxima de cinco anos, e a mediação dos EUA pouco avançou além de trocas de prisioneiros. O impasse opõe o princípio da integridade territorial (Carta da ONU, art. 2º, §4º) à pressão por um acordo que congele as linhas. O conflito também chega ao Mediterrâneo, onde a Líbia tem dois governos rivais. O Brasil defende uma saída negociada e, com a China, lançou o grupo 'Amigos da Paz' na ONU; os efeitos da guerra sobre fertilizantes e energia atingem o agronegócio brasileiro.",
+   "fonte": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/11/29/zelenskyy-says-ukraine-respects-libyas-sovereignty-after-russian-ships-hit",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/11/2026-11-25T135230Z_791261096_RC2D8OAE0FPC_RTRMADP_3_UKRAINE-CRISIS-RUSSIA-AIRFIELD-JETS-1795940702.jpg?resize=1920%2C1440",
+   "imgCredit": "Foto: Al Jazeera",
+   "curso": false,
+   "ce": {
+    "s": "Em 2014, a Assembleia Geral da ONU aprovou resolução afirmando a integridade territorial da Ucrânia e declarando sem validade o referendo na Crimeia.",
+    "ans": "C",
+    "exp": "A Resolução 68/262 (março de 2014) afirmou a integridade territorial da Ucrânia e disse que o referendo não tinha validade. Por ser da AGNU, ela não vincula os Estados."
+   }
+  },
+  {
+   "id": "2026-11-29-3",
+   "materia": "Política Internacional",
+   "edital": "10.1; 13.1",
+   "titulo": "Partido de Lai dobra prefeituras nas eleições locais de Taiwan, e Pequim responde que nada muda o rumo da 'reunificação'",
+   "resumo": "Nas eleições locais de 28/11, o Partido Democrático Progressista (PDP), do presidente Lai Ching-te, venceu 10 das 22 disputas para prefeituras e condados. Dobrou o resultado de 2022 e retomou Taichung, segunda cidade mais populosa, após oito anos. O Kuomintang (KMT) manteve Taipei com Chiang Wan-an, que venceu Puma Shen, deputado incluído por Pequim numa lista de procurados por 'separatismo'. Em 29/11, o Escritório de Assuntos de Taiwan da China disse que mudanças políticas na ilha não alteram o rumo da 'reunificação' e prometeu combater 'forças separatistas' e a 'interferência externa'. Taipei pediu diálogo com o governo eleito.",
+   "porque": "A votação, dominada por temas internos, serve de termômetro para a presidencial de 2028 e ocorre sob pressão militar: Taiwan registrou 33 aeronaves e 8 navios chineses ao redor da ilha num só dia. O estreito é um dos principais focos da rivalidade entre China e EUA e da disputa pela liderança na Ásia. O Brasil segue a política de 'uma só China' desde 1974, quando reconheceu a RPC, e tem na China seu maior parceiro comercial; uma crise no estreito afetaria cadeias de semicondutores e o comércio brasileiro.",
+   "fonte": "Al Jazeera, com AP e Reuters",
+   "url": "https://www.aljazeera.com/news/2026/11/29/china-insists-on-reunification-after-taiwan-governing-partys-poll-gains",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/03/2025-10-23T080131Z_465742535_RC2KFHA1JXEN_RTRMADP_3_TAIWAN-KINMEN-1773891800.jpg?resize=1920%2C1365",
+   "imgCredit": "Foto: Al Jazeera",
+   "curso": false,
+   "ce": {
+    "s": "Pela Resolução 2758, de 1971, a Assembleia Geral da ONU reconheceu os representantes da República Popular da China como os únicos representantes legítimos da China nas Nações Unidas.",
+    "ans": "C",
+    "exp": "A Resolução 2758 transferiu o assento da China, inclusive o permanente no Conselho de Segurança, da República da China (Taiwan) para a RPC. O Brasil reconheceu a RPC em 1974, no governo Geisel."
+   }
+  },
+  {
+   "id": "2026-11-29-4",
+   "materia": "Política Internacional",
+   "edital": "13.6; 13.1",
+   "titulo": "Acnur pede US$ 7,1 bilhões para 2027 depois de arrecadar só US$ 2,9 bilhões dos US$ 8,5 bilhões pedidos para 2026",
+   "resumo": "Em 27/11, a Agência da ONU para Refugiados (Acnur) lançou seu Apelo Global de 2027: US$ 7,1 bilhões para atender 13,6 milhões de refugiados e solicitantes de asilo e 6,7 milhões de deslocados internos. O pedido é menor que o de 2026 (US$ 8,5 bilhões), do qual a agência recebeu apenas US$ 2,9 bilhões até agora, e prioriza proteção (cerca de 26% do orçamento), resposta a emergências e soluções para reduzir a dependência de ajuda. O apelo antecede a Conferência Anual de Compromissos, que começa em 1º/12 em Genebra.",
+   "porque": "O corte mostra a crise de financiamento do sistema humanitário depois da redução de doações de grandes contribuintes, num momento de deslocamentos recordes por guerras como as do Sudão, da Ucrânia e do Oriente Médio. O Acnur depende quase só de contribuições voluntárias, o que o deixa exposto às prioridades políticas dos doadores. O Brasil é parte da Convenção de 1951 e de seu Protocolo de 1967, tem lei própria de refúgio (Lei 9.474/1997), adota a definição ampliada de Cartagena e recebe venezuelanos pela Operação Acolhida, em parceria com o Acnur.",
+   "fonte": "ONU News",
+   "url": "https://news.un.org/pt/story/2026/11/1855025",
+   "img": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/11/18-11-2026_UNHCR_Ukraine-01.jpg/image770x420cropped.jpg",
+   "imgCredit": "Foto: ONU News",
+   "curso": false,
+   "ce": {
+    "s": "O Acnur é financiado majoritariamente pelo orçamento regular da ONU, o que o protege das oscilações nas doações dos Estados.",
+    "ans": "E",
+    "exp": "Só uma parcela mínima vem do orçamento regular; quase todo o dinheiro do Acnur vem de contribuições voluntárias de Estados, da UE e de doadores privados. Por isso a arrecadação de 2026 ficou em US$ 2,9 bilhões dos 8,5 bilhões pedidos."
+   }
+  },
+  {
+   "id": "2026-11-29-5",
+   "materia": "Geografia",
+   "edital": "13.4; 13.2; Geografia 3",
+   "titulo": "FAO e PMA apontam 16 focos críticos de fome até maio de 2027, agravados pelo El Niño, e citam riscos para o Brasil",
+   "resumo": "Em 27/11, a FAO e o Programa Mundial de Alimentos (PMA/WFP) publicaram o relatório Pontos Críticos de Fome para dezembro de 2026 a maio de 2027. O número de focos de insegurança alimentar aguda subiu para 16, três a mais que em junho. Os casos mais graves são Sudão, Sudão do Sul, norte da Nigéria, Somália e Iêmen, onde o financiamento humanitário caiu muito entre 2022 e 2025. O El Niño aparece como fator de seca e calor na África Austral, com 1,8 milhão de moçambicanos em risco agudo. O Brasil não está na lista, mas é citado como grande produtor que enfrenta riscos às colheitas com o fenômeno.",
+   "porque": "O relatório mostra como clima, conflitos e cortes na ajuda se combinam para produzir fome, tema central da governança global e da agenda brasileira, que lançou a Aliança Global contra a Fome e a Pobreza no G20 de 2024. O El Niño é o aquecimento anormal do Pacífico equatorial, que no Brasil tende a trazer seca no Norte e no Nordeste e chuvas fortes no Sul, com efeito sobre safras, preços e exportações agrícolas. Moçambique, parceiro da CPLP, é um dos casos mais graves. Liga meio ambiente, Geografia e segurança alimentar.",
+   "fonte": "ONU News",
+   "url": "https://news.un.org/pt/story/2026/11/1855021",
+   "img": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Libraries/Production%20Library/07-05-2025-UN-News-Gaza-Hunger4.JPG.JPG/image770x420cropped.jpg",
+   "imgCredit": "Foto: ONU News",
+   "curso": false,
+   "ce": {
+    "s": "O El Niño corresponde ao aquecimento anormal das águas superficiais do Pacífico equatorial e costuma associar-se, no Brasil, a secas no Norte e no Nordeste e a chuvas acima da média no Sul.",
+    "ans": "C",
+    "exp": "É o padrão clássico do El Niño no Brasil. A La Niña, resfriamento do Pacífico equatorial, tende a produzir o efeito inverso, com seca no Sul."
+   }
+  }
+ ]
+}
