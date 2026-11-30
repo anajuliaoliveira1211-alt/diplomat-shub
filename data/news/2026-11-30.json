@@ -1,0 +1,76 @@
+{
+ "kind": "news",
+ "date": "2026-11-30",
+ "cards": [
+  {
+   "id": "2026-11-30-1",
+   "materia": "Política Internacional",
+   "edital": "3; 13.8; 2",
+   "titulo": "Direita vence eleição na Espanha: PP de Feijóo (133) e Vox (52) somam maioria, e Sánchez reconhece a derrota",
+   "resumo": "Nas eleições gerais antecipadas de 29/11, com 94% das urnas apuradas, o Partido Popular, de Alberto Núñez Feijóo, ficou com 133 cadeiras; o PSOE, do premiê Pedro Sánchez, com 115; e o Vox, de extrema direita, saltou de 33 para 52. PP e Vox, que já governam juntos em quatro comunidades autônomas, somam mais que os 176 votos da maioria absoluta na investidura. Sánchez convocou a eleição em outubro, depois de o Parlamento derrubar seus decretos contra a crise de moradia, e já admitiu a derrota. A nova Câmara se instala em 23/12; se houver coalizão, será a primeira vez desde a morte de Franco (1975) que a extrema direita entra no governo central.",
+   "porque": "A Espanha era o principal defensor do acordo Mercosul–UE dentro do bloco europeu e um parceiro próximo de Lula (Sánchez e Lula lançaram juntos o foro 'Em Defesa da Democracia'). Um governo PP–Vox tende a ser mais duro em imigração, mais próximo de Washington e menos alinhado às bandeiras de governança global do Brasil, embora o PP apoie o livre comércio. O resultado se soma ao avanço de partidos de direita radical na UE e ao fim do 'cordão sanitário' europeu. Itens 3 (Europa), 13.8 (comércio) e 2 (PEB).",
+   "fonte": "Agência Brasil (com Reuters)",
+   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/direita-espanhola-vence-eleicoes-e-pode-governar-com-extrema-direita",
+   "img": "https://imagens.ebc.com.br/6Z9UJxFoKz4l8DlLI0lN5v56tLM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/29/2026-11-29t212645z_1399694094_rc2xxoaaa4sk_rtrmadp_3_spain-election.jpg?itok=wQz5huYV",
+   "imgCredit": "Foto: Agência Brasil/Reuters",
+   "curso": false,
+   "ce": {
+    "s": "A Espanha é uma monarquia parlamentar: após as eleições, o rei indica um candidato a presidente do governo, que precisa da confiança do Congresso dos Deputados na votação de investidura.",
+    "ans": "C",
+    "exp": "Pela Constituição de 1978, o rei propõe o candidato e o Congresso vota a investidura: maioria absoluta (176 de 350) na 1ª votação ou maioria simples na 2ª. Sem investidura em dois meses, novas eleições."
+   }
+  },
+  {
+   "id": "2026-11-30-2",
+   "materia": "Economia",
+   "edital": "Economia; 13.8; 13.2",
+   "titulo": "OPEP+ mantém cotas no 1º trimestre de 2027, mas não fecha metas por capacidade, e o Iraque ameaça sair como os Emirados",
+   "resumo": "Em reunião virtual em 29/11, a OPEP+ manteve inalteradas as metas de produção para janeiro a março de 2027, mas não conseguiu fixar as novas cotas baseadas na revisão da capacidade de cada membro, deixando a decisão para a reunião ministerial de junho. O impasse veio do Iraque: a consultoria contratada pelo grupo estimou sua capacidade em 4,9 milhões de barris/dia, e Bagdá quer cota calculada sobre 6 milhões (hoje sua cota é de 4,43 milhões). O Iraque ameaçou deixar o grupo, como fizeram os Emirados Árabes Unidos em maio, e há relatos de pressão dos EUA para que Iraque e Venezuela saiam da OPEP. O Brent opera perto de US$ 95, com a guerra no Golfo afetando a oferta.",
+   "porque": "Mostra a crise de coesão de um cartel de produtores, tema clássico de economia política internacional: cotas dependem de confiança e de 'capacidade' declarada, e a saída dos Emirados enfraqueceu o grupo. Para o Brasil, que aderiu em 2025 à Carta de Cooperação da OPEP+ (foro de diálogo, sem cotas obrigatórias) e é grande exportador de petróleo do pré-sal, o preço do barril afeta a balança comercial, a Petrobras, a inflação e a receita de royalties. Liga Economia, Geografia da energia e PI.",
+   "fonte": "OilPrice.com (com Reuters)",
+   "url": "https://oilprice.com/Energy/Energy-General/OPEC-Deadlocked-as-Iraq-Demands-Higher-Oil-Production-Quota.html",
+   "img": "https://d32r1sh890xpii.cloudfront.net/article/1200x675/2026-11-30_umykz7lgs2.jpg",
+   "imgCredit": "Foto: OilPrice.com",
+   "curso": false,
+   "ce": {
+    "s": "Ao aderir à Carta de Cooperação da OPEP+, o Brasil passou a estar sujeito às cotas de produção definidas pelo grupo.",
+    "ans": "E",
+    "exp": "A Carta de Cooperação é um foro de diálogo de longo prazo; não impõe cotas. O governo brasileiro destacou, ao aderir em 2025, que o país não assumiria metas de produção."
+   }
+  },
+  {
+   "id": "2026-11-30-3",
+   "materia": "Política Internacional",
+   "edital": "13.1; 13.14",
+   "titulo": "Conselho de Segurança faz hoje a 10ª sondagem para secretário-geral da ONU, e corrida segue travada por vetos dos P5",
+   "resumo": "Nesta segunda (30/11), os 15 membros do Conselho de Segurança fazem a décima sondagem informal ('straw poll') para escolher o sucessor de António Guterres, cujo mandato termina em 31/12. Na nona, em 20/11, a costarriquenha Rebeca Grynspan (UNCTAD) liderou com 10 votos de 'encorajamento' e 4 de 'desencorajamento', mas dois vieram de membros permanentes; o argentino Rafael Grossi (AIEA) caiu para 8 a 6. Há oito candidatos, cinco da América Latina e Caribe, e todos enfrentam oposição de pelo menos um P5. Dez sondagens igualam o recorde de 1996, quando Kofi Annan só foi recomendado em 13 de dezembro.",
+   "porque": "Pelo Artigo 97 da Carta, o secretário-geral é nomeado pela Assembleia Geral mediante recomendação do Conselho, o que dá aos cinco permanentes poder de veto na escolha. A disputa expõe a demanda por uma primeira mulher no cargo e por um nome latino-americano, e a crise de confiança entre EUA, China e Rússia, que também trava a reforma do Conselho defendida pelo Brasil (G4). O Brasil, que não está no Conselho em 2026, apoia a transparência do processo aberta pela resolução 69/321. Itens 13.1 e 13.14.",
+   "fonte": "Security Council Report",
+   "url": "https://www.securitycouncilreport.org/whatsinblue/2026/11/tenth-security-council-straw-poll-on-un-secretary-general-candidates.php",
+   "curso": false,
+   "ce": {
+    "s": "Segundo a Carta da ONU, o secretário-geral é nomeado pela Assembleia Geral mediante recomendação do Conselho de Segurança.",
+    "ans": "C",
+    "exp": "É o Artigo 97. Como a recomendação é decisão não processual do Conselho, cada membro permanente pode vetá-la; por isso as sondagens marcam em cor diferente os votos contrários dos P5."
+   }
+  },
+  {
+   "id": "2026-11-30-4",
+   "materia": "Política Internacional",
+   "edital": "13.6; 13.11; Direito (DIP)",
+   "titulo": "Ataque israelense mata dois seguranças do MSF diante de clínica em Gaza; Israel diz, sem provas, que eram do Hamas",
+   "resumo": "Em 27/11, um ataque israelense matou dois funcionários dos Médicos Sem Fronteiras que faziam a segurança de uma clínica em Gaza. O MSF diz que eles estavam desarmados, que o local era identificado e que as coordenadas tinham sido passadas ao Exército israelense, e exige responsabilização. As Forças Armadas de Israel confirmaram o ataque e afirmaram, sem apresentar provas, que os dois eram membros do Hamas 'se passando por humanitários'. Com eles, sobe para 17 o número de funcionários do MSF mortos em Gaza desde 7 de outubro de 2023, mesmo durante o cessar-fogo.",
+   "porque": "O caso toca o núcleo do Direito Internacional Humanitário: as Convenções de Genebra e seus Protocolos protegem unidades médicas e pessoal humanitário, e o princípio da distinção exige separar civis de combatentes; alegar uso indevido sem provas não afasta a proteção. Ataques a trabalhadores humanitários alimentam os processos na CIJ (África do Sul x Israel, sobre a Convenção do Genocídio) e no TPI, temas em que o Brasil se posiciona pela solução de dois Estados e pelo respeito ao DIH. Itens 13.6, 13.11 e DIP.",
+   "fonte": "Agência Brasil (com Reuters)",
+   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/medicos-sem-fronteiras-condena-ataque-que-matou-2-funcionarios-em-gaza",
+   "img": "https://imagens.ebc.com.br/wrDBock-dmmLwogTiGTnCDrcfIU=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/11/28/2026-11-28t102629z_1279784742_rc2xwoadobdn_rtrmadp_3_israel-palestinians-gaza.jpg?itok=aBIy86g0",
+   "imgCredit": "Foto: Agência Brasil/Reuters",
+   "curso": false,
+   "ce": {
+    "s": "No Direito Internacional Humanitário, unidades e pessoal médico só perdem a proteção especial se forem usados para cometer atos hostis, e ainda assim após aviso prévio, sempre que cabível.",
+    "ans": "C",
+    "exp": "É a regra das Convenções de Genebra (I, art. 21) e do Protocolo Adicional I (art. 13): a proteção cessa só com uso para 'atos prejudiciais ao inimigo', após advertência com prazo razoável quando possível."
+   }
+  }
+ ]
+}

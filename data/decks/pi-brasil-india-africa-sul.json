@@ -4,7 +4,7 @@
  "assunto": "Relações Brasil–Índia e Brasil–África do Sul",
  "edital": "10.1",
  "notionUrl": "https://app.notion.com/p/40f77560e5fa80a6a13fd2f4c305464c",
- "updatedAt": "2026-11-06",
+ "updatedAt": "2026-11-30",
  "items": [
   {
    "id": "f1",
@@ -240,6 +240,38 @@
    "ans": "E",
    "exp": "Levaram ao esfriamento das relações e à denúncia do acordo.",
    "trap": 2
+  },
+  {
+   "id": "c11",
+   "t": "c",
+   "s": "Nos últimos anos, a política externa da Índia buscou substituir a identidade terceiro-mundista, que lhe impunha complexa agenda de negociações, por um perfil simplificado de polo geopolítico, ao impor-se aos EUA na questão nuclear e ao confrontar a China em disputas territoriais.",
+   "ans": "E",
+   "trap": 5,
+   "ano": "2014",
+   "prova": "Manhã · Q16 item 2",
+   "ctx": "Política externa da China, da Índia e do Japão e suas relações com o Brasil.",
+   "exp": "A Índia não abandonou a agenda do Sul (IBAS, BRICS, G-20 comercial) nem 'se impôs' aos EUA: o acordo nuclear civil de 2005–2008 foi negociado com Washington. A diplomacia indiana combina autonomia estratégica e múltiplos alinhamentos, não um perfil simplificado."
+  },
+  {
+   "id": "c12",
+   "t": "c",
+   "s": "Na esteira da criação do IBAS, o Brasil e a África do Sul sugeriram a criação da Cúpula América do Sul-África, ainda em 2003, em cujo marco os chefes de Estado e de governo se reúnem anualmente para tratar do controle de fluxos migratórios internos, do combate conjunto à pirataria e da governança das instituições internacionais.",
+   "ans": "E",
+   "trap": 4,
+   "ano": "2014",
+   "prova": "Manhã · Q20 item 2",
+   "ctx": "Relações entre a África e o Brasil.",
+   "exp": "A Cúpula América do Sul–África (ASA) foi proposta por Brasil e Nigéria, e a 1ª cúpula ocorreu em Abuja, em 2006; as reuniões não são anuais (2006, 2009, 2013). O IBAS é de 2003, mas a ASA não nasceu dele."
+  },
+  {
+   "id": "c13",
+   "t": "c",
+   "s": "A Índia, que não é signatária do Tratado de Não-Proliferação Nuclear (TNP), e os EUA assinaram um acordo em que foi reconhecido o status da Índia de Estado detentor de armas nucleares.",
+   "ans": "C",
+   "ano": "2014",
+   "prova": "Manhã · Q25 item 4",
+   "ctx": "Política externa do governo Obama.",
+   "exp": "O acordo nuclear civil EUA–Índia (2005–2008, 'acordo 123') e a isenção do Grupo de Supridores Nucleares deram à Índia tratamento de fato de potência nuclear fora do TNP, permitindo comércio nuclear civil — o gabarito definitivo de 2014 deu Certo."
   }
  ],
  "resumo": [
