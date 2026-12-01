@@ -4,7 +4,7 @@
  "assunto": "Relações Brasil–Japão e Brasil–Rússia",
  "edital": "10.1",
  "notionUrl": "https://app.notion.com/p/42277560e5fa807c9a0ec086bfcd3479",
- "updatedAt": "2026-11-25",
+ "updatedAt": "2026-12-01",
  "items": [
   {
    "id": "f1",
@@ -242,6 +242,84 @@
    "ans": "E",
    "exp": "O G4 é formado por Brasil, Alemanha, Índia e Japão.",
    "trap": 3
+  },
+  {
+   "id": "c11",
+   "t": "c",
+   "s": "Brasil e Japão integram, juntamente com Alemanha e Índia, o chamado G-4, constituído em 2005 com o objetivo de reformar o Conselho de Segurança da ONU, o que faz que esses quatro países venham votando em bloco nas resoluções do conselho.",
+   "ans": "E",
+   "exp": "O G-4 coordena a campanha pela reforma do CSNU, mas não é bloco de votação: seus membros nem sequer têm assento permanente e só votam no Conselho quando eleitos como não permanentes. A primeira parte é certa; o erro está na conclusão.",
+   "ano": "2013",
+   "prova": "Manhã · Q24 item 1",
+   "trap": 4
+  },
+  {
+   "id": "c12",
+   "t": "c",
+   "s": "Brasil e Japão integram o Fórum de Cooperação América Latina–Ásia do Leste (FOCALAL).",
+   "ans": "C",
+   "exp": "O FOCALAL (FEALAC), criado em 1999, reúne países latino-americanos e do Leste Asiático; Brasil e Japão são membros.",
+   "ano": "2013",
+   "prova": "Manhã · Q24 item 2"
+  },
+  {
+   "id": "c13",
+   "t": "c",
+   "s": "Durante a visita de Dilma Rousseff a Tóquio, em junho de 2013, Brasil e Japão assinaram acordo de preferências comerciais que facilitará investimentos japoneses no Brasil e o acesso de produtos brasileiros ao mercado japonês.",
+   "ans": "E",
+   "exp": "Não houve acordo de preferências comerciais Brasil–Japão; o Brasil negocia acordos comerciais via Mercosul, e o diálogo Mercosul–Japão só foi lançado anos depois.",
+   "ano": "2013",
+   "prova": "Manhã · Q24 item 3",
+   "trap": 5
+  },
+  {
+   "id": "c14",
+   "t": "c",
+   "s": "Brasil e Japão mantêm extenso programa de cooperação técnica e científico-tecnológica, como evidencia a expedição oceanográfica nipo-brasileira no Atlântico Sul em maio de 2013.",
+   "ans": "C",
+   "exp": "Em 2013, o submersível japonês Shinkai 6500 fez expedição conjunta com pesquisadores brasileiros no Atlântico Sul (Iatá-Piuna), exemplo da cooperação científica bilateral.",
+   "ano": "2013",
+   "prova": "Manhã · Q24 item 4"
+  },
+  {
+   "id": "c15",
+   "t": "c",
+   "s": "A Federação Russa vem utilizando o BRICS como instrumento para fomentar o comércio bilateral com os demais países do agrupamento, o que levou ao crescimento sustentado de seu saldo comercial com o Brasil, que hoje figura entre os doze maiores parceiros comerciais russos.",
+   "ans": "E",
+   "exp": "O BRICS não é mecanismo comercial, e o comércio Brasil–Rússia não teve crescimento sustentado de saldo russo: o fluxo oscilou e, à época, o Brasil era superavitário (carnes, açúcar) frente à Rússia.",
+   "ano": "2015",
+   "prova": "Q19 item 3",
+   "trap": 5
+  },
+  {
+   "id": "c16",
+   "t": "c",
+   "s": "Brasil e Rússia convergem sobre a reforma das estruturas de governança global, inclusive do CSNU, mas divergem a respeito das ações destinadas a criar o Arranjo Contingente de Reservas do BRICS.",
+   "ans": "E",
+   "exp": "Não houve divergência sobre o ACR: Brasil e Rússia assinaram o tratado do Arranjo Contingente de Reservas na Cúpula de Fortaleza (2014). Além disso, a Rússia apoia a reforma do CSNU só de forma genérica.",
+   "ano": "2015",
+   "prova": "Q19 item 4",
+   "trap": 4
+  },
+  {
+   "id": "c17",
+   "t": "c",
+   "s": "Acordou-se na VI Cúpula do BRICS (Fortaleza, 2014) que o primeiro presidente do Novo Banco de Desenvolvimento seria da Rússia; o do Conselho de Governadores, da Índia; e o do Conselho de Administração, do Brasil.",
+   "ans": "E",
+   "exp": "Os papéis estão trocados: a presidência do NBD coube à Índia (K. V. Kamath) e a do Conselho de Governadores, à Rússia; o Brasil presidiu o Conselho de Administração. Sede em Xangai.",
+   "ano": "2015",
+   "prova": "Q20 item 1",
+   "trap": 3
+  },
+  {
+   "id": "c18",
+   "t": "c",
+   "s": "A XVIII Conferência das Partes (Doha, 2012) prorrogou o Protocolo de Quioto até 2030, embora sem o apoio de Japão, Rússia, Canadá e Nova Zelândia, além dos EUA, que nunca ratificaram o protocolo.",
+   "ans": "E",
+   "exp": "A Emenda de Doha criou o segundo período de compromisso de Quioto até 2020, não 2030. Japão, Rússia e Nova Zelândia não assumiram metas no segundo período; o Canadá havia saído do protocolo.",
+   "ano": "2015",
+   "prova": "Q23 item 1",
+   "trap": 4
   }
  ],
  "resumo": [

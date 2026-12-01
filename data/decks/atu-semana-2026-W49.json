@@ -5,7 +5,7 @@
  "edital": "13",
  "week": "2026-W49",
  "notionUrl": "",
- "updatedAt": "2026-11-30",
+ "updatedAt": "2026-12-01",
  "items": [
   {
    "id": "c1",
@@ -66,95 +66,200 @@
    "q": "Que princípio do DIH está em jogo quando se ataca pessoal humanitário sob alegação de que seriam combatentes?",
    "a": "O princípio da distinção, somado à proteção especial de unidades e pessoal médico (Convenções de Genebra e Protocolo I).",
    "exp": "A proteção só cessa se usados para atos hostis, após aviso quando possível. 17 funcionários do MSF já morreram em Gaza desde 2023."
+  },
+  {
+   "id": "c5",
+   "t": "c",
+   "s": "A Indonésia é atualmente o país com a maior população muçulmana do mundo.",
+   "ans": "C",
+   "exp": "Com cerca de 280 milhões de habitantes, quase 90% muçulmanos, a Indonésia lidera; o Paquistão, de crescimento demográfico mais rápido, tende a ultrapassá-la.",
+   "ctx": "Petit Journal: força em Gaza, Índia a 7,9%, mapa religioso e Vox"
+  },
+  {
+   "id": "f5",
+   "t": "f",
+   "q": "Segundo o mandato endossado pelo CSNU, quais as quatro tarefas da força internacional prevista para Gaza?",
+   "a": "Desmilitarizar o Hamas, proteger corredores de ajuda humanitária, proteger zonas de fronteira e treinar/estruturar a nova polícia civil palestina.",
+   "exp": "Israel quer limitar a missão à desmilitarização; a força está ligada ao Conselho de Paz de Trump e deve entrar em janeiro de 2027."
+  },
+  {
+   "id": "c6",
+   "t": "c",
+   "s": "Na Espanha, o presidente do governo é eleito pelo Congresso dos Deputados, que tem 350 cadeiras, e a maioria absoluta exige 176 votos.",
+   "ans": "C",
+   "exp": "A Espanha é monarquia parlamentar: o Congresso de 350 deputados investe o presidente do governo, por maioria absoluta (176) na primeira votação ou simples na segunda.",
+   "ctx": "Petit Journal: eleição espanhola, economia da Espanha, armas suíças e França em recessão"
+  },
+  {
+   "id": "f6",
+   "t": "f",
+   "q": "Por que a economia espanhola crescia mais que a da zona do euro e, mesmo assim, o governo Sánchez perdeu?",
+   "a": "O PIB cresceu muito por causa da imigração, mas o PIB per capita avançou pouco, o salário perdeu poder de compra e os imóveis subiram cerca de 69% desde 2018.",
+   "exp": "Crise de moradia, acidentes ferroviários, corrupção e migração pesaram contra o PSOE."
+  },
+  {
+   "id": "c7",
+   "t": "c",
+   "s": "A declaração conjunta Brasil–Venezuela de 30/11/2026 fixou prazos e condições para o pagamento da dívida venezuelana com o BNDES.",
+   "ans": "E",
+   "exp": "O texto só prevê 'promover o diálogo sobre modalidades para tratar da dívida'; nenhum prazo ou condição foi anunciado.",
+   "ctx": "Brasil e Venezuela assinam declaração conjunta: retomam negociação comercial e abrem diálogo sobre dívida de quase US$ 2 bi com o BNDES"
+  },
+  {
+   "id": "f7",
+   "t": "f",
+   "q": "O que a declaração conjunta Brasil–Venezuela de 30/11/2026 prevê?",
+   "a": "Retomar negociações de um acordo comercial, cooperar em petróleo e gás, eletricidade e renováveis, combater ilícitos na fronteira e dialogar sobre a dívida de quase US$ 2 bi com o BNDES.",
+   "exp": "Cumpre mandato de Lula e Delcy Rodríguez na COP31; o Brasil segue sem embaixador em Caracas desde 2024."
+  },
+  {
+   "id": "c8",
+   "t": "c",
+   "s": "A Coreia do Norte anunciou sua retirada do Tratado de Não Proliferação Nuclear em 2003 e, desde então, realizou testes nucleares.",
+   "ans": "C",
+   "exp": "Pyongyang anunciou a saída do TNP em janeiro de 2003 e fez seu primeiro teste nuclear em 2006, seguido de outros cinco até 2017.",
+   "ctx": "Kim Jong Un chega a Pequim na primeira visita de Estado de um líder norte-coreano à China desde 1982"
+  },
+  {
+   "id": "f8",
+   "t": "f",
+   "q": "Por que a visita de Kim Jong Un a Pequim em dezembro de 2026 é histórica?",
+   "a": "É a primeira visita de Estado de um líder norte-coreano à China desde Kim Il Sung, em 1982.",
+   "exp": "É o 2º encontro Kim–Xi no ano e a 7ª ida de Kim à China desde 2018; ocorre antes da cúpula Trump–Xi em Miami."
+  },
+  {
+   "id": "c9",
+   "t": "c",
+   "s": "O Índice de Desenvolvimento Humano combina indicadores de saúde, educação e renda e é publicado pelo Banco Mundial desde 1990.",
+   "ans": "E",
+   "exp": "O IDH é do PNUD (Programa das Nações Unidas para o Desenvolvimento), não do Banco Mundial; os componentes (saúde, educação e renda) estão certos.",
+   "ctx": "Relatório de Desenvolvimento Humano do PNUD: avanço do IDH cai a mínima histórica e pobreza multidimensional sobe pela 1ª vez"
+  },
+  {
+   "id": "f9",
+   "t": "f",
+   "q": "Quais as três dimensões do IDH e qual órgão da ONU o publica?",
+   "a": "Saúde (expectativa de vida), educação (escolaridade) e renda (RNB per capita); é publicado pelo PNUD desde 1990.",
+   "exp": "O relatório de 2026 mostra o avanço mais lento fora da pandemia e alta inédita da pobreza multidimensional."
+  },
+  {
+   "id": "c10",
+   "t": "c",
+   "s": "Como as Filipinas se retiraram do Estatuto de Roma em 2019, o TPI perdeu competência para julgar crimes cometidos no país antes dessa retirada.",
+   "ans": "E",
+   "exp": "A retirada não tem efeito retroativo: o TPI conserva jurisdição sobre crimes cometidos enquanto o Estado era parte (art. 127 do Estatuto), por isso julga fatos de 2011 a 2019.",
+   "ctx": "Começa no TPI o julgamento de Duterte por crimes contra a humanidade na 'guerra às drogas'; ex-presidente se declara inocente"
+  },
+  {
+   "id": "f10",
+   "t": "f",
+   "q": "Por que o TPI pode julgar Duterte se as Filipinas saíram do Estatuto de Roma?",
+   "a": "Porque a retirada (efetiva em 2019) não é retroativa: o TPI mantém jurisdição sobre crimes cometidos enquanto o país era parte (art. 127).",
+   "exp": "Duterte responde por crimes contra a humanidade (2011–2019) e pode ser o primeiro ex-chefe de governo condenado pelo TPI."
+  },
+  {
+   "id": "c11",
+   "t": "c",
+   "s": "O alerta dos EUA de 30/11/2026 sobre a China foi emitido apenas pelo Departamento de Comércio, com base em decretos chineses sobre tarifas de importação.",
+   "ans": "E",
+   "exp": "O aviso foi conjunto (Departamento de Estado, Segurança Interna e USTR) e tratou de decretos sobre cadeias de suprimento, confisco de ativos e restrições a executivos, não de tarifas.",
+   "ctx": "EUA alertam empresas para 'deterioração significativa' do clima de investimento na China, duas semanas antes de Trump receber Xi"
+  },
+  {
+   "id": "f11",
+   "t": "f",
+   "q": "Que órgãos dos EUA assinaram o alerta de 30/11/2026 sobre a China e o que ele critica?",
+   "a": "Departamento de Estado, Segurança Interna e USTR; critica seis decretos chineses que punem quem cumpre sanções estrangeiras, travam a saída de cadeias produtivas e restringem executivos.",
+   "exp": "Sinal de 'guerra jurídica' sobre cadeias de suprimento antes da cúpula Trump–Xi."
   }
  ],
  "resumo": [
   {
    "k": "capa",
-   "b": "Espanha à direita, OPEP+ travada, sucessão na ONU e DIH em Gaza"
+   "b": "Espanha à direita, Brasil–Venezuela, Kim em Pequim, Duterte no TPI e o IDH em queda"
   },
   {
-   "t": "Espanha: PP e Vox somam maioria",
-   "b": "Na eleição de 29/11, o PP fez 133 cadeiras, o PSOE 115 e o Vox 52. A soma PP–Vox supera os 176 da maioria absoluta. Sánchez admitiu a derrota; a Câmara se instala em 23/12.",
+   "t": "Espanha: PP depende do Vox",
+   "b": "O PP de Feijóo venceu em 29/11, mas só passa das 176 cadeiras com o Vox. Abascal exige 'reemigração' e corte de impostos; Sánchez deixou a liderança do PSOE.",
    "l": [
-    "Eleição antecipada pela crise de moradia",
+    "Crise de moradia derrubou o governo",
     "Vox no governo seria inédito desde 1975",
     "Espanha era a maior defensora do Mercosul–UE"
    ],
-   "n": "Rei indica; Congresso vota a investidura"
+   "n": "Investidura: 176 votos na 1ª votação, maioria simples na 2ª."
   },
   {
-   "t": "Por que importa ao Brasil",
-   "b": "Sánchez era aliado próximo de Lula e defensor do acordo Mercosul–UE. Um governo PP–Vox pode ser mais duro em migração e mais próximo de Washington.",
+   "t": "Brasil e Venezuela reatam agenda",
+   "b": "Em 30/11, Vieira e Oliver Blanco assinaram declaração que retoma a negociação comercial, abre cooperação em energia e põe na mesa a dívida de quase US$ 2 bi com o BNDES.",
    "l": [
-    "PP apoia o livre comércio",
-    "Vox questiona agendas globais",
-    "Peso da Espanha na América Latina"
+    "Mandato de Lula e Delcy Rodríguez na COP31",
+    "Sem prazos para a dívida",
+    "Brasil sem embaixador em Caracas desde 2024"
    ]
   },
   {
-   "t": "OPEP+ mantém cotas até março",
-   "b": "Em 29/11, o grupo manteve as metas do 1º trimestre de 2027 e adiou para junho as cotas baseadas na capacidade de cada membro.",
+   "t": "Kim Jong Un em Pequim",
+   "b": "Primeira visita de Estado de um líder norte-coreano à China desde 1982. Pequim tenta recuperar peso sobre Pyongyang, que se aproximou de Moscou, antes da cúpula Trump–Xi.",
    "l": [
-    "Iraque quer base de 6 mi b/d; avaliação deu 4,9",
-    "Bagdá ameaça sair, como os Emirados (maio)",
-    "Relatos de pressão dos EUA sobre Iraque e Venezuela"
-   ],
-   "n": "Brent perto de US$ 95"
-  },
-  {
-   "t": "Brasil e a OPEP+",
-   "b": "O Brasil aderiu em 2025 à Carta de Cooperação da OPEP+, foro de diálogo que não impõe cotas. O preço do barril afeta balança, Petrobras, inflação e royalties.",
-   "l": [
-    "Grande exportador do pré-sal",
-    "Sem metas de produção obrigatórias",
-    "Cartel depende de confiança mútua"
+    "2º encontro Kim–Xi em 2026",
+    "Coreia do Norte fora do TNP desde 2003",
+    "Kim recusou nova cúpula com Trump"
    ]
   },
   {
-   "t": "ONU: 10ª sondagem para secretário-geral",
-   "b": "O Conselho fez em 30/11 a 10ª sondagem para suceder Guterres, que sai em 31/12. Na 9ª, Grynspan liderou com 10 a 4, mas com dois vetos de P5.",
+   "t": "Duterte no banco do TPI",
+   "b": "Em 30/11, Duterte se declarou inocente de crimes contra a humanidade na 'guerra às drogas' (76 mortes em 49 episódios, 2011–2019). Pode ser o 1º ex-chefe de governo condenado pelo TPI.",
    "l": [
-    "Oito candidatos, cinco da América Latina e Caribe",
-    "Grossi (AIEA) caiu para 8 a 6",
-    "Recorde de 1996: Annan só em 13/12"
+    "Saída do Estatuto não é retroativa (art. 127)",
+    "Sem imunidade para chefes de Estado (art. 27)",
+    "Brasil é parte do Estatuto desde 2002"
    ]
   },
   {
-   "t": "Como se escolhe o secretário-geral",
-   "b": "Pelo Artigo 97, a Assembleia Geral nomeia mediante recomendação do Conselho, decisão sujeita a veto. Desde 2015 (res. 69/321) há candidaturas públicas e diálogos abertos.",
+   "t": "PNUD: desenvolvimento travado",
+   "b": "O Relatório de Desenvolvimento Humano de 1º/12 mostra o avanço do IDH no menor ritmo fora da pandemia e alta inédita da pobreza multidimensional desde 2010, com clima e conflitos como freios.",
    "l": [
-    "Sondagens informais: encorajar ou desencorajar",
-    "Votos dos P5 marcados em outra cor",
-    "Pressão por 1ª mulher no cargo"
+    "IDH: saúde, educação e renda",
+    "Criado em 1990 (ul Haq e Sen)",
+    "Países pobres sofrem mais com o clima"
    ]
   },
   {
-   "t": "Gaza: ataque mata seguranças do MSF",
-   "b": "Em 27/11, dois seguranças do MSF foram mortos diante de uma clínica. Israel disse, sem provas, que eram do Hamas. São 17 funcionários do MSF mortos desde outubro de 2023.",
+   "t": "EUA × China: guerra jurídica",
+   "b": "Estado, Segurança Interna e USTR alertaram empresas sobre seis decretos chineses que punem quem cumpre sanções dos EUA e travam a saída de cadeias produtivas da China.",
    "l": [
-    "Clínica identificada e coordenadas informadas",
-    "MSF exige responsabilização",
-    "Ataques seguem mesmo com cessar-fogo"
+    "Leis de bloqueio e extraterritorialidade",
+    "Debate sobre chips e Nvidia",
+    "Cúpula Trump–Xi em Miami em dezembro"
    ]
   },
   {
-   "t": "DIH: proteção a unidades médicas",
-   "b": "As Convenções de Genebra e o Protocolo I protegem pessoal e unidades médicas. A proteção só cessa se usados para atos hostis, após aviso quando possível.",
+   "t": "OPEP+ e sucessão na ONU",
+   "b": "A OPEP+ manteve cotas até março e adiou a revisão de capacidades, com o Iraque ameaçando sair. No CSNU, a 10ª sondagem para secretário-geral seguiu travada por vetos.",
    "l": [
-    "Princípio da distinção",
-    "Ônus de provar o uso indevido",
-    "Ligação com CIJ e TPI"
+    "Brasil na Carta de Cooperação, sem cotas",
+    "Art. 97: AG nomeia, CS recomenda",
+    "Guterres sai em 31/12"
+   ]
+  },
+  {
+   "t": "Gaza: força e DIH",
+   "b": "Segundo o Petit Journal, a força ligada ao Conselho de Paz deve entrar em Gaza em janeiro, com mandato da ONU mais amplo que o aceito por Israel. Ataque matou seguranças do MSF diante de clínica.",
+   "l": [
+    "Desmilitarizar o Hamas e proteger corredores",
+    "Treinar polícia civil palestina",
+    "Unidade médica protegida pelo DIH"
    ]
   },
   {
    "k": "fim",
    "t": "Pegadinhas que caem",
    "l": [
-    "Carta de Cooperação da OPEP+ não impõe cotas ao Brasil",
-    "Secretário-geral: AG nomeia, CS recomenda (art. 97), com veto",
+    "IDH é do PNUD, não do Banco Mundial",
+    "Retirada do Estatuto de Roma não apaga a jurisdição passada",
+    "Declaração Brasil–Venezuela não fixou prazos para a dívida",
     "Espanha: investidura exige 176 só na 1ª votação",
-    "Unidade médica só perde proteção por ato hostil, com aviso"
+    "Carta de Cooperação da OPEP+ não impõe cotas ao Brasil"
    ]
   }
  ]
