@@ -5,7 +5,7 @@
  "edital": "13",
  "week": "2026-W49",
  "notionUrl": "",
- "updatedAt": "2026-12-01",
+ "updatedAt": "2026-12-02",
  "items": [
   {
    "id": "c1",
@@ -171,12 +171,102 @@
    "q": "Que órgãos dos EUA assinaram o alerta de 30/11/2026 sobre a China e o que ele critica?",
    "a": "Departamento de Estado, Segurança Interna e USTR; critica seis decretos chineses que punem quem cumpre sanções estrangeiras, travam a saída de cadeias produtivas e restringem executivos.",
    "exp": "Sinal de 'guerra jurídica' sobre cadeias de suprimento antes da cúpula Trump–Xi."
+  },
+  {
+   "id": "c12",
+   "t": "c",
+   "s": "A Constituição dos EUA atribui ao Congresso o poder de instituir tarifas; o presidente só as aplica com base em autorização dada por lei.",
+   "ans": "C",
+   "exp": "O art. I, seção 8, dá ao Congresso o poder de criar tributos e regular o comércio exterior. Leis como a de 1930, a de 1962 (seção 232) e a de 1974 (seção 301) delegaram parte dessa competência ao Executivo.",
+   "ctx": "Petit Journal: Kim em Pequim, tarifas de Trump, Câmara indiana, Houthis e igrejas na Cisjordânia"
+  },
+  {
+   "id": "f12",
+   "t": "f",
+   "q": "Por que a ampliação da Lok Sabha aprovada em 1º/12/2026 é polêmica?",
+   "a": "A casa passa de 543 para cerca de 850 cadeiras, com aumento proporcional por estado. Isso destrava a cota de 1/3 para mulheres, mas a oposição diz que amplia o peso dos estados populosos do norte, base de Modi.",
+   "exp": "Segundo o Petit Journal (BP 1190); a emenda precisou de maioria de dois terços."
+  },
+  {
+   "id": "c13",
+   "t": "c",
+   "s": "Pela Decisão CMC nº 32/2000, os Estados Partes do Mercosul se comprometeram a negociar em conjunto acordos comerciais com terceiros países que concedam preferências tarifárias.",
+   "ans": "C",
+   "exp": "A decisão, de 2000, reafirmou o compromisso de negociar em bloco, coerente com a união aduaneira e a TEC. É ela que Uruguai e Argentina querem flexibilizar.",
+   "ctx": "Na cúpula de Montevidéu, Brasil vai defender que o Mercosul negocie em bloco, enquanto Argentina e Uruguai buscam acordos próprios"
+  },
+  {
+   "id": "f13",
+   "t": "f",
+   "q": "O que o Brasil vai defender na 69ª Cúpula do Mercosul (Montevidéu, 3–4/12/2026)?",
+   "a": "Que o bloco negocie em conjunto com terceiros países (Decisão CMC 32/2000), contra os acordos separados da Argentina com os EUA e a tentativa do Uruguai de aderir ao CPTPP.",
+   "exp": "O risco é a triangulação: insumos que entram com tarifa menor num sócio e circulam livremente no bloco, furando a TEC."
+  },
+  {
+   "id": "c14",
+   "t": "c",
+   "s": "Por participar do Conselho OTAN–Ucrânia, a Ucrânia está coberta pela cláusula de defesa coletiva do artigo 5º do Tratado de Washington.",
+   "ans": "E",
+   "exp": "A Ucrânia é parceira, não membro. O Conselho OTAN–Ucrânia é um fórum de consulta, e o artigo 5º só vale para os Estados que aderiram ao Tratado de Washington (1949).",
+   "ctx": "Chanceleres da OTAN se reúnem em Bruxelas pela 1ª vez desde a cúpula de Ancara e cobram mais ajuda à Ucrânia"
+  },
+  {
+   "id": "f14",
+   "t": "f",
+   "q": "O que é o PURL, citado na reunião de chanceleres da OTAN de 2/12/2026?",
+   "a": "A lista de necessidades prioritárias da Ucrânia: aliados financiam a compra de armas americanas, sobretudo defesa antiaérea, para Kiev. Já soma cerca de US$ 10 bilhões.",
+   "exp": "Foi a 1ª reunião de chanceleres desde a cúpula de Ancara, que fixou a meta de 70 bi de euros/ano para a Ucrânia."
+  },
+  {
+   "id": "c15",
+   "t": "c",
+   "s": "O Brasil comandou, entre 2011 e 2020, a Força-Tarefa Marítima da UNIFIL, a missão de paz da ONU no Líbano.",
+   "ans": "C",
+   "exp": "A Marinha do Brasil liderou a força-tarefa marítima da UNIFIL de 2011 a 2020. Criada em 2006, ela foi a primeira força naval a integrar uma missão de paz da ONU.",
+   "ctx": "Investigação da ONU conclui que Israel cometeu crimes de guerra no Líbano em 2026; Israel chama o relatório de 'tendencioso'"
+  },
+  {
+   "id": "f15",
+   "t": "f",
+   "q": "Que condutas o relatório da ONU de 1º/12/2026 aponta como crimes de guerra de Israel no Líbano?",
+   "a": "Deslocamento forçado em massa no sul do Líbano e ataques com drones contra civis e socorristas, de março a junho de 2026; alguns casos podem ser crimes contra a humanidade.",
+   "exp": "Violam os princípios de distinção e proporcionalidade do DIH; nem Israel nem o Líbano são partes do Estatuto de Roma."
+  },
+  {
+   "id": "c16",
+   "t": "c",
+   "s": "O Estreito de Ormuz liga o Golfo Pérsico ao Golfo de Omã e, antes da guerra de 2026, por ele passava cerca de um quinto do petróleo consumido no mundo.",
+   "ans": "C",
+   "exp": "O estreito, entre o Irã e Omã, é a única saída marítima dos grandes produtores do Golfo, o que explica o impacto de qualquer bloqueio sobre o preço do petróleo.",
+   "ctx": "Catar diz que tenta reabrir a negociação EUA–Irã, mas Trump afirma não buscar acordo, enquanto seguem o bloqueio e as minas em Ormuz"
+  },
+  {
+   "id": "f16",
+   "t": "f",
+   "q": "Quem media a negociação EUA–Irã e qual é o ponto que a travou em 2026?",
+   "a": "Catar e Paquistão. O memorando de junho ruiu pela disputa sobre o Estreito de Ormuz: os EUA bloqueiam os portos iranianos e o Irã impõe rota controlada por suas forças.",
+   "exp": "Em 1º/12, o Catar disse que segue tentando; Trump disse não buscar acordo."
+  },
+  {
+   "id": "c17",
+   "t": "c",
+   "s": "Em Israel, um novo governo só pode tomar posse se os partidos de sua coalizão formal somarem pelo menos 61 das 120 cadeiras do Knesset.",
+   "ans": "E",
+   "exp": "O voto de confiança exige maioria simples dos deputados presentes. Um governo minoritário pode ser aprovado com apoio externo ou abstenções; em 2021, o governo Bennett–Lapid passou por 60 a 59.",
+   "ctx": "Eisenkot fecha acordos com todo o 'bloco da mudança' e se aproxima de tirar Netanyahu do poder; Lapid deve ser o chanceler"
+  },
+  {
+   "id": "f17",
+   "t": "f",
+   "q": "Quem lidera o 'bloco da mudança' em Israel e qual o prazo para formar governo?",
+   "a": "Gadi Eisenkot (Yashar), com Bennett e Lapid (B'Yachad), Lieberman e Golan: 48 das 120 cadeiras. O prazo dado por Herzog vence em 6/12/2026.",
+   "exp": "Lapid deve ser o chanceler; um governo minoritário pode passar com maioria simples no voto de confiança."
   }
  ],
  "resumo": [
   {
    "k": "capa",
-   "b": "Espanha à direita, Brasil–Venezuela, Kim em Pequim, Duterte no TPI e o IDH em queda"
+   "b": "Espanha à direita, Mercosul em teste, Israel sem Netanyahu, Ormuz e a ONU contra Israel"
   },
   {
    "t": "Espanha: PP depende do Vox",
@@ -189,66 +279,66 @@
    "n": "Investidura: 176 votos na 1ª votação, maioria simples na 2ª."
   },
   {
+   "t": "Mercosul: bloco ou cada um?",
+   "b": "Na cúpula de 3 e 4/12 em Montevidéu, o Brasil defende negociação conjunta (CMC 32/2000) contra o acordo Argentina–EUA e a ida do Uruguai ao CPTPP. Estreia o Conselho de Comércio Mercosul–UE.",
+   "l": [
+    "Risco de triangulação fura a TEC",
+    "Brasil retirou embaixador de Buenos Aires",
+    "Argentina assume a presidência pro tempore"
+   ]
+  },
+  {
    "t": "Brasil e Venezuela reatam agenda",
    "b": "Em 30/11, Vieira e Oliver Blanco assinaram declaração que retoma a negociação comercial, abre cooperação em energia e põe na mesa a dívida de quase US$ 2 bi com o BNDES.",
    "l": [
     "Mandato de Lula e Delcy Rodríguez na COP31",
     "Sem prazos para a dívida",
-    "Brasil sem embaixador em Caracas desde 2024"
+    "Comércio de US$ 1,3 bi até outubro"
    ]
   },
   {
-   "t": "Kim Jong Un em Pequim",
-   "b": "Primeira visita de Estado de um líder norte-coreano à China desde 1982. Pequim tenta recuperar peso sobre Pyongyang, que se aproximou de Moscou, antes da cúpula Trump–Xi.",
+   "t": "Kim em Pequim",
+   "b": "Primeira visita de Estado de um líder norte-coreano à China desde 1982. Pequim tenta recuperar peso sobre Pyongyang, que se aproximou de Moscou, antes do G20 de Miami.",
    "l": [
-    "2º encontro Kim–Xi em 2026",
     "Coreia do Norte fora do TNP desde 2003",
-    "Kim recusou nova cúpula com Trump"
+    "Kim quer ser aceito como potência nuclear",
+    "China como possível mediadora com os EUA"
    ]
   },
   {
-   "t": "Duterte no banco do TPI",
-   "b": "Em 30/11, Duterte se declarou inocente de crimes contra a humanidade na 'guerra às drogas' (76 mortes em 49 episódios, 2011–2019). Pode ser o 1º ex-chefe de governo condenado pelo TPI.",
+   "t": "Israel: governo sem Netanyahu?",
+   "b": "Eisenkot fechou acordos com todo o bloco da mudança (48 de 120 cadeiras) e corre contra o prazo de 6/12. Lapid deve ser chanceler; um governo minoritário é possível.",
    "l": [
-    "Saída do Estatuto não é retroativa (art. 127)",
-    "Sem imunidade para chefes de Estado (art. 27)",
-    "Brasil é parte do Estatuto desde 2002"
+    "Voto de confiança: maioria simples",
+    "Colonos atacam igrejas na Cisjordânia",
+    "Relatório da ONU: crimes de guerra no Líbano"
    ]
   },
   {
-   "t": "PNUD: desenvolvimento travado",
-   "b": "O Relatório de Desenvolvimento Humano de 1º/12 mostra o avanço do IDH no menor ritmo fora da pandemia e alta inédita da pobreza multidimensional desde 2010, com clima e conflitos como freios.",
+   "t": "Irã, Ormuz e mediação",
+   "b": "Catar e Paquistão tentam reabrir a negociação EUA–Irã, mas Trump diz não buscar acordo. Bloqueio americano, minas em Ormuz e ataques houthis à Arábia Saudita mantêm o Brent perto de US$ 91.",
    "l": [
-    "IDH: saúde, educação e renda",
-    "Criado em 1990 (ul Haq e Sen)",
-    "Países pobres sofrem mais com o clima"
+    "1/5 do petróleo passava por Ormuz",
+    "Paquistão manda tropas aos sauditas",
+    "Irã: grande comprador de milho brasileiro"
    ]
   },
   {
-   "t": "EUA × China: guerra jurídica",
-   "b": "Estado, Segurança Interna e USTR alertaram empresas sobre seis decretos chineses que punem quem cumpre sanções dos EUA e travam a saída de cadeias produtivas da China.",
+   "t": "OTAN, Ucrânia e Duterte",
+   "b": "Chanceleres da OTAN revisam em 2/12 a meta de 70 bi de euros/ano para Kiev. No TPI, Duterte se declarou inocente de crimes contra a humanidade na 'guerra às drogas'.",
    "l": [
-    "Leis de bloqueio e extraterritorialidade",
-    "Debate sobre chips e Nvidia",
-    "Cúpula Trump–Xi em Miami em dezembro"
+    "Ucrânia é parceira, não membro",
+    "PURL: aliados compram armas dos EUA",
+    "Saída do Estatuto não é retroativa (art. 127)"
    ]
   },
   {
-   "t": "OPEP+ e sucessão na ONU",
-   "b": "A OPEP+ manteve cotas até março e adiou a revisão de capacidades, com o Iraque ameaçando sair. No CSNU, a 10ª sondagem para secretário-geral seguiu travada por vetos.",
+   "t": "Economia global sob tensão",
+   "b": "O IDH avançou no menor ritmo fora da pandemia e a pobreza multidimensional subiu. A OPEP+ manteve cotas; nos EUA, democratas discutem retomar o poder tarifário do Congresso.",
    "l": [
-    "Brasil na Carta de Cooperação, sem cotas",
-    "Art. 97: AG nomeia, CS recomenda",
-    "Guterres sai em 31/12"
-   ]
-  },
-  {
-   "t": "Gaza: força e DIH",
-   "b": "Segundo o Petit Journal, a força ligada ao Conselho de Paz deve entrar em Gaza em janeiro, com mandato da ONU mais amplo que o aceito por Israel. Ataque matou seguranças do MSF diante de clínica.",
-   "l": [
-    "Desmilitarizar o Hamas e proteger corredores",
-    "Treinar polícia civil palestina",
-    "Unidade médica protegida pelo DIH"
+    "IDH: saúde, educação e renda (PNUD)",
+    "Brasil na Carta da OPEP+, sem cotas",
+    "Tarifas: poder do Congresso, delegado ao presidente"
    ]
   },
   {
@@ -256,10 +346,10 @@
    "t": "Pegadinhas que caem",
    "l": [
     "IDH é do PNUD, não do Banco Mundial",
-    "Retirada do Estatuto de Roma não apaga a jurisdição passada",
-    "Declaração Brasil–Venezuela não fixou prazos para a dívida",
-    "Espanha: investidura exige 176 só na 1ª votação",
-    "Carta de Cooperação da OPEP+ não impõe cotas ao Brasil"
+    "CMC 32/2000 obriga negociar em bloco: acordo isolado fura a TEC",
+    "Ucrânia não está coberta pelo art. 5º da OTAN",
+    "Governo israelense não precisa de 61 cadeiras na coalizão formal",
+    "Secretário-geral da ONU: AG nomeia por recomendação do CS (art. 97)"
    ]
   }
  ]

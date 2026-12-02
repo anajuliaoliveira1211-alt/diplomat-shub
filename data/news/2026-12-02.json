@@ -1,0 +1,148 @@
+{
+ "kind": "news",
+ "date": "2026-12-02",
+ "cards": [
+  {
+   "id": "2026-12-02-pj76744735",
+   "pj_guid": "76744735",
+   "podcast": "Petit Journal · BP 1190 · 30 min",
+   "materia": "Política Internacional",
+   "edital": "10.1; 6; 13.8; 13.6",
+   "titulo": "Petit Journal: Kim em Pequim, tarifas de Trump, Câmara indiana, Houthis e igrejas na Cisjordânia",
+   "resumo": "Episódio de 01/12 com Tanguy Baghdadi e Daniel Sousa. Os tópicos abaixo resumem, com minhas palavras, o que foi discutido; as leituras e opiniões são dos apresentadores.",
+   "topicos": [
+    {
+     "t": "Kim chega de trem a Pequim",
+     "b": "Kim Jong Un viajou no trem blindado e fez a primeira visita de Estado de um líder norte-coreano à China desde a do avô, Kim Il Sung, em 1982. Xi o recebeu com a primeira-dama no Grande Salão do Povo e prometeu cooperação em infraestrutura de fronteira e comércio."
+    },
+    {
+     "t": "O que Kim quer da China",
+     "b": "Para os apresentadores, Kim quer usar Pequim como mediadora com os EUA antes do G20 de Miami. O objetivo seria ser tratado como potência nuclear de fato, sem aceitar a desnuclearização que Washington exige."
+    },
+    {
+     "t": "Democratas e o poder tarifário",
+     "b": "Com maioria no Congresso após as eleições de meio de mandato, os democratas discutem devolver ao Legislativo o controle sobre tarifas, que a Constituição lhe dá e que foi delegado ao presidente. O primeiro alvo seria a seção 338 da lei tarifária de 1930."
+    },
+    {
+     "t": "Por que não esperar livre-comércio",
+     "b": "O partido venceu prometendo baixar o custo de vida, mas tem base em setores que pedem proteção, como aço, alumínio, automóveis e semicondutores. Além disso, as tarifas rendem arrecadação difícil de dispensar, o que deve levar a cortes seletivos."
+    },
+    {
+     "t": "Chips para a China: o dilema",
+     "b": "O CEO da Nvidia depôs a portas fechadas no Congresso e defendeu vender semicondutores à China para não repetir o erro do 5G. O debate opõe quem quer manter a China dependente dos chips americanos a quem quer frear sua corrida na inteligência artificial."
+    },
+    {
+     "t": "Índia amplia a Câmara Baixa",
+     "b": "A Lok Sabha aprovou, por pouco mais de dois terços, emendas que levam a casa de 543 para cerca de 850 cadeiras, com aumento proporcional por estado. A mudança destrava a reserva de um terço das vagas para mulheres; a oposição diz que favorece os estados populosos do norte, base de Modi."
+    },
+    {
+     "t": "Houthis abalam o projeto saudita",
+     "b": "Os ataques dos Houthis a partir do Iêmen afastam turistas e investidores e ameaçam o plano de Mohammed bin Salman de fazer do reino um polo econômico. O Paquistão anunciou envio de tropas à Arábia Saudita, lido pelos apresentadores como apoio militar em troca de apoio financeiro."
+    },
+    {
+     "t": "Colonos atacam igrejas",
+     "b": "Colonos israelenses incendiaram duas igrejas e um mosteiro na Cisjordânia e picharam 'guerra religiosa'. O embaixador dos EUA em Israel chamou os autores de terroristas, a Itália fala em sanções, e governo e oposição israelenses condenaram os ataques."
+    }
+   ],
+   "porque": "O episódio cruza vários itens do edital: Ásia (China e Coreia do Norte, não proliferação), EUA (o debate sobre tarifas importa ao Brasil, alvo de sobretaxas americanas desde 2025), comércio e cadeias de semicondutores, a Índia, parceira no BRICS e no IBAS, e o Oriente Médio, com religião como vetor da política mundial.",
+   "ce": {
+    "s": "A Constituição dos EUA atribui ao Congresso o poder de instituir tarifas; o presidente só as aplica com base em autorização dada por lei.",
+    "ans": "C",
+    "exp": "O art. I, seção 8, dá ao Congresso o poder de criar tributos e regular o comércio exterior. Leis como a de 1930, a de 1962 (seção 232) e a de 1974 (seção 301) delegaram parte dessa competência ao Executivo."
+   },
+   "img": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/00abc407024f7578d01ec6636bef5913.jpg",
+   "imgCredit": "Arte: Petit Journal",
+   "url": "https://www.spreaker.com/episode/kim-foi-de-trem-visitar-o-xi-bp-1190--76744735",
+   "fonte": "Petit Journal (podcast) · tópicos escritos a partir do episódio",
+   "curso": false
+  },
+  {
+   "id": "2026-12-02-1",
+   "materia": "Política Internacional",
+   "edital": "4; 2; 13.8",
+   "titulo": "Na cúpula de Montevidéu, Brasil vai defender que o Mercosul negocie em bloco, enquanto Argentina e Uruguai buscam acordos próprios",
+   "resumo": "Lula vai defender na 69ª Cúpula do Mercosul, em 3 e 4/12 em Montevidéu, que o bloco negocie com terceiros países em conjunto, disse a secretária de América Latina e Caribe do Itamaraty, Gisela Padovan. Brasília teme que o acordo tarifário de fevereiro entre Argentina e EUA faça insumos americanos mais baratos entrarem no bloco pela Argentina, e acompanha a negociação do Uruguai para aderir ao CPTPP, o acordo transpacífico. A cúpula reúne Lula e Milei em plena crise, depois de o Brasil retirar seu embaixador de Buenos Aires, e terá a primeira reunião do Conselho de Comércio do acordo interino Mercosul–UE, com o comissário europeu Maroš Šefčovič. A Argentina recebe do Uruguai a presidência pro tempore.",
+   "porque": "O que está em jogo é a natureza do Mercosul: união aduaneira, com Tarifa Externa Comum, ou zona de livre comércio flexível. Acordos bilaterais de um sócio furam a TEC e abrem caminho para triangulação, e por isso a Decisão CMC 32/2000 exige negociação conjunta. O Brasil, maior economia do bloco, defende a regra; Uruguai e Argentina pedem flexibilização. O tema une integração regional, relações Brasil–Argentina e o acordo com a UE, em vigor provisório desde maio.",
+   "fonte": "MercoPress (com EFE e El País)",
+   "url": "https://en.mercopress.com/2026/11/30/brazil-to-defend-joint-negotiation-in-montevideo-against-argentina-and-uruguay-s-separate-deals",
+   "img": "https://en.mercopress.com/data/cache/noticias/112271/600x315/ddhh-mercosur.jpg",
+   "imgCredit": "Foto: MercoPress",
+   "curso": false,
+   "ce": {
+    "s": "Pela Decisão CMC nº 32/2000, os Estados Partes do Mercosul se comprometeram a negociar em conjunto acordos comerciais com terceiros países que concedam preferências tarifárias.",
+    "ans": "C",
+    "exp": "A decisão, de 2000, reafirmou o compromisso de negociar em bloco, coerente com a união aduaneira e a TEC. É ela que Uruguai e Argentina querem flexibilizar."
+   }
+  },
+  {
+   "id": "2026-12-02-2",
+   "materia": "Política Internacional",
+   "edital": "13.10; 13.1",
+   "titulo": "Chanceleres da OTAN se reúnem em Bruxelas pela 1ª vez desde a cúpula de Ancara e cobram mais ajuda à Ucrânia",
+   "resumo": "Os ministros das Relações Exteriores da OTAN se reúnem hoje (2/12) em Bruxelas, pela primeira vez desde a cúpula de Ancara, para revisar a meta de 70 bilhões de euros por ano em apoio à Ucrânia, da qual ainda faltam vários bilhões. O secretário-geral Mark Rutte pediu melhor divisão de encargos entre os aliados e disse que a defesa antiaérea segue chegando pelo PURL, mecanismo pelo qual os aliados compram armas americanas para Kiev, que já soma cerca de US$ 10 bilhões. A agenda inclui o Conselho OTAN–Ucrânia, com o chanceler Andrii Sybiha e a chefe da diplomacia da UE, Kaja Kallas, e respostas às ameaças híbridas russas. Na véspera, o Canadá sancionou 41 entidades e uma pessoa ligadas ao programa de mísseis da Rússia.",
+   "porque": "A reunião mostra a OTAN tentando sustentar a Ucrânia com dinheiro europeu e canadense, enquanto discute como dividir o custo com os EUA. Ameaças híbridas (sabotagem, ciberataques, desinformação) entram na agenda de segurança coletiva. O Brasil não integra a aliança, condena a invasão russa na ONU, mas não adere a sanções unilaterais e defende uma saída negociada, posição que costuma ser cobrada em PEB.",
+   "fonte": "Agence Europe",
+   "url": "https://agenceurope.eu/en/bulletin/article/13994/22/support-for-ukraine-and-fight-against-hybrid-threats-at-heart-of-2-december-nato-ministerial-meeting",
+   "curso": false,
+   "ce": {
+    "s": "Por participar do Conselho OTAN–Ucrânia, a Ucrânia está coberta pela cláusula de defesa coletiva do artigo 5º do Tratado de Washington.",
+    "ans": "E",
+    "exp": "A Ucrânia é parceira, não membro. O Conselho OTAN–Ucrânia é um fórum de consulta, e o artigo 5º só vale para os Estados que aderiram ao Tratado de Washington (1949)."
+   }
+  },
+  {
+   "id": "2026-12-02-3",
+   "materia": "Política Internacional",
+   "edital": "13.6; 13.11; 13.15",
+   "titulo": "Investigação da ONU conclui que Israel cometeu crimes de guerra no Líbano em 2026; Israel chama o relatório de 'tendencioso'",
+   "resumo": "Um relatório de 188 páginas do escritório de direitos humanos da ONU, divulgado em 1º/12 e baseado em mais de 350 entrevistas, concluiu que Israel cometeu crimes de guerra no Líbano entre março e junho de 2026. Entre eles, o deslocamento forçado em massa no sul do país e ataques com drones contra civis e socorristas identificáveis; alguns episódios podem configurar crimes contra a humanidade, e o texto recomenda investigações criminais. Em 8 de abril, ataques atingiram mais de 100 alvos em dez minutos, e o Líbano diz que pelo menos 370 pessoas morreram. Israel afirma que mirou combatentes do Hezbollah, que as ordens de retirada protegiam civis, e seu embaixador em Genebra chamou o relatório de 'ode ao Hezbollah'.",
+   "porque": "O caso aplica o Direito Internacional Humanitário: distinção entre civis e combatentes, proporcionalidade e proibição de deslocamento forçado, tipificado no art. 8º do Estatuto de Roma. Como nem Israel nem o Líbano são partes do Estatuto, a responsabilização depende de outros caminhos, o que alimenta o debate sobre a eficácia da justiça internacional. O Brasil tem a maior comunidade de origem libanesa do mundo e comandou por quase dez anos a Força-Tarefa Marítima da UNIFIL.",
+   "fonte": "Agência Brasil (com Reuters)",
+   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/israel-cometeu-crimes-de-guerra-no-libano-mostra-investigacao-da-onu",
+   "img": "https://imagens.ebc.com.br/p8Ub_iwCkWt2sOIhf4wWCmpneUE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/01/2026-12-01t110356z_1_lynxmpemb02z9_rtroptp_4_un-rights-lebanon.jpg?itok=N8z-6NKv",
+   "imgCredit": "Foto: Reuters/Agência Brasil",
+   "curso": false,
+   "ce": {
+    "s": "O Brasil comandou, entre 2011 e 2020, a Força-Tarefa Marítima da UNIFIL, a missão de paz da ONU no Líbano.",
+    "ans": "C",
+    "exp": "A Marinha do Brasil liderou a força-tarefa marítima da UNIFIL de 2011 a 2020. Criada em 2006, ela foi a primeira força naval a integrar uma missão de paz da ONU."
+   }
+  },
+  {
+   "id": "2026-12-02-4",
+   "materia": "Política Internacional",
+   "edital": "13.10; 13.8",
+   "titulo": "Catar diz que tenta reabrir a negociação EUA–Irã, mas Trump afirma não buscar acordo, enquanto seguem o bloqueio e as minas em Ormuz",
+   "resumo": "Em 1º/12, Ibrahim Al Hashmi, da chancelaria do Catar, disse que há 'comunicações em curso entre todas as partes' para retomar a negociação entre EUA e Irã, mediada por Catar e Paquistão. No mesmo dia, Trump disse que os EUA 'não estão buscando' um acordo com Teerã. A guerra começou em fevereiro com ataques de EUA e Israel; houve cessar-fogo em abril e um memorando em junho, desfeito pela disputa sobre Ormuz. Hoje os EUA bloqueiam os portos iranianos, o Irã exige que os navios sigam uma rota definida por suas forças, e dois petroleiros bateram em minas em 29/11; o Brent subiu a cerca de US$ 91 em 1º/12.",
+   "porque": "A crise mostra o peso dos mediadores médios (Catar e Paquistão) quando as potências se recusam a negociar diretamente, e o uso do controle de rotas marítimas como arma. Antes da guerra, cerca de um quinto do petróleo mundial passava por Ormuz. O Brasil é afetado pelo preço do petróleo e dos fertilizantes, e o Irã é um dos maiores compradores de milho brasileiro; a posição brasileira tem sido pedir cessar-fogo e respeito à Carta da ONU.",
+   "fonte": "Al Jazeera e The Times of Israel (com AFP)",
+   "url": "https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-01T170636Z_1043208715_RC24ZOA39T2V_RTRMADP_3_USA-TRUMP-1796148485.jpg?resize=1920%2C1440",
+   "imgCredit": "Foto: Al Jazeera",
+   "curso": false,
+   "ce": {
+    "s": "O Estreito de Ormuz liga o Golfo Pérsico ao Golfo de Omã e, antes da guerra de 2026, por ele passava cerca de um quinto do petróleo consumido no mundo.",
+    "ans": "C",
+    "exp": "O estreito, entre o Irã e Omã, é a única saída marítima dos grandes produtores do Golfo, o que explica o impacto de qualquer bloqueio sobre o preço do petróleo."
+   }
+  },
+  {
+   "id": "2026-12-02-5",
+   "materia": "Política Internacional",
+   "edital": "13.10; 13.6",
+   "titulo": "Eisenkot fecha acordos com todo o 'bloco da mudança' e se aproxima de tirar Netanyahu do poder; Lapid deve ser o chanceler",
+   "resumo": "Em 1º/12, o ex-chefe do Estado-Maior Gadi Eisenkot, líder do partido Yashar, anunciou acordos de coalizão com todos os partidos do chamado bloco da mudança: o B'Yachad, de Naftali Bennett e Yair Lapid, o Yisrael Beiteinu, de Avigdor Lieberman, e os Democratas, de Yair Golan. O grupo soma 48 das 120 cadeiras do Knesset, e o prazo dado pelo presidente Isaac Herzog para formar governo vence em 6/12. Segundo a i24NEWS, Bennett deve ficar com as Finanças e Lapid com as Relações Exteriores. Sem maioria própria, Eisenkot pode formar um governo minoritário, apoiado de fora por partidos ultraortodoxos ou árabes.",
+   "porque": "Seria o 38º governo de Israel e o fim do longo ciclo de Netanyahu, com reflexos na guerra contra o Irã, na força internacional para Gaza, nos assentamentos da Cisjordânia e na relação com os EUA. Para o Brasil, que retirou seu embaixador de Tel Aviv em 2024 e defende o Estado palestino, uma troca de governo pode abrir espaço para recompor a relação bilateral.",
+   "fonte": "i24NEWS",
+   "url": "https://www.i24news.tv/en/news/israel/politics/artc-eisenkot-seals-change-bloc-coalition-pacts-as-emerging-cabinet-lineup-takes-shape",
+   "img": "https://cdn.i24news.tv/uploads/67/5d/01/50/ff/cb/40/55/45/1f/3f/16/d4/00/96/3a/675d0150ffcb4055451f3f16d400963a.jpg",
+   "imgCredit": "Foto: i24NEWS",
+   "curso": false,
+   "ce": {
+    "s": "Em Israel, um novo governo só pode tomar posse se os partidos de sua coalizão formal somarem pelo menos 61 das 120 cadeiras do Knesset.",
+    "ans": "E",
+    "exp": "O voto de confiança exige maioria simples dos deputados presentes. Um governo minoritário pode ser aprovado com apoio externo ou abstenções; em 2021, o governo Bennett–Lapid passou por 60 a 59."
+   }
+  }
+ ]
+}

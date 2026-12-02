@@ -34,10 +34,11 @@
   "hm-imperialismo-africa",
   "hm-absolutismo-iluminismo",
   "pi-brasil-india-africa-sul",
-  "pi-brasil-japao-russia"
+  "pi-brasil-japao-russia",
+  "hm-diretorio-napoleao"
  ],
  "kind": "sync",
- "lastRun": "2026-12-01T09:30:00+00:00",
+ "lastRun": "2026-12-02T09:30:00+00:00",
  "processed": {
   "2f60520afdf5455fadd99c10fd26182f": {
    "deck": "hb-america-portuguesa",
