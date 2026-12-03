@@ -5,7 +5,7 @@
  "edital": "13",
  "week": "2026-W49",
  "notionUrl": "",
- "updatedAt": "2026-12-02",
+ "updatedAt": "2026-12-03",
  "items": [
   {
    "id": "c1",
@@ -261,12 +261,102 @@
    "q": "Quem lidera o 'bloco da mudança' em Israel e qual o prazo para formar governo?",
    "a": "Gadi Eisenkot (Yashar), com Bennett e Lapid (B'Yachad), Lieberman e Golan: 48 das 120 cadeiras. O prazo dado por Herzog vence em 6/12/2026.",
    "exp": "Lapid deve ser o chanceler; um governo minoritário pode passar com maioria simples no voto de confiança."
+  },
+  {
+   "id": "c18",
+   "t": "c",
+   "s": "O Tratado do Espaço Exterior (1967) proíbe colocar em órbita armas nucleares ou outras armas de destruição em massa, mas não proíbe expressamente armas antissatélite convencionais.",
+   "ans": "C",
+   "exp": "O art. IV veda armas de destruição em massa em órbita e bases militares em corpos celestes. Armas cinéticas ou de energia dirigida contra satélites não são vedadas; propostas como o PPWT (Rússia e China) nunca avançaram.",
+   "ctx": "Petit Journal: arma antissatélite chinesa, diesel russo, refinarias, população dos EUA e Azerbaijão"
+  },
+  {
+   "id": "f18",
+   "t": "f",
+   "q": "Quais são os temas do Petit Journal BP 1191 (2/12)?",
+   "a": "Teste antissatélite chinês denunciado pelo Pentágono, fracasso da importação de diesel russo pelos EUA, ataques ucranianos ao refino russo, possível queda da população americana e fim das sanções dos EUA ao Azerbaijão.",
+   "exp": "O diesel recusado pelos EUA foi para o Brasil, grande comprador do produto russo."
+  },
+  {
+   "id": "c19",
+   "t": "c",
+   "s": "Nas sondagens informais do Conselho de Segurança para secretário-geral, um voto desfavorável de um membro permanente equivale formalmente a um veto.",
+   "ans": "E",
+   "exp": "As sondagens não são vinculantes e só sinalizam apoio. O veto só existe na votação formal da resolução que recomenda o nome à Assembleia Geral (art. 97 da Carta).",
+   "ctx": "Sucessão de Guterres segue travada: Grynspan lidera a 10ª sondagem do Conselho de Segurança, mas enfrenta oposição de dois membros permanentes"
+  },
+  {
+   "id": "f19",
+   "t": "f",
+   "q": "Quem lidera a disputa pela sucessão de Guterres e por que ela trava?",
+   "a": "Rebeca Grynspan (Costa Rica), com 11 votos na 10ª sondagem, mas dois membros permanentes contra; seguem Nusseibeh (EAU), Rodrigues-Birkett (Guiana) e Grossi (Argentina).",
+   "exp": "Mandato de Guterres acaba em 31/12; nomeação pela AG por recomendação do CS (art. 97)."
+  },
+  {
+   "id": "c20",
+   "t": "c",
+   "s": "O Acordo sobre Medidas Sanitárias e Fitossanitárias (SPS) da OMC permite que um membro adote proteção mais rigorosa que os padrões internacionais, desde que haja justificativa científica ou avaliação de risco.",
+   "ans": "C",
+   "exp": "O Acordo SPS admite nível de proteção acima dos padrões do Codex Alimentarius, mas exige base científica e veda o uso disfarçado da medida como barreira ao comércio.",
+   "ctx": "Brasil cobra da UE decisão 'estritamente técnica' para voltar a exportar frango e mel, em meio a atrito com Macron"
+  },
+  {
+   "id": "f20",
+   "t": "f",
+   "q": "Por que o Brasil está fora da lista europeia de exportadores de frango e mel?",
+   "a": "A UE suspendeu as importações alegando controle insuficiente de antimicrobianos; o Brasil diz ter cumprido as exigências e cobra decisão técnica do comitê Scopaff.",
+   "exp": "O Brasil vê protecionismo e invoca a OMC (Acordo SPS) e o acordo Mercosul–UE."
+  },
+  {
+   "id": "c21",
+   "t": "c",
+   "s": "A Turquia foi excluída do programa do caça F-35 em 2019 por ter adquirido o sistema antiaéreo russo S-400 e, em 2020, os EUA sancionaram sua agência de indústria de defesa com base na CAATSA.",
+   "ans": "C",
+   "exp": "A CAATSA (2017) prevê sanções a quem faça transações relevantes com o setor de defesa russo. A Turquia foi o primeiro membro da OTAN alvo dessas sanções.",
+   "ctx": "Trump diz que Turquia vai abrir mão do S-400 russo para voltar a comprar caças F-35; Ancara ainda não confirma"
+  },
+  {
+   "id": "f21",
+   "t": "f",
+   "q": "O que Trump anunciou sobre Turquia, S-400 e F-35?",
+   "a": "Que Ancara aceitou se desfazer do S-400 russo, o que permitiria voltar a comprar F-35; a venda depende de certificação ao Congresso.",
+   "exp": "Turquia saiu do programa em 2019 e foi sancionada pela CAATSA em 2020."
+  },
+  {
+   "id": "c22",
+   "t": "c",
+   "s": "O Quad para o Sudão, grupo mediador liderado pelos EUA, reunia Arábia Saudita, Emirados Árabes Unidos e Catar.",
+   "ans": "E",
+   "exp": "O quarto membro era o Egito, não o Catar. Egito e Emirados são vistos como próximos de lados diferentes do conflito (Exército e RSF, respectivamente).",
+   "ctx": "Emirados deixam o Quad, grupo dos EUA que tenta mediar a guerra no Sudão, alegando falta de consenso sobre trégua e transição civil"
+  },
+  {
+   "id": "f22",
+   "t": "f",
+   "q": "Quem formava o Quad para o Sudão e quem saiu?",
+   "a": "EUA, Arábia Saudita, Egito e Emirados; os Emirados saíram em 2/12, alegando falta de consenso.",
+   "exp": "Os EAU são acusados de apoiar as RSF; o Exército sudanês saudou a saída."
+  },
+  {
+   "id": "c23",
+   "t": "c",
+   "s": "Restrições à exportação adotadas por razões de segurança nacional podem ser justificadas na OMC pela exceção do art. XXI do GATT.",
+   "ans": "C",
+   "exp": "O art. XXI permite medidas 'necessárias à proteção de interesses essenciais de segurança'. No caso Rússia – Trânsito (2019), o painel decidiu que sua invocação pode ser revista pela OMC, ou seja, não é totalmente autojulgada.",
+   "ctx": "China impõe controles de exportação a robôs humanoides e componentes, dias depois de os EUA alertarem empresas sobre riscos no país"
+  },
+  {
+   "id": "f23",
+   "t": "f",
+   "q": "O que a China restringiu em 30/11–1/12 e por quê?",
+   "a": "A exportação de robôs humanoides e de pernas, juntas, software e tecnologia (licença obrigatória a partir de 29/12), como trunfo na disputa com os EUA.",
+   "exp": "Trégua comercial EUA–China em discussão no G20 de Miami."
   }
  ],
  "resumo": [
   {
    "k": "capa",
-   "b": "Espanha à direita, Mercosul em teste, Israel sem Netanyahu, Ormuz e a ONU contra Israel"
+   "b": "Mercosul em teste, ONU sem sucessor, Israel sem Netanyahu e a energia como arma"
   },
   {
    "t": "Espanha: PP depende do Vox",
@@ -297,12 +387,12 @@
    ]
   },
   {
-   "t": "Kim em Pequim",
-   "b": "Primeira visita de Estado de um líder norte-coreano à China desde 1982. Pequim tenta recuperar peso sobre Pyongyang, que se aproximou de Moscou, antes do G20 de Miami.",
+   "t": "ONU: sucessão travada",
+   "b": "Na 10ª sondagem (30/11), Grynspan teve 11 votos, mas dois permanentes contra; Nusseibeh, Rodrigues-Birkett e Grossi vêm atrás. Guterres sai em 31/12.",
    "l": [
-    "Coreia do Norte fora do TNP desde 2003",
-    "Kim quer ser aceito como potência nuclear",
-    "China como possível mediadora com os EUA"
+    "AG nomeia por recomendação do CS",
+    "Sondagem não é veto formal",
+    "3 dos 4 mais votados são latinos"
    ]
   },
   {
@@ -324,32 +414,32 @@
    ]
   },
   {
-   "t": "OTAN, Ucrânia e Duterte",
-   "b": "Chanceleres da OTAN revisam em 2/12 a meta de 70 bi de euros/ano para Kiev. No TPI, Duterte se declarou inocente de crimes contra a humanidade na 'guerra às drogas'.",
+   "t": "Turquia, Sudão e sanções",
+   "b": "Trump diz que a Turquia trocará o S-400 russo por F-35, sob certificação do Congresso. Os Emirados, acusados de apoiar as RSF, deixaram o Quad que media a guerra no Sudão.",
    "l": [
-    "Ucrânia é parceira, não membro",
-    "PURL: aliados compram armas dos EUA",
-    "Saída do Estatuto não é retroativa (art. 127)"
+    "CAATSA sancionou a Turquia em 2020",
+    "Quad: EUA, Arábia Saudita, Egito, EAU",
+    "UE adia volta do frango brasileiro"
    ]
   },
   {
-   "t": "Economia global sob tensão",
-   "b": "O IDH avançou no menor ritmo fora da pandemia e a pobreza multidimensional subiu. A OPEP+ manteve cotas; nos EUA, democratas discutem retomar o poder tarifário do Congresso.",
+   "t": "China: Kim, robôs e espaço",
+   "b": "Kim Jong Un fez a primeira visita de Estado à China desde 1982. Pequim impôs licença para exportar robôs e foi acusada pelos EUA de testar arma antissatélite.",
    "l": [
-    "IDH: saúde, educação e renda (PNUD)",
-    "Brasil na Carta da OPEP+, sem cotas",
-    "Tarifas: poder do Congresso, delegado ao presidente"
+    "Tratado do Espaço só veta armas de destruição em massa",
+    "Exceção de segurança: art. XXI do GATT",
+    "Trump e Xi no G20 de Miami"
    ]
   },
   {
    "k": "fim",
    "t": "Pegadinhas que caem",
    "l": [
-    "IDH é do PNUD, não do Banco Mundial",
     "CMC 32/2000 obriga negociar em bloco: acordo isolado fura a TEC",
-    "Ucrânia não está coberta pelo art. 5º da OTAN",
+    "Sondagem do CS não é veto; veto só na votação formal",
+    "Quad do Sudão tinha o Egito, não o Catar",
     "Governo israelense não precisa de 61 cadeiras na coalizão formal",
-    "Secretário-geral da ONU: AG nomeia por recomendação do CS (art. 97)"
+    "Tratado do Espaço (1967) não proíbe armas antissatélite convencionais"
    ]
   }
  ]

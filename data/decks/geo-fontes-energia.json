@@ -4,7 +4,7 @@
  "assunto": "Fontes de energia no mundo",
  "edital": "3.3",
  "notionUrl": "https://app.notion.com/p/3f977560e5fa80489361dbe3f9c667ff",
- "updatedAt": "2026-10-21",
+ "updatedAt": "2026-12-03",
  "items": [
   {
    "id": "f1",
@@ -291,6 +291,78 @@
    "ans": "E",
    "exp": "Há impacto visual, ruído e risco para aves e morcegos.",
    "trap": 1
+  },
+  {
+   "id": "c14",
+   "t": "c",
+   "s": "No Brasil, o setor sucroalcooleiro, além da produção de açúcar e álcool, tem intensificado a geração de energia a partir da queima da biomassa da cana, o que representa uma alternativa ao tradicional modelo de energia hidrelétrica.",
+   "ans": "C",
+   "exp": "A cogeração com bagaço de cana abastece as usinas e vende excedentes à rede, complementando a hidreletricidade sobretudo na seca, época da safra no Centro-Sul.",
+   "ano": 2017,
+   "prova": "Prova objetiva · Q27 item 3"
+  },
+  {
+   "id": "c15",
+   "t": "c",
+   "s": "A China e a União Europeia adotaram políticas de geração de energia e de desenvolvimento de tecnologias limpas como estratégias para o cumprimento do acordo de Paris (2015), e a competição entre países na geração de energia limpa poderá ser um dos elementos de reordenamento do território, da produção e da competitividade entre países no mundo globalizado.",
+   "ans": "C",
+   "exp": "Renováveis viraram política industrial: a China domina cadeias de painéis solares, baterias e eólicas, e a UE aposta na transição energética como vantagem competitiva.",
+   "ano": 2017,
+   "prova": "Prova objetiva · Q27 item 2"
+  },
+  {
+   "id": "c16",
+   "t": "c",
+   "s": "Um dos pontos de discordância que justifica a saída do Reino Unido do bloco europeu é a visão dicotômica no que se refere às políticas de geração de energia e uso de fontes alternativas na matriz energética dos países do bloco: o Reino Unido defende o uso intensivo do carvão mineral, considerado altamente poluente, porém abundante no arquipélago britânico e de baixo custo de geração de energia, enquanto a União Europeia defende fontes alternativas como as energias solar e eólica e a produzida a partir de biocombustíveis.",
+   "ans": "E",
+   "exp": "O Brexit não teve a energia como motivo. O Reino Unido vinha reduzindo o carvão (fechou a última usina a carvão em 2024) e expandindo a eólica offshore.",
+   "ano": 2017,
+   "prova": "Prova objetiva · Q27 item 4"
+  },
+  {
+   "id": "c17",
+   "t": "c",
+   "s": "A história do desenvolvimento da produção de energia e da logística no país, atrelada à história da formação territorial nacional, resulta na produção de espacialidades técnicas, notoriamente, na denominada Região Concentrada brasileira.",
+   "ans": "C",
+   "exp": "Na Região Concentrada (Sul e Sudeste, na regionalização de Milton Santos) adensaram-se usinas, redes de transmissão, rodovias e portos: o meio técnico-científico-informacional.",
+   "ano": 2017,
+   "prova": "Prova objetiva · Q24 item 2"
+  },
+  {
+   "id": "c18",
+   "t": "c",
+   "s": "A política russa de exportação de petróleo e gás natural é um fator geopolítico de poder no cenário mundial e o país compartilha da política norte-americana e da Organização dos Países Produtores e Exportadores de Petróleo — do qual é membro participante —, contrária ao acordo do clima de Paris.",
+   "ans": "E",
+   "exp": "A Rússia não é membro da OPEP (coordena-se com ela no formato OPEP+, desde 2016) e ratificou o Acordo de Paris em 2019.",
+   "ano": 2018,
+   "prova": "Manhã · Q26 item 1"
+  },
+  {
+   "id": "c19",
+   "t": "c",
+   "s": "A Sibéria, porção asiática do território russo, é rica em recursos minerais, com destaques para petróleo, gás natural, carvão mineral e minério de ferro, e sua localização geográfica em relação à China e ao Japão, grandes consumidores de minérios, é estratégica para a economia russa.",
+   "ans": "C",
+   "exp": "Gasodutos como o Power of Siberia e exportações de carvão e petróleo para o Pacífico reforçam o 'pivô para a Ásia' da Rússia.",
+   "ano": 2018,
+   "prova": "Manhã · Q26 item 2"
+  },
+  {
+   "id": "c20",
+   "t": "c",
+   "s": "As gigantescas reservas de petróleo e gás natural em poder da Rússia sustentam a economia desse país, bem como a expansão de sua influência geopolítica para outras regiões do mundo, como o Oriente Médio e a Europa.",
+   "ans": "C",
+   "exp": "Hidrocarbonetos respondem por grande parte das exportações e da receita federal russa e servem de instrumento de influência (dependência europeia do gás antes de 2022, OPEP+).",
+   "ano": 2018,
+   "prova": "Manhã · Q26 item 3"
+  },
+  {
+   "id": "c21",
+   "t": "c",
+   "s": "A anexação da península da Criméia, no mar Negro, é fator de conflito entre Rússia, Ucrânia e demais países do Cáucaso. O conflito entre os países provocou o êxodo da população da Criméia, em grande parte ucraniana e muçulmana, para outros países, como Geórgia, Armênia e Cazaquistão, de maioria muçulmana e forte sentimento contra a Rússia.",
+   "ans": "E",
+   "exp": "A população da Crimeia é majoritariamente russa étnica (tártaros muçulmanos são minoria), e Geórgia e Armênia são de maioria cristã. Os deslocados foram sobretudo para a Ucrânia continental.",
+   "ano": 2018,
+   "prova": "Manhã · Q26 item 4"
   }
  ],
  "resumo": [

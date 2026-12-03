@@ -1,0 +1,368 @@
+{
+ "kind": "deck",
+ "materia": "Geografia",
+ "assunto": "A logística no espaço mundial e brasileiro",
+ "edital": "3.3",
+ "notionUrl": "https://app.notion.com/p/42a77560e5fa809283cbc0a94a6e89d4",
+ "updatedAt": "2026-12-03",
+ "items": [
+  {
+   "id": "f1",
+   "t": "f",
+   "q": "Quais critérios orientam a escolha do modal de transporte?",
+   "a": "Distância, valor unitário da mercadoria, volume e peso da carga, urgência e perecibilidade, além das condições geográficas do trajeto.",
+   "exp": "Granéis de baixo valor (soja, minério) vão por navio, trem ou hidrovia; produtos caros, leves e urgentes (eletrônicos, fármacos) justificam o avião."
+  },
+  {
+   "id": "f2",
+   "t": "f",
+   "q": "O que é intermodalidade?",
+   "a": "A combinação de dois ou mais modais numa mesma cadeia de transporte, aproveitando o que cada um faz melhor (ex.: caminhão até o terminal, trem até o porto, navio até o destino).",
+   "exp": "Na multimodalidade, há um único contrato e um único operador (OTM) responsável por todo o trajeto."
+  },
+  {
+   "id": "f3",
+   "t": "f",
+   "q": "Por que o contêiner revolucionou a logística?",
+   "a": "Padronizou a unidade de carga, reduziu o manuseio e o tempo nos portos e permitiu passar a mesma caixa do navio ao trem e ao caminhão sem reabrir a carga.",
+   "exp": "A padronização (medida em TEU, o contêiner de 20 pés) barateou o frete e foi base da globalização produtiva."
+  },
+  {
+   "id": "f4",
+   "t": "f",
+   "q": "O que é um ponto de estrangulamento (chokepoint) marítimo? Dê exemplos.",
+   "a": "Passagem estreita por onde circula grande parte do comércio mundial e que, se bloqueada, afeta toda a cadeia: Ormuz, Malaca, Bab el-Mandeb, Suez, Panamá, Bósforo.",
+   "exp": "Ormuz escoa o petróleo do Golfo Pérsico; Suez liga o Mediterrâneo ao Mar Vermelho; Malaca liga o Índico ao Pacífico."
+  },
+  {
+   "id": "f5",
+   "t": "f",
+   "q": "Qual foi a primeira ferrovia do Brasil?",
+   "a": "A Estrada de Ferro Mauá (1854), de Irineu Evangelista de Sousa, entre o Porto de Mauá, no fundo da Baía de Guanabara, e a Raiz da Serra, a caminho de Petrópolis.",
+   "exp": "Tinha cerca de 14,5 km e servia à subida da serra rumo à cidade de veraneio da família imperial."
+  },
+  {
+   "id": "f6",
+   "t": "f",
+   "q": "Por que as ferrovias do século XIX não integraram o território brasileiro?",
+   "a": "Eram em grande parte privadas, voltadas a escoar produtos de exportação (sobretudo café) do interior para os portos, e usavam bitolas diferentes.",
+   "exp": "O resultado foram linhas isoladas ligando zonas produtoras ao litoral, típicas de uma economia de 'arquipélagos' regionais."
+  },
+  {
+   "id": "f7",
+   "t": "f",
+   "q": "O que foi a RFFSA?",
+   "a": "A Rede Ferroviária Federal S.A., criada em 1957 (governo JK) para reunir ferrovias da União. Muitos ramais deficitários foram fechados, e a malha foi concedida à iniciativa privada nos anos 1990.",
+   "exp": "A estatização não significou expansão: o projeto desenvolvimentista de JK priorizou rodovias e a indústria automobilística."
+  },
+  {
+   "id": "f8",
+   "t": "f",
+   "q": "Como funciona a numeração das rodovias federais (BR)?",
+   "a": "O primeiro algarismo indica o tipo: 0 radiais (partem de Brasília), 1 longitudinais (norte–sul), 2 transversais (leste–oeste), 3 diagonais e 4 ligações.",
+   "exp": "Ex.: BR-040 (radial), BR-116 (longitudinal), BR-230 Transamazônica (transversal), BR-364 (diagonal)."
+  },
+  {
+   "id": "f9",
+   "t": "f",
+   "q": "Qual o papel da Ferrovia Norte-Sul?",
+   "a": "Iniciada em 1987 (governo Sarney), liga Açailândia (MA) a Estrela d'Oeste (SP) e se conecta à Estrada de Ferro Carajás e à malha paulista, permitindo levar cargas do Porto de Itaqui (São Luís) até Santos por trilhos.",
+   "exp": "É eixo de escoamento de grãos do Centro-Oeste e do Matopiba; a extensão para o Sul ainda não foi construída."
+  },
+  {
+   "id": "f10",
+   "t": "f",
+   "q": "O que é o Arco Norte?",
+   "a": "O conjunto de portos e terminais de transbordo do Norte e do Nordeste setentrional (Itacoatiara, Santarém, Miritituba, Barcarena, Itaqui, Santana) usados para escoar grãos do Centro-Oeste.",
+   "exp": "Reduz a distância rodoviária até Santos e Paranaguá; depende da BR-163 e de hidrovias como Tapajós e Madeira, com impactos sobre terras indígenas."
+  },
+  {
+   "id": "f11",
+   "t": "f",
+   "q": "Qual a diferença entre rios de planície e de planalto para a navegação?",
+   "a": "Rios de planície (Amazonas, Paraguai) são naturalmente navegáveis; rios de planalto (São Francisco, Paraná, Tietê) têm desníveis e quedas, que favorecem hidrelétricas mas exigem eclusas para navegar.",
+   "exp": "A hidrovia Tietê-Paraná só funciona graças às eclusas das barragens."
+  },
+  {
+   "id": "f12",
+   "t": "f",
+   "q": "O que é cabotagem e por que é subutilizada no Brasil?",
+   "a": "Navegação entre portos do mesmo país ao longo da costa. Apesar de população e economia serem majoritariamente litorâneas, a opção histórica pelo caminhão, os custos portuários e a burocracia limitam seu uso.",
+   "exp": "A Lei 14.301/2022 (BR do Mar) buscou ampliar a oferta de navios na cabotagem."
+  },
+  {
+   "id": "f13",
+   "t": "f",
+   "q": "O que são o Gasbol e Vaca Muerta?",
+   "a": "O Gasbol é o gasoduto Bolívia–Brasil (operação desde 1999), de Santa Cruz de la Sierra ao Rio Grande do Sul, passando por São Paulo. Vaca Muerta é a grande formação de gás e óleo de xisto na província de Neuquén, Argentina.",
+   "exp": "Com o declínio da produção boliviana, o gás argentino de Vaca Muerta passou a ser visto como alternativa para abastecer o Brasil."
+  },
+  {
+   "id": "f14",
+   "t": "f",
+   "q": "Por que Singapura, Dubai e Roterdã são hubs logísticos?",
+   "a": "Pela posição: Singapura no Estreito de Malaca; Dubai entre Europa, Ásia e África, com o porto de Jebel Ali e um grande hub aéreo; Roterdã na foz do Reno-Mosa, porta de entrada da hinterlândia europeia.",
+   "exp": "Localização somada a investimento em infraestrutura transforma posição geográfica em centralidade logística."
+  },
+  {
+   "id": "m1",
+   "t": "m",
+   "q": "Qual destas cargas mais justifica o uso do transporte aéreo?",
+   "opts": [
+    "Smartphones",
+    "Minério de ferro",
+    "Soja em grão",
+    "Petróleo bruto"
+   ],
+   "ans": 0,
+   "exp": "Alto valor unitário, baixo peso e urgência compensam o frete aéreo caro; granéis de baixo valor vão por navio, trem ou hidrovia."
+  },
+  {
+   "id": "m2",
+   "t": "m",
+   "q": "Qual estreito liga o Golfo Pérsico ao Golfo de Omã e é rota de grande parte do petróleo exportado pelo Golfo?",
+   "opts": [
+    "Ormuz",
+    "Malaca",
+    "Bab el-Mandeb",
+    "Bósforo"
+   ],
+   "ans": 0,
+   "exp": "Malaca liga o Índico ao Pacífico; Bab el-Mandeb, o Mar Vermelho ao Golfo de Áden; Bósforo, o Mar Negro ao de Mármara."
+  },
+  {
+   "id": "m3",
+   "t": "m",
+   "q": "Uma rodovia federal com prefixo 0 (ex.: BR-040) é:",
+   "opts": [
+    "radial, partindo de Brasília",
+    "longitudinal, no sentido norte–sul",
+    "transversal, no sentido leste–oeste",
+    "diagonal"
+   ],
+   "ans": 0,
+   "exp": "1 = longitudinal, 2 = transversal, 3 = diagonal, 4 = ligação."
+  },
+  {
+   "id": "m4",
+   "t": "m",
+   "q": "Qual ferrovia liga a Serra dos Carajás (PA) ao porto de Ponta da Madeira, em São Luís (MA)?",
+   "opts": [
+    "Estrada de Ferro Carajás",
+    "Estrada de Ferro Vitória-Minas",
+    "Ferrovia de Integração Oeste-Leste (FIOL)",
+    "Ferrovia Transnordestina"
+   ],
+   "ans": 0,
+   "exp": "A EFC, operada pela Vale, escoa minério de ferro e se conecta à Ferrovia Norte-Sul em Açailândia."
+  },
+  {
+   "id": "m5",
+   "t": "m",
+   "q": "Qual é o principal objetivo do Arco Norte?",
+   "opts": [
+    "Escoar grãos do Centro-Oeste por portos do Norte, encurtando o trajeto rodoviário até os portos do Sul e do Sudeste",
+    "Integrar por trem as capitais amazônicas para o transporte de passageiros",
+    "Substituir as hidrovias amazônicas por rodovias pavimentadas",
+    "Ligar o Brasil ao Pacífico pela Rodovia Interoceânica"
+   ],
+   "ans": 0,
+   "exp": "O Arco Norte combina BR-163, hidrovias (Tapajós, Madeira) e portos como Miritituba, Santarém, Itacoatiara e Barcarena."
+  },
+  {
+   "id": "m6",
+   "t": "m",
+   "q": "O que explica a centralidade do Porto de Roterdã na Europa?",
+   "opts": [
+    "A posição na foz do Reno-Mosa, com acesso fluvial a uma ampla hinterlândia europeia",
+    "A proximidade do Estreito de Gibraltar",
+    "A localização às margens do Danúbio, longe do mar",
+    "A ligação direta com o Canal de Suez sem navegação oceânica"
+   ],
+   "ans": 0,
+   "exp": "O Reno liga Roterdã à Alemanha, à Suíça e à França, o que faz do porto a principal porta de entrada de mercadorias da Europa."
+  },
+  {
+   "id": "c1",
+   "t": "c",
+   "s": "No Brasil, o transporte rodoviário predominou a partir de meados do século XX, embora seja mais caro por tonelada-quilômetro em longas distâncias do que ferrovias e hidrovias.",
+   "ans": "C",
+   "exp": "A opção rodoviária, reforçada no governo JK com a indústria automobilística, foi política: estradas são mais baratas e rápidas de construir, mas o frete é mais caro para granéis em longas distâncias."
+  },
+  {
+   "id": "c2",
+   "t": "c",
+   "s": "As ferrovias brasileiras do século XIX formaram uma malha nacional integrada e de bitola padronizada, voltada ao abastecimento do mercado interno.",
+   "ans": "E",
+   "exp": "Eram linhas majoritariamente privadas, com bitolas diferentes, que ligavam zonas exportadoras (café) aos portos, sem integrar o território.",
+   "trap": 2
+  },
+  {
+   "id": "c3",
+   "t": "c",
+   "s": "A primeira ferrovia brasileira, inaugurada em 1854, ligava o Rio de Janeiro a São Paulo para escoar o café do Vale do Paraíba.",
+   "ans": "E",
+   "exp": "A Estrada de Ferro Mauá ligava o Porto de Mauá, no fundo da Baía de Guanabara, à Raiz da Serra, a caminho de Petrópolis. A data está certa; o trajeto, não.",
+   "trap": 4
+  },
+  {
+   "id": "c4",
+   "t": "c",
+   "s": "Nas rodovias federais, o prefixo 1 identifica as longitudinais, que cortam o país no sentido norte–sul, como a BR-116.",
+   "ans": "C",
+   "exp": "As radiais (prefixo 0) partem de Brasília; as transversais (2) seguem o sentido leste–oeste."
+  },
+  {
+   "id": "c5",
+   "t": "c",
+   "s": "Rios de planalto, como o São Francisco, são naturalmente mais navegáveis do que os rios de planície, porque o desnível do relevo favorece a correnteza.",
+   "ans": "E",
+   "exp": "É o contrário: rios de planície (Amazonas, Paraguai) são naturalmente navegáveis; os de planalto têm quedas e exigem eclusas, embora tenham grande potencial hidrelétrico.",
+   "trap": 2
+  },
+  {
+   "id": "c6",
+   "t": "c",
+   "s": "Pela extensão do território brasileiro, o transporte aéreo é sempre a opção mais eficiente para as exportações do país.",
+   "ans": "E",
+   "exp": "A pauta exportadora é dominada por granéis de baixo valor unitário (soja, minério, petróleo), que vão por navio; o avião só compensa para cargas caras, leves e urgentes.",
+   "trap": 1
+  },
+  {
+   "id": "c7",
+   "t": "c",
+   "s": "A padronização do contêiner reduziu custos de manuseio e facilitou a intermodalidade, pois a mesma unidade de carga passa do navio ao trem ou ao caminhão.",
+   "ans": "C",
+   "exp": "Essa fluidez é uma das bases técnicas da globalização produtiva."
+  },
+  {
+   "id": "c8",
+   "t": "c",
+   "s": "A maior movimentação de cargas da navegação interior brasileira ocorre na hidrovia Tietê-Paraná, graças ao peso econômico de São Paulo.",
+   "ans": "E",
+   "exp": "A bacia Amazônica (Amazonas, Madeira, Tapajós, Pará) concentra a maior parte da carga da navegação interior. A Tietê-Paraná é a principal hidrovia do Centro-Sul, mas movimenta bem menos.",
+   "trap": 5
+  },
+  {
+   "id": "c9",
+   "t": "c",
+   "s": "Projetos ferroviários recentes como a FIOL e a FICO destinam-se principalmente ao transporte de cargas do agronegócio e da mineração, e não ao de passageiros.",
+   "ans": "C",
+   "exp": "A malha ferroviária brasileira é quase toda de carga; faltam linhas de passageiros entre grandes cidades."
+  },
+  {
+   "id": "c10",
+   "t": "c",
+   "s": "O Canal do Panamá, cuja ampliação foi inaugurada em 2016, liga o Oceano Atlântico ao Oceano Índico.",
+   "ans": "E",
+   "exp": "Liga o Atlântico (Mar do Caribe) ao Pacífico. A data da ampliação está certa.",
+   "trap": 4
+  },
+  {
+   "id": "c11",
+   "t": "c",
+   "s": "A Ferrovia Norte-Sul, iniciada no governo Sarney, conecta-se à malha paulista, o que permite levar cargas do Maranhão até o Porto de Santos por trilhos.",
+   "ans": "C",
+   "exp": "Com a conexão à Estrada de Ferro Carajás em Açailândia e à malha paulista em Estrela d'Oeste, forma um corredor de São Luís a Santos."
+  },
+  {
+   "id": "c12",
+   "t": "c",
+   "s": "O gasoduto Bolívia–Brasil (Gasbol) atravessa o estado de São Paulo e chega ao Rio Grande do Sul.",
+   "ans": "C",
+   "exp": "Vai de Santa Cruz de la Sierra até Canoas (RS), passando por MS, SP, PR e SC."
+  }
+ ],
+ "resumo": [
+  {
+   "k": "capa",
+   "b": "Quem controla a circulação controla o espaço: logística, rotas e gargalos"
+  },
+  {
+   "t": "Técnica e circulação",
+   "b": "Para Milton Santos, a técnica transforma o espaço geográfico. Transportes e comunicações aumentam a fluidez do território e permitem ao capital escolher onde produzir e distribuir.",
+   "l": [
+    "Meio técnico-científico-informacional",
+    "Circular pesa tanto quanto produzir",
+    "Fluidez desigual entre regiões"
+   ]
+  },
+  {
+   "t": "Como escolher o modal",
+   "b": "A escolha depende de distância, valor unitário, volume, urgência e geografia do trajeto. Granéis baratos vão por navio, trem ou hidrovia; cargas caras e urgentes, por avião.",
+   "l": [
+    "Soja e minério: navio e trem",
+    "Smartphones: avião",
+    "Caminhão: porta a porta, caro no longo curso"
+   ],
+   "n": "Intermodalidade: combinar modais numa mesma cadeia."
+  },
+  {
+   "t": "Gargalos geopolíticos",
+   "b": "Estreitos e canais concentram o comércio mundial e viram alvo em crises: Ormuz (petróleo do Golfo), Suez e Bab el-Mandeb (Europa–Ásia), Malaca (Índico–Pacífico).",
+   "l": [
+    "Bloqueio eleva o frete e o petróleo",
+    "Pirataria no Chifre da África",
+    "Houthis e o Mar Vermelho",
+    "Contêiner e Panamá ampliado (2016)"
+   ]
+  },
+  {
+   "t": "Hubs globais",
+   "b": "Posição + infraestrutura criam hubs: Singapura em Malaca, Dubai entre três continentes, Roterdã na foz do Reno. A China investiu em portos e em trens de alta velocidade.",
+   "l": [
+    "China: maior rede de alta velocidade",
+    "Budapeste–Belgrado com capital chinês",
+    "Guarulhos, Manaus e Fortaleza no Brasil"
+   ]
+  },
+  {
+   "t": "Ferrovias no Brasil",
+   "b": "A primeira ferrovia (Mauá, 1854) ligava a Baía de Guanabara à Raiz da Serra. A malha do século XIX era privada, exportadora e sem bitola comum. A RFFSA (1957) fechou ramais.",
+   "l": [
+    "Linhas ligavam café ao porto",
+    "Bitolas diferentes",
+    "Concessões privadas nos anos 1990"
+   ]
+  },
+  {
+   "t": "A opção rodoviária",
+   "b": "A partir de JK, o país integrou o território por estradas, mais baratas e rápidas de construir. O frete encareceu para granéis em longas distâncias.",
+   "l": [
+    "BR-0xx: radiais de Brasília",
+    "BR-1xx: longitudinais (N–S)",
+    "BR-2xx: transversais (L–O)"
+   ]
+  },
+  {
+   "t": "Novos eixos de carga",
+   "b": "Ferrovia Norte-Sul (desde 1987) liga o Maranhão à malha paulista; FIOL, FICO e Transnordestina servem ao agro e à mineração. O Arco Norte escoa grãos por portos amazônicos.",
+   "l": [
+    "EF Carajás: minério até São Luís",
+    "BR-163 e hidrovia do Tapajós",
+    "Conflitos com terras indígenas"
+   ]
+  },
+  {
+   "t": "Hidrovias, cabotagem e dutos",
+   "b": "Rios de planície navegam naturalmente; os de planalto exigem eclusas. A bacia Amazônica concentra a carga fluvial. Cabotagem segue subutilizada; o Gasbol traz gás boliviano.",
+   "l": [
+    "Tietê-Paraná: eclusas nas barragens",
+    "BR do Mar (2022) para a cabotagem",
+    "Vaca Muerta: gás argentino"
+   ],
+   "n": "Rio de planalto = energia; rio de planície = navegação."
+  },
+  {
+   "k": "fim",
+   "t": "Pegadinhas que caem",
+   "l": [
+    "Maior carga fluvial: bacia Amazônica, não a Tietê-Paraná",
+    "Ferrovia do séc. XIX era exportadora e sem bitola comum",
+    "Mauá (1854): Guanabara–Raiz da Serra, não Rio–SP",
+    "Prefixo 0 = radial; 1 = longitudinal",
+    "Avião só compensa para carga cara e urgente"
+   ]
+  }
+ ]
+}

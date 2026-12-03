@@ -1,0 +1,146 @@
+{
+ "kind": "news",
+ "date": "2026-12-03",
+ "cards": [
+  {
+   "id": "2026-12-03-pj76794232",
+   "pj_guid": "76794232",
+   "podcast": "Petit Journal · BP 1191 · 30 min",
+   "materia": "Política Internacional",
+   "edital": "13.10; 6; 13.8",
+   "titulo": "Petit Journal: arma antissatélite chinesa, diesel russo, refinarias, população dos EUA e Azerbaijão",
+   "resumo": "Episódio de 02/12 com Tanguy Baghdadi e Daniel Sousa. Os tópicos abaixo resumem, com minhas palavras, o que foi discutido; as leituras e opiniões são dos apresentadores.",
+   "topicos": [
+    {
+     "t": "Pentágono acusa China de teste antissatélite",
+     "b": "Segundo o Departamento de Defesa dos EUA, a China testou no fim de outubro uma arma antissatélite cinética, sem explosivo, a cerca de 320 km de altitude. Pequim negou e disse defender o uso pacífico do espaço. Os apresentadores lembram que os tratados proíbem armas nucleares em órbita, mas não regulam armas convencionais contra satélites."
+    },
+    {
+     "t": "Trump confirma testes americanos no espaço",
+     "b": "Trump reagiu dizendo que os EUA lideram o espaço e também testam armas por lá, informação que os apresentadores consideram sensível. Lembram que ele criou a Força Espacial em 2019 e que satélites são alvo central numa guerra, por concentrarem comunicação e geolocalização."
+    },
+    {
+     "t": "Diesel russo não chegou aos EUA",
+     "b": "O plano de importar 300 mil toneladas de diesel russo para baixar os combustíveis antes das eleições de meio de mandato fracassou: empresas americanas recusaram o risco jurídico e de imagem. O último navio desviou para o Brasil, comprador tradicional do diesel russo."
+    },
+    {
+     "t": "Drones ucranianos atingem o refino russo",
+     "b": "Ataques a refinarias derrubaram em 24% a produção russa de gasolina em novembro, segundo dados citados no programa, e o país passou a importar combustível por mar e de Belarus, com limites de venda nos postos. A Rússia, por sua vez, mira o sistema elétrico ucraniano."
+    },
+    {
+     "t": "Impasse territorial na negociação",
+     "b": "Moscou exige a totalidade das quatro províncias anexadas por referendo em 2022, inclusive áreas que não controla; Kiev recusa entregar território não conquistado. Para os apresentadores, o referendo prende Putin internamente."
+    },
+    {
+     "t": "População dos EUA pode encolher",
+     "b": "Estudo da Brookings e do AEI estima que a saída de migrantes (deportações e desistências) pode superar o crescimento vegetativo e reduzir a população americana já em 2026, o que não ocorre desde 1918. Os apresentadores veem risco ao bônus demográfico, vantagem histórica dos EUA sobre a China."
+    },
+    {
+     "t": "Trump retira sanções ao Azerbaijão",
+     "b": "Ao receber Ilham Aliyev, Trump anunciou o fim das restrições impostas pelo Congresso ao Azerbaijão em 1992, durante a guerra com a Armênia. O acordo de paz Armênia–Azerbaijão ainda não foi assinado e depende de nova Constituição armênia; o corredor pelo sul da Armênia segue em disputa."
+    }
+   ],
+   "porque": "O episódio junta segurança espacial e controle de armamentos, a guerra na Ucrânia vista pela energia (com efeito direto sobre o Brasil, grande importador de diesel russo), demografia e migração como fonte de poder, e o Cáucaso como rota de energia e minerais críticos que contorna a Rússia.",
+   "ce": {
+    "s": "O Tratado do Espaço Exterior (1967) proíbe colocar em órbita armas nucleares ou outras armas de destruição em massa, mas não proíbe expressamente armas antissatélite convencionais.",
+    "ans": "C",
+    "exp": "O art. IV veda armas de destruição em massa em órbita e bases militares em corpos celestes. Armas cinéticas ou de energia dirigida contra satélites não são vedadas; propostas como o PPWT (Rússia e China) nunca avançaram."
+   },
+   "img": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/00abc407024f7578d01ec6636bef5913.jpg",
+   "imgCredit": "Arte: Petit Journal",
+   "url": "https://www.spreaker.com/episode/china-vai-para-o-espaco-bp-1191--76794232",
+   "fonte": "Petit Journal (podcast) · tópicos escritos a partir do episódio",
+   "curso": false
+  },
+  {
+   "id": "2026-12-03-1",
+   "materia": "Política Internacional",
+   "edital": "13.1; 13.14–13.15",
+   "titulo": "Sucessão de Guterres segue travada: Grynspan lidera a 10ª sondagem do Conselho de Segurança, mas enfrenta oposição de dois membros permanentes",
+   "resumo": "Na 10ª sondagem informal do Conselho de Segurança, em 30/11, a costarriquenha Rebeca Grynspan, secretária-geral da UNCTAD, teve 11 votos de incentivo e 4 contrários, dois deles de membros permanentes. Lana Nusseibeh (Emirados) e Carolyn Rodrigues-Birkett (Guiana) tiveram 8 votos favoráveis; o argentino Rafael Grossi, chefe da AIEA, caiu para 7, depois da polêmica pela nomeação de um russo para a agência. O mandato de António Guterres acaba em 31/12, e a disputa já igualou o recorde de sondagens de 1996. Sem acordo, as saídas seriam prorrogar Guterres, com o consentimento dele, ou nomear um interino.",
+   "porque": "Pelo art. 97 da Carta, a Assembleia Geral nomeia o secretário-geral por recomendação do Conselho, o que dá aos cinco permanentes poder de veto. A disputa mostra a rivalidade entre as potências travando até a escolha administrativa da ONU, num momento em que se pede a primeira mulher no cargo e a vez da América Latina, que só teve Pérez de Cuéllar (1982–91). Para o Brasil, a ONU é o principal palco multilateral, e três dos quatro mais votados são latino-americanos.",
+   "fonte": "The Tico Times; The National",
+   "url": "https://ticotimes.net/2026/12/01/rebeca-grynspan-tenth-un-secretary-general-straw-poll",
+   "img": "https://ticotimes.net/wp-content/uploads/2025/10/United-Nations-Rebecca.jpg",
+   "imgCredit": "Foto: The Tico Times",
+   "curso": false,
+   "ce": {
+    "s": "Nas sondagens informais do Conselho de Segurança para secretário-geral, um voto desfavorável de um membro permanente equivale formalmente a um veto.",
+    "ans": "E",
+    "exp": "As sondagens não são vinculantes e só sinalizam apoio. O veto só existe na votação formal da resolução que recomenda o nome à Assembleia Geral (art. 97 da Carta)."
+   }
+  },
+  {
+   "id": "2026-12-03-2",
+   "materia": "Política Internacional",
+   "edital": "13.8; 4",
+   "titulo": "Brasil cobra da UE decisão 'estritamente técnica' para voltar a exportar frango e mel, em meio a atrito com Macron",
+   "resumo": "O secretário de Comércio e Relações Internacionais do Ministério da Agricultura, Augusto Billi, disse em 2/12 que o Brasil cumpriu as exigências técnicas e espera que a União Europeia o devolva, em dezembro, à lista de países autorizados a exportar carne de aves e mel. A decisão cabe ao comitê permanente de plantas, animais e alimentos (Scopaff) da Comissão Europeia, que adiou a votação prevista para 17/11; a auditoria europeia concluiu que os controles brasileiros sobre antimicrobianos atendem às regras do bloco. Em 26/11, Itamaraty e Agricultura chamaram de desinformação a fala de Macron sobre carne brasileira 'dopada'.",
+   "porque": "Medidas sanitárias são a nova fronteira do protecionismo agrícola: o Brasil vê natureza política na restrição e diz que usá-la contraria as regras da OMC (Acordo SPS) e o espírito do acordo Mercosul–UE, em vigor provisório. O caso mostra a resistência francesa ao acordo, o peso do agronegócio na PEB e a fronteira entre proteção da saúde e barreira comercial disfarçada. Afeta diretamente exportadores brasileiros.",
+   "fonte": "Agência Lusa, via DNoticias",
+   "url": "https://www.dnoticias.pt/2026/12/2/514917-brasil-espera-decisao-tecnica-da-ue-para-retomar-exportacoes-de-carne-de-aves-e-mel/",
+   "img": "https://static-storage.dnoticias.pt/www-assets/images/configuration/fb-9/logochicken-farm-Depositphotos_10239643_XL.JPEG",
+   "imgCredit": "Foto: DNoticias",
+   "curso": false,
+   "ce": {
+    "s": "O Acordo sobre Medidas Sanitárias e Fitossanitárias (SPS) da OMC permite que um membro adote proteção mais rigorosa que os padrões internacionais, desde que haja justificativa científica ou avaliação de risco.",
+    "ans": "C",
+    "exp": "O Acordo SPS admite nível de proteção acima dos padrões do Codex Alimentarius, mas exige base científica e veda o uso disfarçado da medida como barreira ao comércio."
+   }
+  },
+  {
+   "id": "2026-12-03-3",
+   "materia": "Política Internacional",
+   "edital": "13.10; 6",
+   "titulo": "Trump diz que Turquia vai abrir mão do S-400 russo para voltar a comprar caças F-35; Ancara ainda não confirma",
+   "resumo": "Em 1/12, depois de receber o presidente do Azerbaijão na Casa Branca, Trump afirmou que a Turquia concordou em se desfazer do sistema antiaéreo russo S-400, o que abriria caminho para a venda de F-35. O secretário de Defesa, Pete Hegseth, disse que Ancara ainda procura para onde levar os mísseis e que a mudança terá de ser verificada. A Turquia foi expulsa do programa do F-35 em 2019 pela compra do S-400 e sancionada em 2020 pela lei CAATSA; a lei americana só permite a venda se o governo certificar ao Congresso que o sistema saiu do país. Israel se opõe, por temer perder a superioridade aérea na região.",
+   "porque": "O caso resume a posição ambígua da Turquia, membro da OTAN que comprou armas russas e media entre Moscou e Kiev. Mostra também sanções secundárias como instrumento de política externa (CAATSA pune quem compra armas russas) e a diplomacia transacional de Trump. Interessa ao Brasil por envolver a coesão da OTAN, o mercado de defesa e o uso de sanções unilaterais, que o Brasil contesta.",
+   "fonte": "The Defense Post (com AFP)",
+   "url": "https://thedefensepost.com/2026/12/02/trump-turkey-give-up-s-400/",
+   "img": "https://thedefensepost.com/wp-content/uploads/2026/12/turkey-f35-s400-trump.jpg",
+   "imgCredit": "Foto: The Defense Post",
+   "curso": false,
+   "ce": {
+    "s": "A Turquia foi excluída do programa do caça F-35 em 2019 por ter adquirido o sistema antiaéreo russo S-400 e, em 2020, os EUA sancionaram sua agência de indústria de defesa com base na CAATSA.",
+    "ans": "C",
+    "exp": "A CAATSA (2017) prevê sanções a quem faça transações relevantes com o setor de defesa russo. A Turquia foi o primeiro membro da OTAN alvo dessas sanções."
+   }
+  },
+  {
+   "id": "2026-12-03-4",
+   "materia": "Política Internacional",
+   "edital": "13.14–13.15; 13.6",
+   "titulo": "Emirados deixam o Quad, grupo dos EUA que tenta mediar a guerra no Sudão, alegando falta de consenso sobre trégua e transição civil",
+   "resumo": "Em 2/12, os Emirados Árabes Unidos anunciaram que deixam, com efeito imediato, o Quad para o Sudão, formado com EUA, Arábia Saudita e Egito, alegando falta de 'consenso total' sobre cessar-fogo e governo civil de transição. Abu Dhabi diz que sua atuação no Sudão é só humanitária, mas especialistas da ONU documentam apoio militar e financeiro emiradense às Forças de Apoio Rápido (RSF), acusadas dos massacres de El Fasher, em 2025. O governo sudanês, ligado ao Exército, saudou a saída; Marco Rubio pediu uma trégua humanitária de 90 dias. Analistas ligam a decisão à candidatura da emiradense Lana Nusseibeh a secretária-geral da ONU.",
+   "porque": "A guerra entre o Exército (SAF) e as RSF, desde abril de 2023, é uma das maiores crises humanitárias do mundo, com milhões de deslocados e fome. O caso mostra potências médias do Golfo atuando como patrocinadoras de lados em conflitos africanos e esvaziando a mediação. Relaciona-se a paz e segurança, direitos humanos e responsabilidade de proteger; o Brasil defende soluções negociadas e tem laços crescentes com Golfo e África.",
+   "fonte": "Associated Press, via AsiaOne",
+   "url": "https://www.asiaone.com/asia/united-arab-emirates-quits-us-led-sudan-peace-group-citing-lack-consensus-war-grinds",
+   "img": "https://www.asiaone.com/sites/default/files/styles/article_top_image/public/original_images/Dec2026/sudan%20rsf.jpg?itok=1qDbvSbR",
+   "imgCredit": "Foto: AsiaOne / AP",
+   "curso": false,
+   "ce": {
+    "s": "O Quad para o Sudão, grupo mediador liderado pelos EUA, reunia Arábia Saudita, Emirados Árabes Unidos e Catar.",
+    "ans": "E",
+    "exp": "O quarto membro era o Egito, não o Catar. Egito e Emirados são vistos como próximos de lados diferentes do conflito (Exército e RSF, respectivamente)."
+   }
+  },
+  {
+   "id": "2026-12-03-5",
+   "materia": "Economia",
+   "edital": "13.8",
+   "titulo": "China impõe controles de exportação a robôs humanoides e componentes, dias depois de os EUA alertarem empresas sobre riscos no país",
+   "resumo": "O Ministério do Comércio e a Alfândega da China anunciaram controles de exportação sobre robôs humanoides e de pernas acima de certos parâmetros (peso, velocidade, salto) e sobre juntas, software e tecnologia de mãos robóticas, a partir de 29/12. Não é proibição: as exportações passam a depender de licença. A medida vem logo depois de os EUA alertarem empresas sobre a 'deterioração' do ambiente de negócios na China e de Washington ter restringido robôs estrangeiros. Trump e Xi devem discutir a extensão da trégua comercial na cúpula do G20 em Miami, em meados de dezembro.",
+   "porque": "Depois das terras-raras, Pequim usa outra cadeia em que é dominante como instrumento de barganha, numa rivalidade tecnológica marcada por controles de exportação dos dois lados. É a 'securitização' do comércio, que pressiona as regras da OMC e a exceção de segurança do GATT. O Brasil, parceiro comercial dos dois, é afetado pela fragmentação das cadeias e pela disputa de investimentos em tecnologia.",
+   "fonte": "Seoul Economic Daily; CNBC",
+   "url": "https://en.sedaily.com/world/2026/12/02/us-warns-firms-of-china-risks-beijing-curbs-robot-exports",
+   "img": "https://wimg.sedaily.com/news/cms/2026/12/01/rcv.YNA.20261121.PEP20261121047601009_P1.jpg",
+   "imgCredit": "Foto: Seoul Economic Daily",
+   "curso": false,
+   "ce": {
+    "s": "Restrições à exportação adotadas por razões de segurança nacional podem ser justificadas na OMC pela exceção do art. XXI do GATT.",
+    "ans": "C",
+    "exp": "O art. XXI permite medidas 'necessárias à proteção de interesses essenciais de segurança'. No caso Rússia – Trânsito (2019), o painel decidiu que sua invocação pode ser revista pela OMC, ou seja, não é totalmente autojulgada."
+   }
+  }
+ ]
+}

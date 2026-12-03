@@ -35,10 +35,11 @@
   "hm-absolutismo-iluminismo",
   "pi-brasil-india-africa-sul",
   "pi-brasil-japao-russia",
-  "hm-diretorio-napoleao"
+  "hm-diretorio-napoleao",
+  "geo-fontes-energia"
  ],
  "kind": "sync",
- "lastRun": "2026-12-02T09:30:00+00:00",
+ "lastRun": "2026-12-03T09:30:00+00:00",
  "processed": {
   "2f60520afdf5455fadd99c10fd26182f": {
    "deck": "hb-america-portuguesa",
@@ -251,6 +252,10 @@
   "42277560e5fa807c9a0ec086bfcd3479": {
    "deck": "pi-brasil-japao-russia",
    "edited": "2026-11-24T20:48:10.713Z"
+  },
+  "42a77560e5fa809283cbc0a94a6e89d4": {
+   "deck": "geo-logistica",
+   "edited": "2026-12-02T16:59:17.824Z"
   }
  }
 }
