@@ -1,0 +1,150 @@
+{
+ "kind": "news",
+ "date": "2026-12-04",
+ "cards": [
+  {
+   "id": "2026-12-04-pj76840052",
+   "pj_guid": "76840052",
+   "podcast": "Petit Journal · BP 1192 · 29 min",
+   "materia": "Política Internacional",
+   "edital": "13.1; 13.6; 13.8; 5",
+   "titulo": "Petit Journal: Mercosul sob Milei, acordo Argentina–EUA, criptografia pós-quântica, Israel, dívida russa e expurgo na China",
+   "resumo": "Episódio de 03/12 com Tanguy Baghdadi e Daniel Sousa. Os tópicos abaixo resumem, com minhas palavras, o que foi discutido; as leituras e opiniões são dos apresentadores.",
+   "topicos": [
+    {
+     "t": "Argentina assume o Mercosul e envia acordo com os EUA",
+     "b": "Na cúpula de Montevidéu, a Argentina de Milei assume a presidência pro tempore por seis meses. Ao mesmo tempo, o governo mandou ao Senado o acordo de comércio e investimentos com os EUA, que zera tarifas para 221 produtos americanos."
+    },
+    {
+     "t": "Por que isso fere a união aduaneira",
+     "b": "Como o Mercosul tem Tarifa Externa Comum, um produto americano que entra sem tarifa na Argentina pode chegar ao Brasil em vantagem. Os apresentadores veem a manobra como sabotagem da TEC, sob o discurso de 'flexibilizar' o bloco, e ligam o interesse dos EUA ao nearshoring."
+    },
+    {
+     "t": "IA ameaça a criptografia atual",
+     "b": "Em 2/12, a NSA, a CISA e o ONCD alertaram que modelos de IA de fronteira resolveram problemas matemáticos que afetam sistemas criptográficos. Oito gigantes de tecnologia apoiaram a migração rápida para os padrões pós-quânticos do NIST; as agências dizem que não há ameaça imediata generalizada."
+    },
+    {
+     "t": "Israel: corrida de Eisenkot até 6/12",
+     "b": "Bennett disse que não entraria numa coalizão que dependa dos partidos árabes, mas os outros seis deputados de sua facção romperam com ele e vão negociar direto com Eisenkot. Ele tem até 6/12 para formar governo; se falhar, a vez passa a Netanyahu."
+    },
+    {
+     "t": "Orçamento russo de 2027 pesa em juros",
+     "b": "O orçamento sancionado por Putin reserva cerca de 4,6 trilhões de rublos só para juros da dívida, mais que saúde e educação somadas. Com sanções e menos credores, Moscou se financia a juros de 14% a 17% ao ano."
+    },
+    {
+     "t": "OTAN: Rubio fala em 'metástase' da guerra",
+     "b": "Na reunião de chanceleres da OTAN, Rubio alertou para o risco de a guerra se espalhar e para a guerra híbrida russa; a Itália pediu atenção ao flanco sul, pela presença russa na Líbia e no Sahel. Um drone russo explodiu diante da embaixada alemã em Kiev."
+    },
+    {
+     "t": "China: quarto membro do Politburo afastado",
+     "b": "Chen Jining, chefe do Partido em Xangai, foi afastado e investigado por 'graves violações da disciplina'. Os apresentadores leem o caso como parte do maior expurgo desde a Revolução Cultural e da concentração de poder em Xi Jinping."
+    },
+    {
+     "t": "A foto do Mercosul editada por IA",
+     "b": "A organização da cúpula distribuiu uma foto oficial alterada por IA, com Mauro Vieira de bigode e o chanceler boliviano com a pele clareada, e depois pediu desculpas. O episódio serve de alerta sobre o uso descuidado de IA em comunicação oficial."
+    }
+   ],
+   "porque": "O episódio liga o tema mais cobrado de integração regional (a Tarifa Externa Comum e a união aduaneira do Mercosul, agora presidido pela Argentina) à política comercial dos EUA, e soma segurança europeia, economia de guerra da Rússia e política interna chinesa. O Brasil é afetado diretamente pelo acordo Argentina–EUA.",
+   "ce": {
+    "s": "O Mercosul é uma união aduaneira, ainda que imperfeita, cujos membros aplicam uma Tarifa Externa Comum, o que restringe a assinatura isolada de acordos de livre comércio com terceiros países.",
+    "ans": "C",
+    "exp": "O Tratado de Assunção (1991) previu o mercado comum; a TEC vigora desde 1995 (Ouro Preto, 1994) e a Decisão CMC 32/2000 obriga os membros a negociar em conjunto acordos tarifários com terceiros. Por isso o acordo Argentina–EUA gera atrito."
+   },
+   "img": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/00abc407024f7578d01ec6636bef5913.jpg",
+   "imgCredit": "Arte: Petit Journal",
+   "url": "https://www.spreaker.com/episode/mauro-vieira-de-bigode-bp-1192--76840052",
+   "fonte": "Petit Journal (podcast) · tópicos escritos a partir do episódio",
+   "curso": false
+  },
+  {
+   "id": "2026-12-04-1",
+   "materia": "Economia",
+   "edital": "13.3; 13.8; 6",
+   "titulo": "EUA dizem que Brasil não avançou nas negociações e defendem tarifa extra de 10% sobre aviões e mudanças no açúcar brasileiro",
+   "resumo": "Em 2/12, o Escritório do Representante Comercial dos EUA (USTR) afirmou que, após mais de um ano de diálogo, o Brasil não fez avanços significativos para corrigir práticas comerciais que Washington considera prejudiciais. O órgão defendeu a proposta de Jamieson Greer, feita em novembro no âmbito da investigação da Seção 301, de cobrar 10% sobre aeronaves acabadas brasileiras, hoje isentas, e alterar a cobrança sobre açúcar bruto e refinado. A consulta pública segue, com audiência prevista para janeiro de 2027. O Brasil já paga duas tarifas adicionais desde julho (25% pela Seção 301 e 12,5% numa investigação sobre trabalho forçado), contestadas na OMC.",
+   "porque": "Os atores são o USTR e o governo brasileiro; o motivo é a pressão unilateral dos EUA, via Seção 301, para que o Brasil mude práticas comerciais. Atingir aviões significa mirar a Embraer, principal exportadora de alto valor agregado do país. O caso toca comércio e OMC (unilateralismo × multilateralismo, solução de controvérsias com o Órgão de Apelação paralisado) e a relação Brasil–EUA, e afeta diretamente a pauta exportadora brasileira.",
+   "fonte": "Terra Brasil Notícias (com informações do Metrópoles)",
+   "url": "https://terrabrasilnoticias.com/2026/12/eua-dizem-que-brasil-nao-avancou-em-negociacoes-sobre-tarifas/",
+   "img": "https://terrabrasilnoticias.com/wp-content/uploads/2026/12/image-1280x720-99.jpg",
+   "imgCredit": "Foto: Terra Brasil Notícias / AFP",
+   "curso": false,
+   "ce": {
+    "s": "A Seção 301 da Lei de Comércio dos EUA (1974) permite ao USTR impor retaliações unilaterais contra práticas comerciais estrangeiras consideradas injustificáveis ou discriminatórias, independentemente de decisão prévia do sistema de solução de controvérsias da OMC.",
+    "ans": "C",
+    "exp": "É exatamente por isso que a Seção 301 é criticada como unilateral: o próprio Executivo americano investiga e retalia. Em 2000, um painel da OMC aceitou a lei apenas diante do compromisso dos EUA de usá-la de forma compatível com o sistema multilateral."
+   }
+  },
+  {
+   "id": "2026-12-04-2",
+   "materia": "Política Internacional",
+   "edital": "13.12; 13.1; 9",
+   "titulo": "Itamaraty diz que o Talibã impõe 'discriminação institucionalizada' a mulheres e meninas afegãs e invoca a CEDAW",
+   "resumo": "Em nota de 3/12, o Itamaraty afirmou que mulheres e meninas no Afeganistão seguem sob severas restrições à educação, ao trabalho, à saúde, à circulação e à vida pública, o que, somado, configura um 'sistema de discriminação institucionalizada'. O texto lembra que esses direitos são universais e cita a Convenção sobre a Eliminação de Todas as Formas de Discriminação contra a Mulher (CEDAW), que o próprio Afeganistão ratificou. A nota veio dias depois de reportagens sobre uma suposta ordem do Talibã para retirar nomes femininos de documentos, que o regime nega.",
+   "porque": "O ator é a diplomacia brasileira, que reage a um regime não reconhecido (o Talibã governa desde 2021). O Brasil escolhe a linguagem de 'discriminação institucionalizada', próxima do debate na ONU sobre tipificar o 'apartheid de gênero', mas sem usar esse termo. O caso mostra como a PEB articula universalidade dos direitos humanos e tratados (CEDAW) com o princípio da prevalência dos direitos humanos (art. 4º, II, da Constituição).",
+   "fonte": "TV Sim Brasil",
+   "url": "https://tvsimbrasil.com.br/brasil/politica/noticia/2026/12/03/brasil-taliba-discriminacao-institucionalizada-afegas",
+   "img": "https://tvsimbrasil.com.br/_next/image?url=https%3A%2F%2Fapi-news.tvsimbrasil.com.br%2Fstorage%2Farticles%2F80a07ec8-45fa-409f-ab61-919fc4866172.webp&w=1200&q=75",
+   "imgCredit": "Foto: Marcelo Camargo/Agência Brasil, via TV Sim Brasil",
+   "curso": false,
+   "ce": {
+    "s": "A CEDAW, adotada pela Assembleia Geral da ONU em 1979, é monitorada por um comitê de especialistas que examina relatórios periódicos dos Estados-partes.",
+    "ans": "C",
+    "exp": "O Comitê CEDAW, com 23 especialistas, analisa os relatórios; o Protocolo Facultativo de 1999 acrescentou petições individuais e investigações. O Brasil ratificou a Convenção em 1984 e o Protocolo em 2002."
+   }
+  },
+  {
+   "id": "2026-12-04-3",
+   "materia": "Geografia",
+   "edital": "11; 13.11",
+   "titulo": "OMM declara o El Niño atual o mais forte da série moderna; novembro passa de 2 °C acima do nível pré-industrial pela 1ª vez",
+   "resumo": "Em 3/12, a Organização Meteorológica Mundial (OMM) declarou que o El Niño em curso é o mais forte desde o início dos registros modernos, em 1950, com pico previsto para dezembro–janeiro e persistência quase certa até março de 2027. Dados preliminares indicam que novembro foi o primeiro mês com temperatura média global mais de 2 °C acima do período pré-industrial. A agência americana NOAA ainda não confirma o recorde. A secretária-geral da OMM, Celeste Saulo, disse que o fenômeno está 'fora dos gráficos'.",
+   "porque": "O El Niño é o aquecimento anômalo do Pacífico equatorial central e oriental, que se soma ao aquecimento causado pela atividade humana. A OMM é a agência da ONU que dá base científica à diplomacia climática. Para o Brasil, o padrão típico é seca no Norte e no Nordeste (com risco para a Amazônia e para hidrelétricas) e chuva excessiva no Sul, com efeitos sobre safras e energia. O tema liga Geografia (climatologia) à agenda do Acordo de Paris, cujo limite de 1,5 °C se mede em médias de longo prazo, e não em um único mês.",
+   "fonte": "USA Today, via Yahoo News",
+   "url": "https://www.yahoo.com/news/science/articles/el-ni-o-now-strongest-143733255.html",
+   "img": "https://s.yimg.com/lo/mysterio/api/fcf310dd91853fde56ba9f5cf1a9d9a23dadeb31a2dda4c798bbcac6643c8735/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_news_641%2F3244f8c61cc12dfe2730f6e49e72447c.png",
+   "imgCredit": "Foto: USA Today",
+   "curso": false,
+   "ce": {
+    "s": "Um único mês com temperatura média global mais de 2 °C acima do nível pré-industrial significa, por si só, que a meta de 1,5 °C do Acordo de Paris foi definitivamente ultrapassada.",
+    "ans": "E",
+    "exp": "O limite do Acordo de Paris se refere ao aquecimento médio de longo prazo (em geral, médias de 20 anos), não a meses ou anos isolados. Picos ligados ao El Niño são sinal de alerta, mas não equivalem à violação formal da meta."
+   }
+  },
+  {
+   "id": "2026-12-04-4",
+   "materia": "Política Internacional",
+   "edital": "13.10; 13.1; 13.6",
+   "titulo": "Dinamarca assina com a França declaração sobre dissuasão nuclear e entra no 'guarda-chuva' francês, enquanto azedam as relações com os EUA",
+   "resumo": "Em 3/12, em Paris, a primeira-ministra dinamarquesa Mette Frederiksen e o presidente Emmanuel Macron assinaram uma declaração de intenções para cooperar em dissuasão nuclear. Frederiksen citou a guerra na Ucrânia e casos de sabotagem, ciberataques e assassinatos atribuídos à Rússia na Europa. Desde março, quando Macron anunciou a expansão do arsenal e uma cooperação inédita com parceiros europeus, cerca de uma dúzia de aliados aderiram, entre eles Alemanha, Polônia, Países Baixos e Suécia. A Dinamarca diz que não receberá armas nucleares em seu território e que a decisão de uso segue exclusiva do presidente francês.",
+   "porque": "Os atores são França, Dinamarca e, ao fundo, EUA e Rússia. A desconfiança em relação ao compromisso americano sob Trump, inclusive com a crise da Groenlândia, empurra a Europa para uma dissuasão própria complementar à OTAN. Isso altera a distribuição de poder no sistema internacional e toca não proliferação e TNP (a França é uma das cinco potências nucleares reconhecidas), tema em que o Brasil, membro do TNP e defensor do desarmamento, tem posição histórica.",
+   "fonte": "Reuters, via Yahoo News",
+   "url": "https://www.yahoo.com/news/articles/denmark-says-sign-nuclear-deterrence-062028758.html",
+   "img": "https://s.yimg.com/lo/mysterio/api/185c8ac9b5ebe1d9c98524657f532033633ec30a9db6337e00b31730bdfb3d58/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2Fe84d0891a052c4c02f3861b766b9836a.jpg_up.jpg",
+   "imgCredit": "Foto: Reuters",
+   "curso": false,
+   "ce": {
+    "s": "Pelo TNP, a França é reconhecida como Estado nuclearmente armado porque fabricou e detonou um artefato nuclear antes de 1º de janeiro de 1967.",
+    "ans": "C",
+    "exp": "O art. IX(3) do TNP define assim os cinco Estados nucleares: EUA, URSS/Rússia, Reino Unido, França (1960) e China (1964). A França só aderiu ao TNP em 1992."
+   }
+  },
+  {
+   "id": "2026-12-04-5",
+   "materia": "Política Internacional",
+   "edital": "13.6; 13.4; 13.10",
+   "titulo": "OSCE se reúne em Lugano em 'estado crítico': Rússia e Ocidente trocam acusações e o órgão ainda não tem presidente para 2027",
+   "resumo": "Chanceleres da Organização para a Segurança e Cooperação na Europa (OSCE) se reuniram em 3–4/12 em Lugano, sob presidência suíça, um dia depois de ataques russos que mataram ao menos 21 pessoas na Ucrânia e danificaram a embaixada alemã em Kiev. Alemanha e Polônia cobraram a delegação russa, liderada pelo vice-chanceler Grushko, que acusou a OTAN e a UE de alimentar a guerra. Rubio e Lavrov não foram. O chanceler suíço Ignazio Cassis disse que a OSCE está em 'estado crítico', mas não paralisada: o orçamento de 2027 foi aprovado, mas não havia acordo sobre a presidência do próximo ano.",
+   "porque": "A OSCE, com 57 membros, nasceu da Conferência de Helsinque (1975), símbolo da détente, e funciona por consenso, o que dá poder de veto à Rússia. A paralisia mostra a crise das instituições de segurança cooperativa na Europa e importa porque a OSCE é cotada para monitorar um eventual cessar-fogo na Ucrânia. O Brasil não é membro, mas defende a solução negociada da guerra.",
+   "fonte": "Reuters, via Cyprus Mail",
+   "url": "https://cyprus-mail.com/2026/12/03/russia-ukraine-tensions-flare-as-osce-meets-amid-uncertainty",
+   "img": "https://cyprus-mail.com/wp-content/uploads/2026/12/deutsch.jpg",
+   "imgCredit": "Foto: Cyprus Mail / Reuters",
+   "curso": false,
+   "ce": {
+    "s": "A OSCE tem origem na Ata Final de Helsinque, de 1975, e toma suas decisões políticas por consenso entre os Estados participantes.",
+    "ans": "C",
+    "exp": "A CSCE (Helsinque, 1975) virou OSCE em 1995. A regra do consenso (com a exceção 'consenso menos um', usada contra a Iugoslávia em 1992) explica por que a Rússia consegue bloquear decisões como a escolha da presidência."
+   }
+  }
+ ]
+}

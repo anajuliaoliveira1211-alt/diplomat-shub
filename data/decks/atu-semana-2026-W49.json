@@ -5,7 +5,7 @@
  "edital": "13",
  "week": "2026-W49",
  "notionUrl": "",
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-04",
  "items": [
   {
    "id": "c1",
@@ -351,95 +351,186 @@
    "q": "O que a China restringiu em 30/11–1/12 e por quê?",
    "a": "A exportação de robôs humanoides e de pernas, juntas, software e tecnologia (licença obrigatória a partir de 29/12), como trunfo na disputa com os EUA.",
    "exp": "Trégua comercial EUA–China em discussão no G20 de Miami."
+  },
+  {
+   "id": "c24",
+   "t": "c",
+   "s": "O Mercosul é uma união aduaneira, ainda que imperfeita, cujos membros aplicam uma Tarifa Externa Comum, o que restringe a assinatura isolada de acordos de livre comércio com terceiros países.",
+   "ans": "C",
+   "exp": "O Tratado de Assunção (1991) previu o mercado comum; a TEC vigora desde 1995 (Ouro Preto, 1994) e a Decisão CMC 32/2000 obriga os membros a negociar em conjunto acordos tarifários com terceiros. Por isso o acordo Argentina–EUA gera atrito.",
+   "ctx": "Petit Journal: Mercosul sob Milei, acordo Argentina–EUA, criptografia pós-quântica, Israel, dívida russa e expurgo na China"
+  },
+  {
+   "id": "f24",
+   "t": "f",
+   "q": "Na cúpula de Montevidéu (dez/2026), qual país assumiu a presidência pro tempore do Mercosul e que acordo gera atrito?",
+   "a": "A Argentina de Milei, que enviou ao Senado o acordo com os EUA que zera tarifas para 221 produtos americanos, em choque com a Tarifa Externa Comum.",
+   "exp": "Pela Decisão CMC 32/2000, acordos tarifários com terceiros devem ser negociados em conjunto."
+  },
+  {
+   "id": "c25",
+   "t": "c",
+   "s": "A Seção 301 da Lei de Comércio dos EUA (1974) permite ao USTR impor retaliações unilaterais contra práticas comerciais estrangeiras consideradas injustificáveis ou discriminatórias, independentemente de decisão prévia do sistema de solução de controvérsias da OMC.",
+   "ans": "C",
+   "exp": "É exatamente por isso que a Seção 301 é criticada como unilateral: o próprio Executivo americano investiga e retalia. Em 2000, um painel da OMC aceitou a lei apenas diante do compromisso dos EUA de usá-la de forma compatível com o sistema multilateral.",
+   "ctx": "EUA dizem que Brasil não avançou nas negociações e defendem tarifa extra de 10% sobre aviões e mudanças no açúcar brasileiro"
+  },
+  {
+   "id": "f25",
+   "t": "f",
+   "q": "O que o USTR propõe contra o Brasil no âmbito da Seção 301?",
+   "a": "Tarifa adicional de 10% sobre aeronaves acabadas (hoje isentas) e mudanças na cobrança sobre açúcar bruto e refinado; audiência em jan/2027.",
+   "exp": "Já vigoram 25% (Seção 301) e 12,5% (trabalho forçado) desde julho de 2026; o Brasil contesta na OMC."
+  },
+  {
+   "id": "c26",
+   "t": "c",
+   "s": "A CEDAW, adotada pela Assembleia Geral da ONU em 1979, é monitorada por um comitê de especialistas que examina relatórios periódicos dos Estados-partes.",
+   "ans": "C",
+   "exp": "O Comitê CEDAW, com 23 especialistas, analisa os relatórios; o Protocolo Facultativo de 1999 acrescentou petições individuais e investigações. O Brasil ratificou a Convenção em 1984 e o Protocolo em 2002.",
+   "ctx": "Itamaraty diz que o Talibã impõe 'discriminação institucionalizada' a mulheres e meninas afegãs e invoca a CEDAW"
+  },
+  {
+   "id": "f26",
+   "t": "f",
+   "q": "Que tratado o Itamaraty invocou ao criticar o Talibã em 3/12/2026?",
+   "a": "A CEDAW (1979), Convenção sobre a Eliminação de Todas as Formas de Discriminação contra a Mulher, ratificada pelo Afeganistão.",
+   "exp": "A nota fala em 'discriminação institucionalizada' de mulheres e meninas."
+  },
+  {
+   "id": "c27",
+   "t": "c",
+   "s": "Um único mês com temperatura média global mais de 2 °C acima do nível pré-industrial significa, por si só, que a meta de 1,5 °C do Acordo de Paris foi definitivamente ultrapassada.",
+   "ans": "E",
+   "exp": "O limite do Acordo de Paris se refere ao aquecimento médio de longo prazo (em geral, médias de 20 anos), não a meses ou anos isolados. Picos ligados ao El Niño são sinal de alerta, mas não equivalem à violação formal da meta.",
+   "ctx": "OMM declara o El Niño atual o mais forte da série moderna; novembro passa de 2 °C acima do nível pré-industrial pela 1ª vez"
+  },
+  {
+   "id": "f27",
+   "t": "f",
+   "q": "O que a OMM declarou em 3/12/2026 sobre o El Niño?",
+   "a": "Que é o mais forte desde 1950, com pico em dez–jan; novembro foi o 1º mês acima de 2 °C do nível pré-industrial.",
+   "exp": "A NOAA ainda não confirma o recorde. No Brasil: seca no Norte/Nordeste e chuva no Sul."
+  },
+  {
+   "id": "c28",
+   "t": "c",
+   "s": "Pelo TNP, a França é reconhecida como Estado nuclearmente armado porque fabricou e detonou um artefato nuclear antes de 1º de janeiro de 1967.",
+   "ans": "C",
+   "exp": "O art. IX(3) do TNP define assim os cinco Estados nucleares: EUA, URSS/Rússia, Reino Unido, França (1960) e China (1964). A França só aderiu ao TNP em 1992.",
+   "ctx": "Dinamarca assina com a França declaração sobre dissuasão nuclear e entra no 'guarda-chuva' francês, enquanto azedam as relações com os EUA"
+  },
+  {
+   "id": "f28",
+   "t": "f",
+   "q": "O que Dinamarca e França assinaram em 3/12/2026?",
+   "a": "Uma declaração de intenções sobre dissuasão nuclear, que leva a Dinamarca ao 'guarda-chuva' francês, sem armas no território dinamarquês.",
+   "exp": "Cerca de uma dúzia de aliados aderiram desde a mudança de doutrina anunciada por Macron em março."
+  },
+  {
+   "id": "c29",
+   "t": "c",
+   "s": "A OSCE tem origem na Ata Final de Helsinque, de 1975, e toma suas decisões políticas por consenso entre os Estados participantes.",
+   "ans": "C",
+   "exp": "A CSCE (Helsinque, 1975) virou OSCE em 1995. A regra do consenso (com a exceção 'consenso menos um', usada contra a Iugoslávia em 1992) explica por que a Rússia consegue bloquear decisões como a escolha da presidência.",
+   "ctx": "OSCE se reúne em Lugano em 'estado crítico': Rússia e Ocidente trocam acusações e o órgão ainda não tem presidente para 2027"
+  },
+  {
+   "id": "f29",
+   "t": "f",
+   "q": "Por que a OSCE está em 'estado crítico', segundo a Suíça?",
+   "a": "Rússia e Ocidente estão divididos pela guerra e, com a regra do consenso, não houve acordo sobre a presidência de 2027.",
+   "exp": "O orçamento de 2027 foi aprovado. A OSCE nasceu da Ata de Helsinque (1975)."
   }
  ],
  "resumo": [
   {
    "k": "capa",
-   "b": "Mercosul em teste, ONU sem sucessor, Israel sem Netanyahu e a energia como arma"
-  },
-  {
-   "t": "Espanha: PP depende do Vox",
-   "b": "O PP de Feijóo venceu em 29/11, mas só passa das 176 cadeiras com o Vox. Abascal exige 'reemigração' e corte de impostos; Sánchez deixou a liderança do PSOE.",
-   "l": [
-    "Crise de moradia derrubou o governo",
-    "Vox no governo seria inédito desde 1975",
-    "Espanha era a maior defensora do Mercosul–UE"
-   ],
-   "n": "Investidura: 176 votos na 1ª votação, maioria simples na 2ª."
+   "b": "Mercosul sob Milei, Brasil sob tarifa, OSCE em crise e a Europa sob o guarda-chuva francês"
   },
   {
    "t": "Mercosul: bloco ou cada um?",
-   "b": "Na cúpula de 3 e 4/12 em Montevidéu, o Brasil defende negociação conjunta (CMC 32/2000) contra o acordo Argentina–EUA e a ida do Uruguai ao CPTPP. Estreia o Conselho de Comércio Mercosul–UE.",
+   "b": "Em Montevidéu, o Brasil defendeu negociar em bloco; a Argentina assumiu a presidência pro tempore e mandou ao Senado o acordo com os EUA, que zera tarifas para 221 produtos e fere a TEC.",
    "l": [
-    "Risco de triangulação fura a TEC",
-    "Brasil retirou embaixador de Buenos Aires",
-    "Argentina assume a presidência pro tempore"
+    "Decisão CMC 32/2000: negociação conjunta",
+    "Uruguai também busca flexibilizar",
+    "1º Conselho de Comércio Mercosul–UE"
+   ],
+   "n": "União aduaneira imperfeita: TEC desde 1995."
+  },
+  {
+   "t": "EUA × Brasil: aviões e açúcar",
+   "b": "O USTR disse que o Brasil não avançou e defende 10% sobre aeronaves acabadas e mudanças no açúcar (Seção 301). Já vigoram 25% + 12,5% desde julho, contestados na OMC.",
+   "l": [
+    "Seção 301: retaliação unilateral",
+    "Embraer na mira",
+    "Audiência em janeiro de 2027"
    ]
   },
   {
-   "t": "Brasil e Venezuela reatam agenda",
-   "b": "Em 30/11, Vieira e Oliver Blanco assinaram declaração que retoma a negociação comercial, abre cooperação em energia e põe na mesa a dívida de quase US$ 2 bi com o BNDES.",
+   "t": "Brasil e direitos humanos",
+   "b": "O Itamaraty acusou o Talibã de 'discriminação institucionalizada' de mulheres e meninas, citando a CEDAW. Antes, o Brasil cobrou da UE critério técnico para voltar a exportar frango e mel.",
    "l": [
-    "Mandato de Lula e Delcy Rodríguez na COP31",
-    "Sem prazos para a dívida",
-    "Comércio de US$ 1,3 bi até outubro"
+    "CEDAW (1979), comitê de 23 especialistas",
+    "Prevalência dos DH: art. 4º, II, CF",
+    "Brasil e Venezuela reataram agenda"
    ]
+  },
+  {
+   "t": "Europa: dissuasão e OSCE",
+   "b": "A Dinamarca aderiu à dissuasão nuclear francesa; a OSCE, em Lugano, ficou sem presidente para 2027. Chanceleres da OTAN cobraram mais ajuda a Kiev; drone russo atingiu a embaixada alemã.",
+   "l": [
+    "França: Estado nuclear do TNP",
+    "OSCE decide por consenso",
+    "Rubio: risco de 'metástase' da guerra"
+   ],
+   "n": "Orçamento russo de 2027: juros superam saúde + educação."
   },
   {
    "t": "ONU: sucessão travada",
-   "b": "Na 10ª sondagem (30/11), Grynspan teve 11 votos, mas dois permanentes contra; Nusseibeh, Rodrigues-Birkett e Grossi vêm atrás. Guterres sai em 31/12.",
+   "b": "Rebeca Grynspan liderou a 10ª sondagem do Conselho de Segurança para suceder Guterres, mas ainda enfrenta oposição; um investigador da ONU apontou crimes de guerra de Israel no Líbano.",
    "l": [
-    "AG nomeia por recomendação do CS",
-    "Sondagem não é veto formal",
-    "3 dos 4 mais votados são latinos"
+    "SG: indicação do CSNU, nomeação da AGNU",
+    "P5 com veto na escolha",
+    "Mandato começa em 1º/1/2027"
    ]
   },
   {
    "t": "Israel: governo sem Netanyahu?",
-   "b": "Eisenkot fechou acordos com todo o bloco da mudança (48 de 120 cadeiras) e corre contra o prazo de 6/12. Lapid deve ser chanceler; um governo minoritário é possível.",
+   "b": "Eisenkot fechou acordos com o 'bloco da mudança'; Bennett rejeitou depender dos partidos árabes, mas sua facção rompeu com ele. O prazo para formar governo vai até 6/12.",
    "l": [
-    "Voto de confiança: maioria simples",
-    "Colonos atacam igrejas na Cisjordânia",
-    "Relatório da ONU: crimes de guerra no Líbano"
+    "61 de 120 cadeiras na Knesset",
+    "Partidos árabes têm 19 cadeiras",
+    "Se falhar, a vez passa a Netanyahu"
    ]
   },
   {
-   "t": "Irã, Ormuz e mediação",
-   "b": "Catar e Paquistão tentam reabrir a negociação EUA–Irã, mas Trump diz não buscar acordo. Bloqueio americano, minas em Ormuz e ataques houthis à Arábia Saudita mantêm o Brent perto de US$ 91.",
+   "t": "Golfo, Irã e Sudão",
+   "b": "O Catar tenta reabrir a negociação EUA–Irã enquanto seguem os incidentes em Ormuz; os Emirados deixaram o Quad que media a guerra no Sudão; Trump diz que a Turquia trocará o S-400 pelo F-35.",
    "l": [
-    "1/5 do petróleo passava por Ormuz",
-    "Paquistão manda tropas aos sauditas",
-    "Irã: grande comprador de milho brasileiro"
+    "Ormuz: choque no petróleo",
+    "Sanções secundárias (CAATSA) e a Turquia",
+    "Sudão: guerra SAF × RSF desde 2023"
    ]
   },
   {
-   "t": "Turquia, Sudão e sanções",
-   "b": "Trump diz que a Turquia trocará o S-400 russo por F-35, sob certificação do Congresso. Os Emirados, acusados de apoiar as RSF, deixaram o Quad que media a guerra no Sudão.",
+   "t": "China, clima e tecnologia",
+   "b": "Pequim impôs controle à exportação de robôs humanoides e afastou o chefe do Partido em Xangai. A OMM declarou o El Niño mais forte da série, com novembro acima de 2 °C do pré-industrial.",
    "l": [
-    "CAATSA sancionou a Turquia em 2020",
-    "Quad: EUA, Arábia Saudita, Egito, EAU",
-    "UE adia volta do frango brasileiro"
-   ]
-  },
-  {
-   "t": "China: Kim, robôs e espaço",
-   "b": "Kim Jong Un fez a primeira visita de Estado à China desde 1982. Pequim impôs licença para exportar robôs e foi acusada pelos EUA de testar arma antissatélite.",
-   "l": [
-    "Tratado do Espaço só veta armas de destruição em massa",
-    "Exceção de segurança: art. XXI do GATT",
-    "Trump e Xi no G20 de Miami"
+    "Art. XXI do GATT: exceção de segurança",
+    "El Niño: seca no N/NE, chuva no Sul",
+    "Paris: 1,5 °C é média de longo prazo"
    ]
   },
   {
    "k": "fim",
    "t": "Pegadinhas que caem",
    "l": [
-    "CMC 32/2000 obriga negociar em bloco: acordo isolado fura a TEC",
-    "Sondagem do CS não é veto; veto só na votação formal",
-    "Quad do Sudão tinha o Egito, não o Catar",
-    "Governo israelense não precisa de 61 cadeiras na coalizão formal",
-    "Tratado do Espaço (1967) não proíbe armas antissatélite convencionais"
+    "Mercosul é união aduaneira imperfeita, não mercado comum",
+    "Seção 301 é lei dos EUA, não regra da OMC",
+    "Um mês acima de 2 °C não 'rompe' formalmente Paris",
+    "Dissuasão francesa: decisão de uso só do presidente francês",
+    "OSCE decide por consenso (exceção: consenso menos um)"
    ]
   }
  ]
