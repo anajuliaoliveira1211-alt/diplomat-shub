@@ -1,0 +1,140 @@
+{
+ "kind": "news",
+ "date": "2026-12-05",
+ "cards": [
+  {
+   "id": "2026-12-05-pj76855685",
+   "pj_guid": "76855685",
+   "podcast": "Petit Journal · Invest 140 · 16 min",
+   "materia": "Economia",
+   "edital": "Economia; 13.9",
+   "titulo": "Petit Journal: Warren Buffett, investimento de longo prazo, Berkshire e impostos sobre os mais ricos",
+   "resumo": "Episódio de 04/12 com Tanguy Baghdadi e Daniel Sousa. Os tópicos abaixo resumem, com minhas palavras, o que foi discutido; as leituras e opiniões são dos apresentadores.",
+   "topicos": [
+    {
+     "t": "Morre Warren Buffett, aos 96 anos",
+     "b": "O investidor morreu em 1º de dezembro, em Omaha (Nebraska), onde viveu a vida toda. Até deixar o cargo de CEO da Berkshire Hathaway, no fim de 2025, seguia analisando empresas."
+    },
+    {
+     "t": "Comprar boas empresas e esperar",
+     "b": "A tese de Buffett era estudar a fundo balanços e fundamentos, comprar bons negócios e mantê-los por muito tempo, sem especular com oscilações de curto prazo. A aposta na Apple é citada como exemplo de paciência."
+    },
+    {
+     "t": "De tecelagem a conglomerado",
+     "b": "A Berkshire era uma tecelagem em crise em Massachusetts quando ele começou a comprar ações, em 1962. Virou uma holding com seguradoras, ferrovias, energia e uma grande carteira de ações; seus movimentos eram seguidos pelo mercado."
+    },
+    {
+     "t": "Hábitos simples e filantropia",
+     "b": "Morou na mesma casa desde os anos 1950 e evitava ostentação. Comprometeu-se a doar mais de 99% da fortuna, sobretudo por fundações."
+    },
+    {
+     "t": "Do Partido Republicano ao Democrata",
+     "b": "Criado em família republicana, migrou para o Partido Democrata nos anos 1960, quando os direitos civis redesenharam os dois partidos. Defendia que os mais ricos pagassem mais impostos."
+    },
+    {
+     "t": "Investimento como financiamento de ideias",
+     "b": "Para os apresentadores, Buffett via o mercado de capitais como meio de financiar projetos e inovação, gerando emprego e crescimento, visão que dizem ter se perdido em parte com o day trade."
+    }
+   ],
+   "porque": "O episódio ajuda a revisar conceitos de Economia: mercado de capitais como fonte de financiamento do investimento, horizonte de longo prazo versus especulação e o debate sobre tributação progressiva e desigualdade nos EUA. A trajetória de Buffett também ilustra o realinhamento partidário americano dos anos 1960, útil para História dos EUA.",
+   "ce": {
+    "s": "Warren Buffett deixou o cargo de CEO da Berkshire Hathaway no fim de 2025, sendo sucedido por Greg Abel.",
+    "ans": "C",
+    "exp": "A sucessão foi anunciada em maio de 2025 e Abel assumiu em 1º de janeiro de 2026; Buffett permaneceu como presidente do conselho e depois como presidente emérito, até morrer em 1º/12/2026."
+   },
+   "img": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/00abc407024f7578d01ec6636bef5913.jpg",
+   "imgCredit": "Arte: Petit Journal",
+   "url": "https://www.spreaker.com/episode/warren-buffett-invest-140--76855685",
+   "fonte": "Petit Journal (podcast) · tópicos escritos a partir do episódio",
+   "curso": false
+  },
+  {
+   "id": "2026-12-05-1",
+   "materia": "Política Internacional",
+   "edital": "5; 13.8; 2",
+   "titulo": "Na cúpula do Mercosul, Lula acusa sócios de violar o Tratado de Assunção e diz que o Brasil passará a negociar acordos sozinho",
+   "resumo": "Na 69ª Cúpula do Mercosul, em Montevidéu (4/12), Lula disse que 'alguns sócios' bloqueiam acordos coletivos e violam o art. 1º do Tratado de Assunção e a Decisão CMC 32/2000, que obriga a negociar em bloco com terceiros. Sem citar nomes, mirou a Argentina, que fechou acordo comercial com os EUA. Anunciou que o Brasil também negociará por conta própria, proporá rever as regras de origem, reforçará o controle aduaneiro e avaliará tirar da TEC as linhas tarifárias negociadas à parte. Milei defendeu o direito de negociar sozinho e assumiu a presidência pro tempore do bloco.",
+   "porque": "É o desfecho da disputa sobre a negociação conjunta: Brasil de um lado, Argentina (e em parte Uruguai) do outro. O motivo é o risco de triangulação, quando produtos de fora entram no bloco por um sócio com tarifa menor, o que corrói a união aduaneira. O que está em jogo é a natureza do Mercosul (união aduaneira imperfeita, com TEC desde 1995) às vésperas de seus 35 anos, com efeito direto sobre a PEB e a relação Brasil–Argentina.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/lula-acusa-paises-do-mercosul-de-violar-acordo-e-ameaca-revisar-regras",
+   "img": "https://imagens.ebc.com.br/t38HoopxORLdvzJgDsS0Z04Y2rk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/04/55689651536_8eb4561dd0_o.jpg?itok=djPn2PZA",
+   "imgCredit": "Foto: Agência Brasil",
+   "curso": false,
+   "ce": {
+    "s": "A Decisão CMC 32/2000 reafirmou o compromisso de os Estados Partes do Mercosul negociarem em conjunto acordos comerciais com terceiros países ou blocos que concedam preferências tarifárias.",
+    "ans": "C",
+    "exp": "É a norma invocada por Lula. Sua lógica decorre da TEC: se cada sócio der preferências próprias, a tarifa externa deixa de ser comum."
+   }
+  },
+  {
+   "id": "2026-12-05-2",
+   "materia": "Economia",
+   "edital": "5; 13.8",
+   "titulo": "1º Conselho de Comércio Mercosul–UE: comércio Brasil–UE cresce 16,2% em seis meses de acordo, mas Brasil reclama de barreiras europeias",
+   "resumo": "O Conselho de Comércio do Acordo Provisório Mercosul–União Europeia, órgão máximo de implementação do tratado, reuniu-se pela primeira vez em Montevidéu, em 3/12, com os chanceleres do Mercosul e o comissário europeu de Comércio. O acordo vigora desde 1º de maio. Segundo o governo, a corrente de comércio Brasil–UE subiu 16,2% nos seis primeiros meses, de US$ 51,6 bilhões para US$ 60 bilhões. O Brasil manifestou 'profunda preocupação' com medidas europeias que restringem exportações agrícolas e de aço, que, segundo o governo, contrariam o espírito do acordo.",
+   "porque": "Mostra a fase de implementação de um acordo negociado por mais de 25 anos: os atores são os quatro sócios do Mercosul e a Comissão Europeia, e o choque é entre abertura tarifária e barreiras sanitárias e ambientais e salvaguardas europeias. Para o CACD, liga integração regional, comércio e PEB, e explica por que o Brasil defende a negociação em bloco: só o Mercosul unido negocia com a UE.",
+   "fonte": "MDIC (nota conjunta MRE/MDIC/MAPA)",
+   "url": "https://www.gov.br/mdic/pt-br/assuntos/noticias/2026/dezembro/reuniao-do-conselho-de-comercio-do-acordo-provisorio-de-comercio-mercosul-uniao-europeia-nota-conjunta-mre-mdic-mapa",
+   "curso": false,
+   "ce": {
+    "s": "O Acordo Provisório de Comércio Mercosul–UE pôde entrar em vigor sem esperar a ratificação do acordo de parceria completo pelos parlamentos nacionais dos 27 países europeus.",
+    "ans": "C",
+    "exp": "A parte comercial é competência exclusiva da UE e foi separada num acordo interino, aprovado no plano europeu. O acordo de parceria completo, com o pilar político e de cooperação, depende também das ratificações nacionais."
+   }
+  },
+  {
+   "id": "2026-12-05-3",
+   "materia": "Política Internacional",
+   "edital": "5; 13.8; Geografia",
+   "titulo": "Lula e o novo presidente do Paraguai, Pedro Alliana, decidem priorizar a revisão do Anexo C de Itaipu",
+   "resumo": "No primeiro encontro entre os dois, à margem da cúpula do Mercosul (4/12), Lula e Pedro Alliana, que assumiu a presidência do Paraguai em novembro após a queda de Santiago Peña numa crise bancária, concordaram em priorizar a conclusão do Anexo C do Tratado de Itaipu. O anexo define o cálculo da tarifa, o pagamento da dívida da construção e as regras de contratação e cessão da energia. Também trataram da devolução ao Paraguai do canhão 'El Cristiano', levado ao Brasil na Guerra do Paraguai; o governo diz negociar a medida com o Congresso.",
+   "porque": "Itaipu é o eixo da relação Brasil–Paraguai: o tratado de 1973 previa rever o Anexo C após 50 anos (2023), e o Paraguai quer vender livremente ao mercado sua sobra de energia, hoje cedida ao Brasil. O tema junta energia e integração (Geografia), a Guerra do Paraguai e o Tratado de Itaipu (História) e PEB para a vizinhança, num momento de instabilidade política paraguaia.",
+   "fonte": "eixos (com informações da Secom)",
+   "url": "https://eixos.com.br/politica/lula-e-aillana-se-encontram-1a-vez-e-concordam-em-fechar-acordo-sobre-tarifas-de-itaipu/",
+   "img": "https://uploads.eixos.com.br/2026/12/55689689123_fa73a80f22_o.jpg",
+   "imgCredit": "Foto: eixos",
+   "curso": false,
+   "ce": {
+    "s": "O Tratado de Itaipu, de 1973, previa que o Anexo C, que trata das bases financeiras e da prestação dos serviços de eletricidade, fosse revisto após cinquenta anos de sua entrada em vigor.",
+    "ans": "C",
+    "exp": "O prazo venceu em 2023. Com a dívida da construção quitada, abriu-se a discussão sobre tarifa menor e sobre a venda livre da energia paraguaia."
+   }
+  },
+  {
+   "id": "2026-12-05-4",
+   "materia": "Geografia",
+   "edital": "13.4; 13.8",
+   "titulo": "IMO encerra negociação sem preço global de carbono para o transporte marítimo; regime fica para 2029, no mínimo",
+   "resumo": "As negociações na Organização Marítima Internacional (IMO), em Londres, terminaram em 4/12 sem acordo sobre um preço obrigatório de carbono para o setor, segundo a Reuters. EUA e Arábia Saudita se opuseram a qualquer cobrança obrigatória, e os americanos propuseram um esquema voluntário de recompensas que aceita GNL; UE e Estados insulares do Pacífico defenderam o preço. O impasse vem de 2025, quando a votação do Marco Net-Zero foi adiada sob pressão dos EUA. As conversas voltam em abril de 2027, e qualquer regime só começaria em 2029.",
+   "porque": "O transporte marítimo responde por cerca de 3% das emissões globais e ficou fora das metas nacionais do Acordo de Paris, por isso o tema é tratado numa agência especializada da ONU. O caso mostra o poder de veto de grandes produtores de petróleo e o recuo americano no multilateralismo climático. O Brasil, exportador de commodities por via marítima e potencial produtor de combustíveis de baixo carbono (etanol, biometanol, hidrogênio), tem interesse direto no desenho das regras.",
+   "fonte": "MarineLink (Reuters)",
+   "url": "https://www.marinelink.com/news/imo-talks-end-without-decision-shipping-544813",
+   "img": "https://images.marinelink.com/images/maritime/w800/adobe-stocksansert-175437.jpeg",
+   "imgCredit": "Foto: MarineLink",
+   "curso": false,
+   "ce": {
+    "s": "A Organização Marítima Internacional (IMO) é uma agência especializada da ONU, com sede em Londres, responsável por normas de segurança da navegação e de prevenção da poluição por navios.",
+    "ans": "C",
+    "exp": "Criada pela Convenção de 1948 (em vigor em 1958), a IMO administra tratados como a MARPOL. As emissões do transporte marítimo internacional são tratadas nela, e não nas NDCs do Acordo de Paris."
+   }
+  },
+  {
+   "id": "2026-12-05-5",
+   "materia": "Política Internacional",
+   "edital": "13.1; 13.8; 11",
+   "titulo": "Sob bloqueio naval dos EUA, Irã reúne a cúpula da ECO em Teerã e diz estar pronto para dialogar com Washington",
+   "resumo": "Teerã sediou em 3 e 4/12 a 18ª cúpula da Organização de Cooperação Econômica (ECO), que reúne Irã, Turquia, Paquistão, Afeganistão, Azerbaijão e as cinco repúblicas da Ásia Central. Pezeshkian pediu mais cooperação regional, disse que o Irã segue aberto ao diálogo com os EUA e pediu aos vizinhos que não aderissem a pressões externas. O primeiro-ministro paquistanês, Shehbaz Sharif, ofereceu mediar novas negociações. O país vive a guerra com EUA e Israel iniciada em fevereiro e um bloqueio naval americano desde abril, que derrubou suas exportações de petróleo.",
+   "porque": "O Irã tenta furar o isolamento pela vizinhança e por rotas de trânsito Leste-Oeste e Norte-Sul, enquanto os EUA ameaçam com sanções secundárias quem negociar com Teerã. O caso conecta segurança no Golfo, sanções e comércio. O Irã é membro do BRICS, e o petróleo do Golfo afeta preços de combustíveis e fertilizantes no Brasil, que defende historicamente a via diplomática (Declaração de Teerã, 2010).",
+   "fonte": "Al Jazeera (com AP e Reuters), via Yahoo News",
+   "url": "https://www.yahoo.com/news/politics/articles/iran-seeks-collective-cooperation-hosts-200519474.html",
+   "img": "https://s.yimg.com/lo/mysterio/api/9aba2846d1bd54a22ccd83f3347ff82c897608a0a0235e7f3e2feb6cae0ad71f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fal_jazeera_289%2F03a71da7c95a6daaeef6879a638865ec.jpg",
+   "imgCredit": "Foto: Al Jazeera",
+   "curso": false,
+   "ce": {
+    "s": "A Organização de Cooperação Econômica (ECO) tem origem na Cooperação Regional para o Desenvolvimento criada em 1964 por Irã, Paquistão e Turquia, e foi ampliada em 1992 para incluir o Afeganistão, o Azerbaijão e as repúblicas da Ásia Central.",
+    "ans": "C",
+    "exp": "A ECO foi criada em 1985 pelos três fundadores e ganhou sete membros em 1992, após o fim da URSS. Hoje tem dez membros."
+   }
+  }
+ ]
+}

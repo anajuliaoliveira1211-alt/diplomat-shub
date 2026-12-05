@@ -5,7 +5,7 @@
  "edital": "13",
  "week": "2026-W49",
  "notionUrl": "",
- "updatedAt": "2026-12-04",
+ "updatedAt": "2026-12-05",
  "items": [
   {
    "id": "c1",
@@ -441,22 +441,121 @@
    "q": "Por que a OSCE está em 'estado crítico', segundo a Suíça?",
    "a": "Rússia e Ocidente estão divididos pela guerra e, com a regra do consenso, não houve acordo sobre a presidência de 2027.",
    "exp": "O orçamento de 2027 foi aprovado. A OSCE nasceu da Ata de Helsinque (1975)."
+  },
+  {
+   "id": "c30",
+   "t": "c",
+   "s": "Warren Buffett deixou o cargo de CEO da Berkshire Hathaway no fim de 2025, sendo sucedido por Greg Abel.",
+   "ans": "C",
+   "exp": "A sucessão foi anunciada em maio de 2025 e Abel assumiu em 1º de janeiro de 2026; Buffett permaneceu como presidente do conselho e depois como presidente emérito, até morrer em 1º/12/2026.",
+   "ctx": "Petit Journal: Warren Buffett, investimento de longo prazo, Berkshire e impostos sobre os mais ricos"
+  },
+  {
+   "id": "f30",
+   "t": "f",
+   "q": "Que tese de investimento marcou Warren Buffett, morto em 1º/12?",
+   "a": "Comprar boas empresas após estudar seus fundamentos e mantê-las por longo prazo, sem especular.",
+   "exp": "Transformou a Berkshire Hathaway, tecelagem em crise, num conglomerado; deixou o cargo de CEO no fim de 2025."
+  },
+  {
+   "id": "c31",
+   "t": "c",
+   "s": "A Decisão CMC 32/2000 reafirmou o compromisso de os Estados Partes do Mercosul negociarem em conjunto acordos comerciais com terceiros países ou blocos que concedam preferências tarifárias.",
+   "ans": "C",
+   "exp": "É a norma invocada por Lula. Sua lógica decorre da TEC: se cada sócio der preferências próprias, a tarifa externa deixa de ser comum.",
+   "ctx": "Na cúpula do Mercosul, Lula acusa sócios de violar o Tratado de Assunção e diz que o Brasil passará a negociar acordos sozinho"
+  },
+  {
+   "id": "f31",
+   "t": "f",
+   "q": "O que Lula anunciou na cúpula do Mercosul de 4/12?",
+   "a": "Que o Brasil passará a negociar acordos sozinho se os sócios seguirem negociando à parte, além de rever regras de origem e a TEC.",
+   "exp": "Invocou o art. 1º do Tratado de Assunção e a Decisão CMC 32/2000. A Argentina assumiu a presidência pro tempore."
+  },
+  {
+   "id": "c32",
+   "t": "c",
+   "s": "O Acordo Provisório de Comércio Mercosul–UE pôde entrar em vigor sem esperar a ratificação do acordo de parceria completo pelos parlamentos nacionais dos 27 países europeus.",
+   "ans": "C",
+   "exp": "A parte comercial é competência exclusiva da UE e foi separada num acordo interino, aprovado no plano europeu. O acordo de parceria completo, com o pilar político e de cooperação, depende também das ratificações nacionais.",
+   "ctx": "1º Conselho de Comércio Mercosul–UE: comércio Brasil–UE cresce 16,2% em seis meses de acordo, mas Brasil reclama de barreiras europeias"
+  },
+  {
+   "id": "f32",
+   "t": "f",
+   "q": "Quanto cresceu o comércio Brasil–UE nos seis primeiros meses do acordo Mercosul–UE?",
+   "a": "16,2%, de US$ 51,6 bilhões para US$ 60 bilhões.",
+   "exp": "Dado apresentado no 1º Conselho de Comércio (3/12), em que o Brasil reclamou de barreiras a produtos agrícolas e aço."
+  },
+  {
+   "id": "c33",
+   "t": "c",
+   "s": "O Tratado de Itaipu, de 1973, previa que o Anexo C, que trata das bases financeiras e da prestação dos serviços de eletricidade, fosse revisto após cinquenta anos de sua entrada em vigor.",
+   "ans": "C",
+   "exp": "O prazo venceu em 2023. Com a dívida da construção quitada, abriu-se a discussão sobre tarifa menor e sobre a venda livre da energia paraguaia.",
+   "ctx": "Lula e o novo presidente do Paraguai, Pedro Alliana, decidem priorizar a revisão do Anexo C de Itaipu"
+  },
+  {
+   "id": "f33",
+   "t": "f",
+   "q": "O que é o Anexo C do Tratado de Itaipu?",
+   "a": "A parte que define tarifa, pagamento da dívida da construção e regras de contratação e cessão da energia.",
+   "exp": "Devia ser revisto 50 anos após 1973; Lula e Pedro Alliana decidiram priorizar sua conclusão."
+  },
+  {
+   "id": "c34",
+   "t": "c",
+   "s": "A Organização Marítima Internacional (IMO) é uma agência especializada da ONU, com sede em Londres, responsável por normas de segurança da navegação e de prevenção da poluição por navios.",
+   "ans": "C",
+   "exp": "Criada pela Convenção de 1948 (em vigor em 1958), a IMO administra tratados como a MARPOL. As emissões do transporte marítimo internacional são tratadas nela, e não nas NDCs do Acordo de Paris.",
+   "ctx": "IMO encerra negociação sem preço global de carbono para o transporte marítimo; regime fica para 2029, no mínimo"
+  },
+  {
+   "id": "f34",
+   "t": "f",
+   "q": "Por que a IMO não aprovou um preço de carbono para navios em dezembro?",
+   "a": "Pela oposição de EUA e Arábia Saudita a qualquer cobrança obrigatória.",
+   "exp": "A UE e o Pacífico apoiavam. As conversas voltam em abril de 2027; regime só a partir de 2029."
+  },
+  {
+   "id": "c35",
+   "t": "c",
+   "s": "A Organização de Cooperação Econômica (ECO) tem origem na Cooperação Regional para o Desenvolvimento criada em 1964 por Irã, Paquistão e Turquia, e foi ampliada em 1992 para incluir o Afeganistão, o Azerbaijão e as repúblicas da Ásia Central.",
+   "ans": "C",
+   "exp": "A ECO foi criada em 1985 pelos três fundadores e ganhou sete membros em 1992, após o fim da URSS. Hoje tem dez membros.",
+   "ctx": "Sob bloqueio naval dos EUA, Irã reúne a cúpula da ECO em Teerã e diz estar pronto para dialogar com Washington"
+  },
+  {
+   "id": "f35",
+   "t": "f",
+   "q": "Quem integra a ECO, cuja cúpula ocorreu em Teerã?",
+   "a": "Irã, Turquia, Paquistão, Afeganistão, Azerbaijão e as cinco repúblicas da Ásia Central.",
+   "exp": "O Irã, sob bloqueio naval dos EUA, usou a cúpula para mostrar que não está isolado."
   }
  ],
  "resumo": [
   {
    "k": "capa",
-   "b": "Mercosul sob Milei, Brasil sob tarifa, OSCE em crise e a Europa sob o guarda-chuva francês"
+   "b": "Mercosul rachado, tarifas dos EUA, Itaipu, OSCE em crise e o Irã sob bloqueio"
   },
   {
    "t": "Mercosul: bloco ou cada um?",
-   "b": "Em Montevidéu, o Brasil defendeu negociar em bloco; a Argentina assumiu a presidência pro tempore e mandou ao Senado o acordo com os EUA, que zera tarifas para 221 produtos e fere a TEC.",
+   "b": "Em Montevidéu, Lula acusou sócios de violar o Tratado de Assunção e disse que o Brasil negociará sozinho; Milei, que assumiu a presidência pro tempore, defende acordos próprios, como o com os EUA.",
    "l": [
     "Decisão CMC 32/2000: negociação conjunta",
-    "Uruguai também busca flexibilizar",
-    "1º Conselho de Comércio Mercosul–UE"
+    "Risco de triangulação e regras de origem",
+    "Mercosul faz 35 anos em 2026"
    ],
    "n": "União aduaneira imperfeita: TEC desde 1995."
+  },
+  {
+   "t": "Mercosul–UE e Itaipu",
+   "b": "No 1º Conselho de Comércio Mercosul–UE, o Brasil mostrou alta de 16,2% no comércio e reclamou de barreiras. Com o Paraguai, Lula priorizou a revisão do Anexo C de Itaipu.",
+   "l": [
+    "Acordo provisório em vigor desde 1º/5",
+    "Anexo C: tarifa, dívida e cessão de energia",
+    "Paraguai: Pedro Alliana assumiu em novembro"
+   ]
   },
   {
    "t": "EUA × Brasil: aviões e açúcar",
@@ -468,58 +567,48 @@
    ]
   },
   {
-   "t": "Brasil e direitos humanos",
-   "b": "O Itamaraty acusou o Talibã de 'discriminação institucionalizada' de mulheres e meninas, citando a CEDAW. Antes, o Brasil cobrou da UE critério técnico para voltar a exportar frango e mel.",
+   "t": "Brasil, direitos humanos e ONU",
+   "b": "O Itamaraty acusou o Talibã de 'discriminação institucionalizada' de mulheres, citando a CEDAW. Na ONU, Grynspan liderou a 10ª sondagem para suceder Guterres, ainda sem consenso.",
    "l": [
-    "CEDAW (1979), comitê de 23 especialistas",
-    "Prevalência dos DH: art. 4º, II, CF",
-    "Brasil e Venezuela reataram agenda"
-   ]
-  },
-  {
-   "t": "Europa: dissuasão e OSCE",
-   "b": "A Dinamarca aderiu à dissuasão nuclear francesa; a OSCE, em Lugano, ficou sem presidente para 2027. Chanceleres da OTAN cobraram mais ajuda a Kiev; drone russo atingiu a embaixada alemã.",
-   "l": [
-    "França: Estado nuclear do TNP",
-    "OSCE decide por consenso",
-    "Rubio: risco de 'metástase' da guerra"
-   ],
-   "n": "Orçamento russo de 2027: juros superam saúde + educação."
-  },
-  {
-   "t": "ONU: sucessão travada",
-   "b": "Rebeca Grynspan liderou a 10ª sondagem do Conselho de Segurança para suceder Guterres, mas ainda enfrenta oposição; um investigador da ONU apontou crimes de guerra de Israel no Líbano.",
-   "l": [
+    "CEDAW (1979)",
     "SG: indicação do CSNU, nomeação da AGNU",
-    "P5 com veto na escolha",
     "Mandato começa em 1º/1/2027"
    ]
   },
   {
-   "t": "Israel: governo sem Netanyahu?",
-   "b": "Eisenkot fechou acordos com o 'bloco da mudança'; Bennett rejeitou depender dos partidos árabes, mas sua facção rompeu com ele. O prazo para formar governo vai até 6/12.",
+   "t": "Europa: dissuasão e OSCE",
+   "b": "A Dinamarca aderiu à dissuasão nuclear francesa; a OSCE, em Lugano, ficou sem presidente para 2027. Ucrânia, EUA e europeus cobram de Moscou uma data para negociar.",
    "l": [
-    "61 de 120 cadeiras na Knesset",
-    "Partidos árabes têm 19 cadeiras",
-    "Se falhar, a vez passa a Netanyahu"
+    "França: Estado nuclear do TNP",
+    "OSCE decide por consenso",
+    "Rubio: risco de 'metástase' da guerra"
    ]
   },
   {
-   "t": "Golfo, Irã e Sudão",
-   "b": "O Catar tenta reabrir a negociação EUA–Irã enquanto seguem os incidentes em Ormuz; os Emirados deixaram o Quad que media a guerra no Sudão; Trump diz que a Turquia trocará o S-400 pelo F-35.",
+   "t": "Irã, Golfo e Sudão",
+   "b": "Sob bloqueio naval dos EUA, o Irã sediou a cúpula da ECO e disse aceitar diálogo; o Paquistão ofereceu mediação. Os Emirados deixaram o Quad que media a guerra no Sudão.",
    "l": [
-    "Ormuz: choque no petróleo",
-    "Sanções secundárias (CAATSA) e a Turquia",
-    "Sudão: guerra SAF × RSF desde 2023"
+    "ECO: Irã, Turquia, Paquistão e Ásia Central",
+    "Sanções secundárias dos EUA",
+    "Sudão: SAF × RSF desde 2023"
    ]
   },
   {
-   "t": "China, clima e tecnologia",
-   "b": "Pequim impôs controle à exportação de robôs humanoides e afastou o chefe do Partido em Xangai. A OMM declarou o El Niño mais forte da série, com novembro acima de 2 °C do pré-industrial.",
+   "t": "Clima: El Niño e navios",
+   "b": "A OMM declarou o El Niño mais forte da série, com novembro acima de 2 °C. Na IMO, EUA e Arábia Saudita barraram o preço de carbono para navios, adiado para 2029.",
+   "l": [
+    "IMO: agência da ONU em Londres",
+    "Navegação: fora das NDCs de Paris",
+    "Paris: 1,5 °C é média de longo prazo"
+   ]
+  },
+  {
+   "t": "China, Israel e economia",
+   "b": "Pequim controlou a exportação de robôs humanoides; em Israel, Eisenkot tentou formar governo sem Netanyahu. Morreu Warren Buffett, símbolo do investimento de longo prazo.",
    "l": [
     "Art. XXI do GATT: exceção de segurança",
-    "El Niño: seca no N/NE, chuva no Sul",
-    "Paris: 1,5 °C é média de longo prazo"
+    "Knesset: 61 de 120 cadeiras",
+    "Buffett defendia imposto maior para ricos"
    ]
   },
   {
@@ -528,8 +617,8 @@
    "l": [
     "Mercosul é união aduaneira imperfeita, não mercado comum",
     "Seção 301 é lei dos EUA, não regra da OMC",
-    "Um mês acima de 2 °C não 'rompe' formalmente Paris",
-    "Dissuasão francesa: decisão de uso só do presidente francês",
+    "Anexo C de Itaipu: revisão após 50 anos (2023)",
+    "IMO cuida das emissões de navios; Paris não as cobre",
     "OSCE decide por consenso (exceção: consenso menos um)"
    ]
   }

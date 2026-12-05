@@ -1,0 +1,427 @@
+{
+ "kind": "deck",
+ "materia": "Política Internacional",
+ "assunto": "Relações Brasil–África e Brasil–Oriente Médio",
+ "edital": "2",
+ "notionUrl": "https://app.notion.com/p/42277560e5fa80279857c1c163be3696",
+ "updatedAt": "2026-12-05",
+ "items": [
+  {
+   "id": "f1",
+   "t": "f",
+   "q": "Quem presidiu a Assembleia Geral da ONU que aprovou a partilha da Palestina, em 1947?",
+   "a": "O brasileiro Oswaldo Aranha.",
+   "exp": "A Resolução 181 (II), de 29/11/1947, previa um Estado judeu, um árabe e Jerusalém sob regime internacional."
+  },
+  {
+   "id": "f2",
+   "t": "f",
+   "q": "Em que operação de paz o Brasil enviou o 'Batalhão Suez'?",
+   "a": "Na UNEF I, a Força de Emergência da ONU criada após a Crise de Suez (1956).",
+   "exp": "Primeira força de paz armada da ONU; os contingentes brasileiros serviram de 1957 até o fim da missão, em 1967."
+  },
+  {
+   "id": "f3",
+   "t": "f",
+   "q": "Qual é a ambiguidade da Resolução 242 (1967) do Conselho de Segurança?",
+   "a": "A versão inglesa fala em retirada 'from territories occupied' (sem artigo); a francesa, 'des territoires occupés' (dos territórios).",
+   "exp": "Israel lê 'de territórios'; árabes e o Brasil defendem a retirada de todos os territórios ocupados em 1967."
+  },
+  {
+   "id": "f4",
+   "t": "f",
+   "q": "Que voto brasileiro de 1975 marcou a aproximação com o mundo árabe?",
+   "a": "O voto a favor da Resolução 3379 da AGNU, que definiu o sionismo como forma de racismo.",
+   "exp": "Foi no governo Geisel, após o choque do petróleo. A resolução foi revogada em 1991 (Res. 46/86)."
+  },
+  {
+   "id": "f5",
+   "t": "f",
+   "q": "Por que o Brasil se aproximou dos países árabes nos anos 1970?",
+   "a": "Pelo primeiro choque do petróleo (1973): dependência de petróleo importado e busca de mercados para bens e serviços.",
+   "exp": "Construtoras e a Petrobras (via Braspetro) ganharam contratos no Iraque, na Arábia Saudita e na Líbia."
+  },
+  {
+   "id": "f6",
+   "t": "f",
+   "q": "O que foi a missão Paulo Tarso Flecha de Lima (1990)?",
+   "a": "A gestão diplomática para trazer de volta os brasileiros retidos no Iraque após a invasão do Kuwait.",
+   "exp": "Centenas de trabalhadores de empresas brasileiras ficaram retidos; o episódio ajudou a esfriar a presença brasileira na região nos anos 1990."
+  },
+  {
+   "id": "f7",
+   "t": "f",
+   "q": "O que é a ASPA?",
+   "a": "A Cúpula América do Sul–Países Árabes, criada por iniciativa de Lula; a primeira reunião foi em Brasília, em 2005.",
+   "exp": "Dela nasceu a BibliASPA, biblioteca e centro de pesquisa em São Paulo."
+  },
+  {
+   "id": "f8",
+   "t": "f",
+   "q": "O que previa a Declaração de Teerã (2010)?",
+   "a": "Brasil e Turquia acertaram com o Irã a troca de 1.200 kg de urânio levemente enriquecido, depositado na Turquia, por combustível a 20% para um reator de pesquisa.",
+   "exp": "Semanas depois o Conselho de Segurança aprovou novas sanções (Res. 1929), com voto contrário de Brasil e Turquia."
+  },
+  {
+   "id": "f9",
+   "t": "f",
+   "q": "Quando e em que bases o Brasil reconheceu o Estado da Palestina?",
+   "a": "Em dezembro de 2010, nas fronteiras de 1967.",
+   "exp": "Fim do segundo mandato de Lula; vários vizinhos sul-americanos fizeram o mesmo logo depois."
+  },
+  {
+   "id": "f10",
+   "t": "f",
+   "q": "Quem foi o primeiro embaixador negro do Brasil e onde serviu?",
+   "a": "Raymundo Souza Dantas, em Gana, nomeado em 1961.",
+   "exp": "Símbolo da Política Externa Independente (Jânio/Afonso Arinos) e da abertura à África recém-descolonizada."
+  },
+  {
+   "id": "f11",
+   "t": "f",
+   "q": "O que foi o 'périplo africano' de Gibson Barbosa?",
+   "a": "A viagem do chanceler de Médici, em 1972, a nove países africanos independentes.",
+   "exp": "Buscava comércio e apoio político, mas esbarrava na proximidade com Portugal, ainda colonial."
+  },
+  {
+   "id": "f12",
+   "t": "f",
+   "q": "O que é a ZOPACAS?",
+   "a": "A Zona de Paz e Cooperação do Atlântico Sul, criada pela Resolução 41/11 da AGNU (1986), por iniciativa brasileira.",
+   "exp": "Reúne países sul-americanos e africanos banhados pelo Atlântico Sul; propõe manter a região livre de armas nucleares e de rivalidades extrarregionais."
+  },
+  {
+   "id": "f13",
+   "t": "f",
+   "q": "Qual foi o gesto brasileiro de 1975 em relação a Angola?",
+   "a": "O Brasil foi o primeiro país a reconhecer o governo do MPLA, na independência (11/11/1975).",
+   "exp": "Governo Geisel (pragmatismo responsável), mesmo com o MPLA apoiado por Cuba e URSS."
+  },
+  {
+   "id": "m1",
+   "t": "m",
+   "q": "Em que governo o Brasil reconheceu as independências de Guiné-Bissau, Angola e Moçambique?",
+   "opts": [
+    "Geisel",
+    "Médici",
+    "Figueiredo",
+    "Castelo Branco"
+   ],
+   "ans": 0,
+   "exp": "O pragmatismo responsável de Geisel rompeu com a solidariedade a Portugal: Guiné-Bissau em 1974, Angola e Moçambique em 1975."
+  },
+  {
+   "id": "m2",
+   "t": "m",
+   "q": "Qual dessas afirmações sobre a Declaração de Teerã (2010) está correta?",
+   "opts": [
+    "Foi negociada por Brasil e Turquia e previa depositar o urânio iraniano na Turquia.",
+    "Previa que o urânio iraniano fosse enriquecido na Rússia.",
+    "Foi endossada pelo Conselho de Segurança, que suspendeu as sanções ao Irã.",
+    "Foi negociada por Brasil e China no âmbito do BRICS."
+   ],
+   "ans": 0,
+   "exp": "O enriquecimento na Rússia era a proposta do Grupo de Viena de 2009. Após a declaração, o CSNU aprovou a Res. 1929, com novas sanções."
+  },
+  {
+   "id": "m3",
+   "t": "m",
+   "q": "A ZOPACAS foi criada:",
+   "opts": [
+    "por resolução da AGNU de 1986, por iniciativa brasileira",
+    "por tratado entre Brasil, Argentina e África do Sul em 1975",
+    "pelo Mercosul, em 1991",
+    "pelo IBAS, em 2003"
+   ],
+   "ans": 0,
+   "exp": "Resolução 41/11 (1986). Não é tratado nem organização com sede: é uma zona declarada pela Assembleia Geral."
+  },
+  {
+   "id": "m4",
+   "t": "m",
+   "q": "Na viagem de Lula ao Oriente Médio em dezembro de 2003, NÃO estava no roteiro:",
+   "opts": [
+    "Israel",
+    "Síria",
+    "Líbano",
+    "Egito"
+   ],
+   "ans": 0,
+   "exp": "Lula foi a Síria, Líbano, Emirados, Egito e Líbia. Foi a primeira visita de um chefe de Estado brasileiro à região desde D. Pedro II."
+  },
+  {
+   "id": "m5",
+   "t": "m",
+   "q": "Sobre a posição brasileira diante da Resolução 3379 da AGNU (1975), é correto afirmar que o Brasil:",
+   "opts": [
+    "votou a favor do texto que definia o sionismo como forma de racismo",
+    "absteve-se para manter a equidistância",
+    "votou contra, alinhado aos EUA",
+    "não participou da votação"
+   ],
+   "ans": 0,
+   "exp": "O voto favorável, no governo Geisel, refletia a aproximação com os árabes após 1973."
+  },
+  {
+   "id": "m6",
+   "t": "m",
+   "q": "No governo Bolsonaro, a promessa de levar a embaixada em Israel para Jerusalém resultou em:",
+   "opts": [
+    "um escritório comercial em Jerusalém, mantida a embaixada em Tel Aviv",
+    "a transferência da embaixada em 2019",
+    "o rompimento com a Liga Árabe",
+    "o reconhecimento de Jerusalém como capital indivisa pelo Congresso"
+   ],
+   "ans": 0,
+   "exp": "A pressão de países árabes, grandes compradores de carne e frango, pesou. Bolsonaro também buscou investimentos de Arábia Saudita, Emirados e Catar."
+  },
+  {
+   "id": "c1",
+   "t": "c",
+   "s": "O Brasil participou da UNEF I, primeira força de paz armada da ONU, enviando tropas ao Sinai e a Gaza de 1957 até o fim da missão, em 1967.",
+   "ans": "C",
+   "exp": "O 'Batalhão Suez' serviu durante toda a missão, que acabou com a retirada pedida pelo Egito, às vésperas da Guerra dos Seis Dias."
+  },
+  {
+   "id": "c2",
+   "t": "c",
+   "s": "A imigração do Levante para o Brasil, iniciada por volta de 1870, foi composta majoritariamente por muçulmanos palestinos.",
+   "ans": "E",
+   "trap": 6,
+   "exp": "A maioria era de cristãos sírios e libaneses (maronitas, ortodoxos, melquitas). Por virem do Império Otomano, eram chamados de 'turcos'."
+  },
+  {
+   "id": "c3",
+   "t": "c",
+   "s": "A divergência entre as versões inglesa e francesa da Resolução 242 permite discutir se Israel deveria se retirar de todos os territórios ocupados em 1967 ou apenas de parte deles.",
+   "ans": "C",
+   "exp": "O Brasil adota a leitura da versão francesa ('des territoires'): retirada de todos os territórios."
+  },
+  {
+   "id": "c4",
+   "t": "c",
+   "s": "Para preservar a equidistância, o Brasil absteve-se na votação da Resolução 3379 da AGNU, de 1975.",
+   "ans": "E",
+   "trap": 2,
+   "exp": "O Brasil votou a favor. A equidistância cedeu lugar à aproximação com os árabes depois do choque do petróleo."
+  },
+  {
+   "id": "c5",
+   "t": "c",
+   "s": "A ZOPACAS foi instituída por tratado entre Brasil, Argentina e África do Sul, com sede permanente em Brasília.",
+   "ans": "E",
+   "trap": 3,
+   "exp": "Foi criada pela Resolução 41/11 da AGNU (1986), por iniciativa brasileira, e não tem sede nem secretariado permanente."
+  },
+  {
+   "id": "c6",
+   "t": "c",
+   "s": "Na Declaração de Teerã (2010), Brasil e Turquia acertaram com o Irã que o urânio iraniano seria enriquecido na Rússia.",
+   "ans": "E",
+   "trap": 3,
+   "exp": "O urânio levemente enriquecido ficaria depositado na Turquia, em troca de combustível a 20%. A ideia de enriquecer na Rússia era do Grupo de Viena (2009)."
+  },
+  {
+   "id": "c7",
+   "t": "c",
+   "s": "No governo Bolsonaro, a embaixada do Brasil em Israel foi transferida de Tel Aviv para Jerusalém.",
+   "ans": "E",
+   "trap": 5,
+   "exp": "Só foi aberto um escritório comercial em Jerusalém (2019). A embaixada continuou em Tel Aviv."
+  },
+  {
+   "id": "c8",
+   "t": "c",
+   "s": "A política africana do governo Lula incluiu um escritório da Embrapa em Gana e o apoio da Fiocruz a uma fábrica de antirretrovirais em Moçambique.",
+   "ans": "C",
+   "exp": "Cooperação técnica Sul-Sul, somada a visitas presidenciais frequentes, abertura de embaixadas e presença de construtoras brasileiras."
+  },
+  {
+   "id": "c9",
+   "t": "c",
+   "s": "Durante a Guerra do Golfo, a missão de Paulo Tarso Flecha de Lima buscou a volta dos brasileiros retidos no Iraque após a invasão do Kuwait.",
+   "ans": "C",
+   "exp": "O episódio contribuiu para o recuo da presença brasileira no Oriente Médio nos anos 1990."
+  },
+  {
+   "id": "c10",
+   "t": "c",
+   "s": "As sanções culturais e esportivas do Brasil contra a África do Sul do apartheid foram adotadas por decreto do governo Sarney, em 1985.",
+   "ans": "C",
+   "exp": "Decreto 91.524/1985. Figueiredo havia intensificado a presença na África (foi o primeiro presidente a visitar a África subsaariana, em 1983), mas as sanções vieram com Sarney."
+  },
+  {
+   "id": "c11",
+   "t": "c",
+   "s": "Na política externa independente, o Brasil condenou abertamente o colonialismo português em Angola e Moçambique e rompeu o Tratado de Amizade e Consulta com Portugal.",
+   "ans": "E",
+   "trap": 5,
+   "exp": "O Brasil apoiou a descolonização em tese, mas evitou confrontar Portugal; o Tratado de Amizade e Consulta (1953) nunca foi rompido. Essa ambiguidade só acabou com Geisel."
+  },
+  {
+   "id": "c12",
+   "t": "c",
+   "s": "A Empresa Brasileira de Pesquisa Agropecuária (EMBRAPA) tem sido, tradicionalmente, o principal agente brasileiro de cooperação em segurança alimentar e nutricional no âmbito da CPLP.",
+   "ans": "C",
+   "ano": "2015",
+   "prova": "Q21 item 1",
+   "ctx": "Comunidade dos Países de Língua Portuguesa (CPLP)",
+   "exp": "A Embrapa concentra a cooperação técnica agrícola brasileira com os países africanos de língua portuguesa."
+  },
+  {
+   "id": "c13",
+   "t": "c",
+   "s": "Os Estados-membros da CPLP são Angola, Brasil, Cabo Verde, Guiné Bissau, Moçambique, Portugal, São Tomé e Príncipe e Timor Leste.",
+   "ans": "E",
+   "trap": 4,
+   "ano": "2015",
+   "prova": "Q21 item 3",
+   "ctx": "Comunidade dos Países de Língua Portuguesa (CPLP)",
+   "exp": "Falta a Guiné Equatorial, admitida em 2014 (Cúpula de Díli). A CPLP tem nove membros."
+  },
+  {
+   "id": "c14",
+   "t": "c",
+   "s": "A Irmandade Muçulmana contou com apoio irrestrito das autoridades sauditas nas últimas décadas, apesar de sua oposição à intervenção norte-americana no Kuwait e, depois, no Iraque. Entretanto, os sauditas apoiaram a deposição de sua liderança no Egito quando ela sinalizou sua disposição em dialogar com o Irã e, em 2015, o governo saudita declarou a Irmandade Muçulmana uma organização terrorista.",
+   "ans": "E",
+   "trap": 4,
+   "ano": "2015",
+   "prova": "Q25 item 1",
+   "ctx": "Situação política no Oriente Médio e no mundo islâmico em geral",
+   "exp": "Não houve 'apoio irrestrito': Riad rompeu com a Irmandade desde a Guerra do Golfo e a classificou como terrorista em março de 2014, não em 2015."
+  },
+  {
+   "id": "c15",
+   "t": "c",
+   "s": "A Guerra Civil na Síria é particularmente complexa: tanto a Arábia Saudita como a Turquia e a Irmandade Muçulmana (inclusive o Hamas) opõem-se ao governo de Bashar al-Assad, mas cada um deles apoia grupos diferentes de rebeldes, enquanto o governo de Damasco é apoiado pelo Irã, pela Rússia e pelo Hizbollah, que, por sua vez, é um aliado do Hamas no conflito com Israel.",
+   "ans": "C",
+   "ano": "2015",
+   "prova": "Q25 item 2",
+   "ctx": "Situação política no Oriente Médio e no mundo islâmico em geral",
+   "exp": "O item descreve a rede cruzada de alianças: Hamas e Hizbollah ficaram em lados opostos na Síria, mas juntos contra Israel."
+  },
+  {
+   "id": "c16",
+   "t": "c",
+   "s": "A Irmandade Muçulmana, que foi organizada na Arábia Saudita em 1928 como reação à influência ocidental, defende, entre outras ideias, a implantação da Charia (lei corânica) e a unificação do mundo muçulmano, a ser imposta pela propaganda e pela força.",
+   "ans": "E",
+   "trap": 3,
+   "ano": "2015",
+   "prova": "Q25 item 4",
+   "ctx": "Situação política no Oriente Médio e no mundo islâmico em geral",
+   "exp": "A Irmandade foi fundada no Egito, em 1928, por Hassan al-Banna."
+  },
+  {
+   "id": "c17",
+   "t": "c",
+   "s": "Os Acordos de Oslo criaram uma Autoridade Palestina, mas não alteraram o status de Jerusalém.",
+   "ans": "C",
+   "ano": "2018",
+   "prova": "Manhã · Q18 item 2",
+   "ctx": "Questão árabe-israelense (discurso de Dilma Rousseff na 66.ª AGNU)",
+   "exp": "Oslo (1993–1995) deixou Jerusalém, fronteiras, refugiados e assentamentos para as negociações de status final."
+  },
+  {
+   "id": "c18",
+   "t": "c",
+   "s": "O brasileiro Osvaldo Aranha foi o presidente da Assembleia-Geral da ONU em 1947, que aprovou a resolução sobre o Plano de Partição da Palestina, com a chamada 'solução de dois Estados'.",
+   "ans": "C",
+   "ano": "2018",
+   "prova": "Manhã · Q18 item 4",
+   "ctx": "Questão árabe-israelense (discurso de Dilma Rousseff na 66.ª AGNU)",
+   "exp": "Resolução 181 (II), de 29/11/1947: um Estado judeu, um árabe e Jerusalém sob regime internacional."
+  }
+ ],
+ "resumo": [
+  {
+   "k": "capa",
+   "b": "Brasil, Oriente Médio e África: equidistância, petróleo, Sul-Sul e mediação"
+  },
+  {
+   "t": "Imigração do Levante",
+   "b": "Desde c. 1870 chegaram sírios e libaneses, sobretudo cristãos, chamados de 'turcos' por virem do Império Otomano. Fixaram-se em SP, RJ e PR e marcaram o comércio.",
+   "l": [
+    "Maioria cristã (maronitas, ortodoxos)",
+    "'Turco': origem otomana, não étnica",
+    "Base da maior diáspora libanesa do mundo"
+   ]
+  },
+  {
+   "t": "ONU, 1947–1967",
+   "b": "Oswaldo Aranha presidiu a AGNU que aprovou a partilha (Res. 181). O Brasil enviou o Batalhão Suez à UNEF I (1957–1967) e manteve equidistância entre Israel e árabes.",
+   "l": [
+    "Res. 181 (1947): dois Estados",
+    "UNEF I: 1ª força de paz armada",
+    "Equidistância como regra"
+   ]
+  },
+  {
+   "t": "Res. 242 e mediação",
+   "b": "Após a Guerra dos Seis Dias, a Res. 242 pediu retirada israelense; o Brasil defende a leitura francesa (todos os territórios). Gibson Barbosa ofereceu mediação Egito–Israel.",
+   "l": [
+    "'from territories' × 'des territoires'",
+    "Retirada total: posição brasileira",
+    "Terra por paz"
+   ]
+  },
+  {
+   "t": "Petróleo e guinada árabe",
+   "b": "O choque de 1973 aproximou o Brasil dos árabes: voto pela Res. 3379 (1975), diálogo com a OLP e construtoras e Petrobras no Iraque, na Arábia Saudita e na Líbia.",
+   "l": [
+    "Res. 3379: sionismo como racismo",
+    "Revogada em 1991",
+    "Iraque: petróleo por serviços"
+   ],
+   "n": "Pragmatismo: diversificar fornecedores e mercados."
+  },
+  {
+   "t": "Anos 1990: recuo",
+   "b": "Com a Guerra do Golfo e os brasileiros retidos no Iraque (missão Flecha de Lima), a região perdeu peso; a prioridade passou a EUA, Europa e Mercosul.",
+   "l": [
+    "Invasão do Kuwait (1990)",
+    "Missão Paulo Tarso Flecha de Lima",
+    "Foco no Ocidente e no Mercosul"
+   ]
+  },
+  {
+   "t": "Lula, Bolsonaro, Lula 3",
+   "b": "Lula visitou a região em 2003, criou a ASPA (2005), foi a Annapolis (2007), reconheceu a Palestina (2010) e mediou com a Turquia a Declaração de Teerã. Bolsonaro aproximou-se de Israel.",
+   "l": [
+    "ASPA e BibliASPA",
+    "Palestina: fronteiras de 1967",
+    "Teerã: urânio depositado na Turquia",
+    "Jerusalém: só escritório comercial"
+   ]
+  },
+  {
+   "t": "África: PEI e ambiguidade",
+   "b": "A PEI abriu embaixadas e nomeou Souza Dantas para Gana, mas não confrontou Portugal. Gibson Barbosa fez o périplo africano (1972), freado pelos laços com Lisboa.",
+   "l": [
+    "1º embaixador negro: Gana, 1961",
+    "Tratado de Amizade com Portugal (1953)",
+    "Périplo: nove países (1972)"
+   ]
+  },
+  {
+   "t": "Geisel, Sarney e ZOPACAS",
+   "b": "Geisel reconheceu Guiné-Bissau, Angola (primeiro país a reconhecer o MPLA) e Moçambique. Sarney adotou sanções à África do Sul (1985); a ZOPACAS nasceu em 1986.",
+   "l": [
+    "Pragmatismo responsável",
+    "Sanções ao apartheid: decreto de 1985",
+    "ZOPACAS: Res. AGNU 41/11"
+   ],
+   "n": "Lula: Embrapa em Gana, Fiocruz em Moçambique."
+  },
+  {
+   "k": "fim",
+   "t": "Pegadinhas que caem",
+   "l": [
+    "Imigrantes do Levante: maioria cristã, não palestina",
+    "UNEF I terminou em 1967",
+    "Teerã 2010: depósito na Turquia, não enriquecimento na Rússia",
+    "ZOPACAS é resolução da AGNU, não tratado",
+    "Irmandade Muçulmana: fundada no Egito (1928)"
+   ]
+  }
+ ]
+}
