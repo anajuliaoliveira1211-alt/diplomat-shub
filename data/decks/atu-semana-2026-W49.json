@@ -5,7 +5,7 @@
  "edital": "13",
  "week": "2026-W49",
  "notionUrl": "",
- "updatedAt": "2026-12-05",
+ "updatedAt": "2026-12-06",
  "items": [
   {
    "id": "c1",
@@ -531,22 +531,120 @@
    "q": "Quem integra a ECO, cuja cúpula ocorreu em Teerã?",
    "a": "Irã, Turquia, Paquistão, Afeganistão, Azerbaijão e as cinco repúblicas da Ásia Central.",
    "exp": "O Irã, sob bloqueio naval dos EUA, usou a cúpula para mostrar que não está isolado."
+  },
+  {
+   "id": "c36",
+   "t": "c",
+   "s": "A declaração de Paris sobre a frota fantasma russa autoriza os signatários a abordar petroleiros suspeitos em qualquer circunstância, independentemente das regras do direito do mar.",
+   "ans": "E",
+   "exp": "Errado: o texto promete abordagens e inspeções 'em estrita conformidade com o direito internacional'. Pela CNUDM, em alto-mar vale a jurisdição do Estado de bandeira; por isso o foco é em navios sem bandeira válida ou com bandeira falsa.",
+   "ctx": "Em Paris, França e Reino Unido reúnem cerca de 40 países e prometem abordar, sancionar e cortar combustível à 'frota fantasma' russa"
+  },
+  {
+   "id": "f36",
+   "t": "f",
+   "q": "Qual é a função da 'frota fantasma' russa e quem copresidiu a conferência de Paris contra ela (4/12)?",
+   "a": "Petroleiros de dono opaco e seguro precário que levam ~80% do petróleo russo, driblando o teto de preço do G7; a conferência foi copresidida por França e Reino Unido.",
+   "exp": "17 países e a UE prometeram mais abordagens 'conforme o direito internacional' e sanções a bandeira, seguro e portos."
+  },
+  {
+   "id": "c37",
+   "t": "c",
+   "s": "O T-MEC (USMCA), que substituiu o NAFTA em 2020, prevê uma revisão conjunta no sexto ano de vigência, iniciada em julho de 2026.",
+   "ans": "C",
+   "exp": "Certo: o acordo entrou em vigor em 1º/7/2020 e tem cláusula de revisão conjunta após seis anos. Sem acordo para renová-lo, passa a ter revisões anuais e expira em 2036.",
+   "ctx": "Sheinbaum diz que acordo tarifário bilateral com os EUA não substitui o T-MEC e quer fechá-lo na cúpula do G20 em Miami"
+  },
+  {
+   "id": "f37",
+   "t": "f",
+   "q": "O que Sheinbaum separou ao falar do acordo tarifário com os EUA (4/12)?",
+   "a": "O acordo bilateral contra as tarifas da Seção 232 (carros, aço, alumínio) e o T-MEC, cuja revisão trilateral segue desde 1º/7/2026.",
+   "exp": "O México quer fechar o bilateral no G20 de Miami (14–15/12)."
+  },
+  {
+   "id": "c38",
+   "t": "c",
+   "s": "A Associação Internacional de Desenvolvimento (AID) é o braço do Grupo Banco Mundial que empresta a juros de mercado a países de renda média.",
+   "ans": "E",
+   "exp": "Errado: isso descreve o BIRD. A AID dá doações e empréstimos concessionais (juros quase zero e prazos longos) aos países mais pobres, hoje 78.",
+   "ctx": "Banco Mundial abre em Tashkent a negociação da AID-22 e mira repetir o recorde de US$ 100 bilhões para os 78 países mais pobres"
+  },
+  {
+   "id": "f38",
+   "t": "f",
+   "q": "Qual é a meta do Banco Mundial para a AID-22 e onde começou a negociação?",
+   "a": "Repetir o recorde de US$ 100 bilhões (jul/2028–jun/2031) para 78 países pobres; a negociação abriu em Tashkent, em 5/12.",
+   "exp": "Na AID-21, US$ 23,7 bi de doações viraram US$ 100 bi com reembolsos e captação no mercado."
+  },
+  {
+   "id": "c39",
+   "t": "c",
+   "s": "O estreito de Bab el-Mandeb liga o mar Vermelho ao golfo de Áden e é passagem obrigatória da rota marítima entre o canal de Suez e o oceano Índico.",
+   "ans": "C",
+   "exp": "Certo: fica entre o Iêmen e Djibuti/Eritreia. Com o estreito de Ormuz, entre o golfo Pérsico e o golfo de Omã, forma os dois gargalos do petróleo do Oriente Médio.",
+   "ctx": "Arábia Saudita derruba míssil houthi lançado contra Riade, e Paquistão envia tropas para reforçar a defesa saudita"
+  },
+  {
+   "id": "f39",
+   "t": "f",
+   "q": "Que dois estreitos estão ameaçados pela guerra no Golfo e no Iêmen?",
+   "a": "Ormuz (golfo Pérsico–golfo de Omã), sob bloqueio e minas, e Bab el-Mandeb (mar Vermelho–golfo de Áden), rumo ao qual avançam os houthis.",
+   "exp": "Em 5/12, a Arábia Saudita derrubou míssil houthi contra Riade; o Paquistão envia tropas."
+  },
+  {
+   "id": "m1",
+   "t": "m",
+   "q": "Na cúpula de Montevidéu (4/12), Lula acusou sócios do Mercosul de violar o Tratado de Assunção. Qual norma do bloco obriga a negociar acordos comerciais com terceiros em conjunto?",
+   "opts": [
+    "A Decisão CMC 32/2000.",
+    "O Tratado de Montevidéu de 1980, que criou a ALADI.",
+    "O Protocolo de Ushuaia, sobre compromisso democrático.",
+    "O Protocolo de Olivos, que criou o Parlamento do Mercosul."
+   ],
+   "ans": 0,
+   "exp": "A Decisão CMC 32/2000 reafirmou o compromisso de negociar em bloco. o Tratado de Montevidéu (1980) criou a ALADI; Ushuaia (1998) trata da cláusula democrática; Olivos (2002) cuida da solução de controvérsias (o Parlasul é de 2005)."
+  },
+  {
+   "id": "m2",
+   "t": "m",
+   "q": "A semana teve sanções europeias à frota fantasma russa e tarifas dos EUA sobre o Brasil. Qual é a posição tradicional da PEB sobre sanções?",
+   "opts": [
+    "O Brasil só aplica sanções aprovadas pelo Conselho de Segurança da ONU e critica medidas unilaterais.",
+    "O Brasil aplica automaticamente as sanções da União Europeia por causa do acordo Mercosul–UE.",
+    "O Brasil aplica sanções unilaterais sempre que a OMC autoriza.",
+    "O Brasil não aplica nem as sanções do Conselho de Segurança, por considerá-las ingerência."
+   ],
+   "ans": 0,
+   "exp": "O Brasil incorpora ao direito interno as sanções do CSNU (Capítulo VII da Carta) e rejeita as unilaterais, como as da UE contra a Rússia ou as da Seção 301 dos EUA, que contesta na OMC."
+  },
+  {
+   "id": "m3",
+   "t": "m",
+   "q": "Ormuz bloqueado, houthis rumo a Bab el-Mandeb e a IMO sem preço de carbono para navios. O que essas notícias da semana têm em comum?",
+   "opts": [
+    "A dependência do comércio mundial de rotas marítimas e gargalos estratégicos, regulados pelo direito do mar e pela IMO.",
+    "Todas envolvem o Conselho de Segurança impondo sanções sob o Capítulo VII.",
+    "Todas tratam de rotas fluviais sul-americanas, como a hidrovia Paraguai–Paraná.",
+    "Todas são reguladas pelo Acordo de Paris, que cobre as emissões do transporte marítimo."
+   ],
+   "ans": 0,
+   "exp": "Cerca de 80% do comércio mundial vai por mar. Estreitos como Ormuz e Bab el-Mandeb são gargalos (choke points) regidos pela CNUDM (passagem em trânsito). A IMO, agência da ONU, regula a navegação; o Acordo de Paris não cobre as emissões de navios."
   }
  ],
  "resumo": [
   {
    "k": "capa",
-   "b": "Mercosul rachado, tarifas dos EUA, Itaipu, OSCE em crise e o Irã sob bloqueio"
+   "b": "Mercosul rachado, tarifas, frota fantasma, Ormuz e Bab el-Mandeb, AID e clima"
   },
   {
    "t": "Mercosul: bloco ou cada um?",
    "b": "Em Montevidéu, Lula acusou sócios de violar o Tratado de Assunção e disse que o Brasil negociará sozinho; Milei, que assumiu a presidência pro tempore, defende acordos próprios, como o com os EUA.",
    "l": [
     "Decisão CMC 32/2000: negociação conjunta",
-    "Risco de triangulação e regras de origem",
-    "Mercosul faz 35 anos em 2026"
-   ],
-   "n": "União aduaneira imperfeita: TEC desde 1995."
+    "Risco de triangulação corrói a TEC",
+    "Brasil ameaça rever regras de origem"
+   ]
   },
   {
    "t": "Mercosul–UE e Itaipu",
@@ -554,16 +652,16 @@
    "l": [
     "Acordo provisório em vigor desde 1º/5",
     "Anexo C: tarifa, dívida e cessão de energia",
-    "Paraguai: Pedro Alliana assumiu em novembro"
+    "Carne e frango barrados na UE"
    ]
   },
   {
-   "t": "EUA × Brasil: aviões e açúcar",
-   "b": "O USTR disse que o Brasil não avançou e defende 10% sobre aeronaves acabadas e mudanças no açúcar (Seção 301). Já vigoram 25% + 12,5% desde julho, contestados na OMC.",
+   "t": "Tarifas: Brasil e México",
+   "b": "O USTR quer 10% a mais sobre aviões brasileiros (Seção 301). O México negocia à parte o fim das tarifas da Seção 232, mas diz que o T-MEC, em revisão, segue trilateral.",
    "l": [
-    "Seção 301: retaliação unilateral",
-    "Embraer na mira",
-    "Audiência em janeiro de 2027"
+    "Seção 301 e 232: leis dos EUA, não da OMC",
+    "T-MEC: revisão no 6º ano (jul/2026)",
+    "G20 em Miami: 14 e 15/12"
    ]
   },
   {
@@ -572,25 +670,26 @@
    "l": [
     "CEDAW (1979)",
     "SG: indicação do CSNU, nomeação da AGNU",
-    "Mandato começa em 1º/1/2027"
+    "Mandato de Guterres acaba em 31/12"
    ]
   },
   {
-   "t": "Europa: dissuasão e OSCE",
-   "b": "A Dinamarca aderiu à dissuasão nuclear francesa; a OSCE, em Lugano, ficou sem presidente para 2027. Ucrânia, EUA e europeus cobram de Moscou uma data para negociar.",
+   "t": "Europa contra a frota fantasma",
+   "b": "Em Paris, França e Reino Unido reuniram ~40 países: mais abordagens, sanções a bandeira, seguro e portos, e proposta de vetar combustível à Rússia no 22º pacote da UE.",
    "l": [
-    "França: Estado nuclear do TNP",
-    "OSCE decide por consenso",
-    "Rubio: risco de 'metástase' da guerra"
+    "Frota leva ~80% do petróleo russo",
+    "Abordagem limitada pela CNUDM",
+    "Dinamarca sob o guarda-chuva nuclear francês",
+    "OSCE sem presidente para 2027"
    ]
   },
   {
-   "t": "Irã, Golfo e Sudão",
-   "b": "Sob bloqueio naval dos EUA, o Irã sediou a cúpula da ECO e disse aceitar diálogo; o Paquistão ofereceu mediação. Os Emirados deixaram o Quad que media a guerra no Sudão.",
+   "t": "Golfo: Ormuz e Bab el-Mandeb",
+   "b": "Sob bloqueio dos EUA, o Irã sediou a cúpula da ECO e disse aceitar diálogo. Os houthis lançaram míssil contra Riade e avançam rumo a Bab el-Mandeb; o Paquistão envia tropas aos sauditas.",
    "l": [
-    "ECO: Irã, Turquia, Paquistão e Ásia Central",
-    "Sanções secundárias dos EUA",
-    "Sudão: SAF × RSF desde 2023"
+    "Ormuz: golfo Pérsico–golfo de Omã",
+    "Bab el-Mandeb: mar Vermelho–golfo de Áden",
+    "Emirados deixam o Quad do Sudão"
    ]
   },
   {
@@ -603,12 +702,12 @@
    ]
   },
   {
-   "t": "China, Israel e economia",
-   "b": "Pequim controlou a exportação de robôs humanoides; em Israel, Eisenkot tentou formar governo sem Netanyahu. Morreu Warren Buffett, símbolo do investimento de longo prazo.",
+   "t": "Desenvolvimento: a AID-22",
+   "b": "Em Tashkent, o Banco Mundial abriu a AID-22 mirando US$ 100 bi para 78 países pobres, com doadores pressionados por gastos militares. A China barrou a exportação de robôs humanoides.",
    "l": [
-    "Art. XXI do GATT: exceção de segurança",
-    "Knesset: 61 de 120 cadeiras",
-    "Buffett defendia imposto maior para ricos"
+    "AID: doações e juros quase zero",
+    "BIRD: empréstimos à renda média",
+    "Art. XXI do GATT: exceção de segurança"
    ]
   },
   {
@@ -616,10 +715,10 @@
    "t": "Pegadinhas que caem",
    "l": [
     "Mercosul é união aduaneira imperfeita, não mercado comum",
-    "Seção 301 é lei dos EUA, não regra da OMC",
-    "Anexo C de Itaipu: revisão após 50 anos (2023)",
+    "Seções 301 e 232 são leis dos EUA, não regras da OMC",
+    "AID ≠ BIRD: a AID atende os mais pobres",
     "IMO cuida das emissões de navios; Paris não as cobre",
-    "OSCE decide por consenso (exceção: consenso menos um)"
+    "Bab el-Mandeb fica no mar Vermelho; Ormuz, no golfo Pérsico"
    ]
   }
  ]

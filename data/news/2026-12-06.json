@@ -1,0 +1,78 @@
+{
+ "kind": "news",
+ "date": "2026-12-06",
+ "cards": [
+  {
+   "id": "2026-12-06-1",
+   "materia": "Política Internacional",
+   "edital": "13.10; 13.1; 13.8; 3",
+   "titulo": "Em Paris, França e Reino Unido reúnem cerca de 40 países e prometem abordar, sancionar e cortar combustível à 'frota fantasma' russa",
+   "resumo": "Na conferência de Paris (4/12), copresidida pelos chanceleres Jean-Noël Barrot (França) e Ed Miliband (Reino Unido), cerca de 40 países discutiram como apertar o cerco à 'frota fantasma': petroleiros velhos, de dono opaco e seguro precário que levam cerca de 80% do petróleo russo exportado. Dezessete países e a UE assinaram declaração prometendo mais abordagens e inspeções 'em estrita conformidade com o direito internacional', sanções a quem fornece bandeira, seguro e serviços portuários e o fim das bandeiras falsas. A França quer que o 22º pacote de sanções da UE, ainda sem consenso, proíba também a venda de combustível que entra na Rússia. O Kremlin chamou as medidas de 'banditismo'.",
+   "porque": "A frota fantasma é a resposta russa ao teto de preço do G7 e às sanções desde 2022: sem ela, Moscou perderia a principal fonte de receita para a guerra na Ucrânia. O caso cruza Política Internacional (eficácia de sanções unilaterais, coesão europeia, relação OTAN–Rússia) e Direito Internacional (liberdade de navegação, Estado de bandeira e limites da abordagem em alto-mar pela CNUDM). O Brasil, que não adota sanções sem aval do Conselho de Segurança e é grande comprador de diesel russo, pode ser afetado se o cerco encarecer o frete e o combustível.",
+   "fonte": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/4/ukraines-western-allies-vow-tougher-clampdown-on-russias-shadow-fleet",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/10/getty_6ac70da84f-1791430056.jpg?resize=1920%2C1440",
+   "imgCredit": "Foto: Al Jazeera",
+   "curso": false,
+   "ce": {
+    "s": "A declaração de Paris sobre a frota fantasma russa autoriza os signatários a abordar petroleiros suspeitos em qualquer circunstância, independentemente das regras do direito do mar.",
+    "ans": "E",
+    "exp": "Errado: o texto promete abordagens e inspeções 'em estrita conformidade com o direito internacional'. Pela CNUDM, em alto-mar vale a jurisdição do Estado de bandeira; por isso o foco é em navios sem bandeira válida ou com bandeira falsa."
+   }
+  },
+  {
+   "id": "2026-12-06-2",
+   "materia": "Política Internacional",
+   "edital": "13.8; 6; 4",
+   "titulo": "Sheinbaum diz que acordo tarifário bilateral com os EUA não substitui o T-MEC e quer fechá-lo na cúpula do G20 em Miami",
+   "resumo": "A presidente do México, Claudia Sheinbaum, disse em 4/12 que o acordo tarifário que negocia com Washington, para derrubar as tarifas americanas da Seção 232 sobre automóveis, aço e alumínio, não substitui o T-MEC (USMCA), cuja revisão conjunta começou em 1º/7/2026. 'O T-MEC tem de ser trilateral, porque é trilateral', afirmou. Os EUA não aceitaram renovar o tratado como está, e o Canadá negocia em separado. O governo mexicano quer concluir o acordo bilateral na cúpula do G20, em Miami, em 14 e 15 de dezembro.",
+   "porque": "Mostra a estratégia dos EUA de trocar acordos regionais por negociações bilaterais, em que têm mais poder de barganha, usando tarifas de 'segurança nacional' (Seção 232). O T-MEC substituiu o NAFTA em 2020 e prevê revisão a cada seis anos; se não for renovado, passa a ter revisões anuais até expirar em 2036. É o mesmo dilema que o Brasil vive no Mercosul (acordo do bloco ou cada um por si), e um México com acesso preferencial ao mercado dos EUA compete com exportações brasileiras de carros, aço e alimentos.",
+   "fonte": "The Rio Times",
+   "url": "https://riotimesonline.com/sheinbaum-usmca-review-continues-bilateral-tariff-deal-separate-2026",
+   "img": "https://www.riotimesonline.com/wp-content/uploads/2026/10/mexico-usmca-border-tijuana-photo.jpg",
+   "imgCredit": "Foto: The Rio Times",
+   "curso": false,
+   "ce": {
+    "s": "O T-MEC (USMCA), que substituiu o NAFTA em 2020, prevê uma revisão conjunta no sexto ano de vigência, iniciada em julho de 2026.",
+    "ans": "C",
+    "exp": "Certo: o acordo entrou em vigor em 1º/7/2020 e tem cláusula de revisão conjunta após seis anos. Sem acordo para renová-lo, passa a ter revisões anuais e expira em 2036."
+   }
+  },
+  {
+   "id": "2026-12-06-3",
+   "materia": "Economia",
+   "edital": "13.9; 13.2; Economia",
+   "titulo": "Banco Mundial abre em Tashkent a negociação da AID-22 e mira repetir o recorde de US$ 100 bilhões para os 78 países mais pobres",
+   "resumo": "Doadores e o Banco Mundial se reúnem desde 5/12 em Tashkent (Uzbequistão) para a revisão de meio de ciclo da AID-21 e o lançamento da AID-22, que cobrirá de julho de 2028 a junho de 2031. A diretora de operações Anna Bjerde disse à Reuters que a meta é repetir o pacote recorde de US$ 100 bilhões, montado com US$ 23,7 bilhões de doações somadas a reembolsos e captação no mercado. Ela admitiu um ambiente 'apertado': os doadores priorizam gastos com defesa e enfrentam dívidas maiores. O compromisso final de recursos fica para dezembro de 2027.",
+   "porque": "A AID (Associação Internacional de Desenvolvimento) é o braço do Grupo Banco Mundial que dá doações e empréstimos a juros quase zero aos países mais pobres; a BIRD atende a renda média. O tema liga governança econômica global, financiamento ao desenvolvimento e o corte de ajuda externa dos países ricos, que trocam cooperação por gastos militares. O Brasil é doador da AID e defende, no G20 e no BRICS, mais recursos e mais voz para o Sul Global nos bancos multilaterais.",
+   "fonte": "Business Recorder (Reuters)",
+   "url": "https://www.brecorder.com/news/40452268/poorest-nations-world-bank-aims-to-match-record-usd100bn-funding-round",
+   "img": "https://i.brecorder.com/large/2026/09/2411435655051c9.webp",
+   "imgCredit": "Foto: Business Recorder",
+   "curso": false,
+   "ce": {
+    "s": "A Associação Internacional de Desenvolvimento (AID) é o braço do Grupo Banco Mundial que empresta a juros de mercado a países de renda média.",
+    "ans": "E",
+    "exp": "Errado: isso descreve o BIRD. A AID dá doações e empréstimos concessionais (juros quase zero e prazos longos) aos países mais pobres, hoje 78."
+   }
+  },
+  {
+   "id": "2026-12-06-4",
+   "materia": "Política Internacional",
+   "edital": "13.12; 13.10; 3",
+   "titulo": "Arábia Saudita derruba míssil houthi lançado contra Riade, e Paquistão envia tropas para reforçar a defesa saudita",
+   "resumo": "As defesas sauditas interceptaram na madrugada de 5/12 um míssil balístico disparado pelos houthis do Iêmen contra a região de Riade; em 2/12, destroços de outro míssil atingiram um prédio comercial na capital e feriram quatro pessoas. Desde que a guerra civil iemenita recomeçou, em julho, os houthis atacam aeroportos, instalações de petróleo e prédios sauditas, e desde setembro avançam pelo litoral do mar Vermelho rumo ao estreito de Bab el-Mandeb. O Paquistão está enviando tropas para reforçar a defesa saudita. Em paralelo, os EUA destruíram em 3/12 um drone naval iraniano que tentava minar o estreito de Ormuz.",
+   "porque": "Os houthis, apoiados pelo Irã, abrem uma segunda frente da guerra EUA/Israel–Irã: com Ormuz bloqueado e Bab el-Mandeb ameaçado, ficam em risco as duas saídas marítimas do petróleo do Golfo e a rota Suez–Índico. A presença de tropas paquistanesas reforça o eixo de defesa Riade–Islamabad e mostra a regionalização do conflito. Para o Brasil, o efeito chega via preço do petróleo, frete e seguro marítimo, e o tema cobra geografia dos estreitos, conflitos no Oriente Médio e segurança energética.",
+   "fonte": "Geo News (Reuters)",
+   "url": "https://www.geo.tv/latest/693908-saudi-arabia-intercepts-houthi-missile-as-us-strikes-iranian-mine-laying-drone-in-hormuz",
+   "img": "https://www.geo.tv/assets/uploads/updates/2026-12-05/693908_074956_updates.jpg",
+   "imgCredit": "Foto: Geo News",
+   "curso": false,
+   "ce": {
+    "s": "O estreito de Bab el-Mandeb liga o mar Vermelho ao golfo de Áden e é passagem obrigatória da rota marítima entre o canal de Suez e o oceano Índico.",
+    "ans": "C",
+    "exp": "Certo: fica entre o Iêmen e Djibuti/Eritreia. Com o estreito de Ormuz, entre o golfo Pérsico e o golfo de Omã, forma os dois gargalos do petróleo do Oriente Médio."
+   }
+  }
+ ]
+}

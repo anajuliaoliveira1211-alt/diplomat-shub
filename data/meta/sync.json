@@ -38,10 +38,11 @@
   "hm-diretorio-napoleao",
   "geo-fontes-energia",
   "geo-industria-brasil",
-  "pi-brasil-africa-oriente-medio"
+  "pi-brasil-africa-oriente-medio",
+  "hm-eua-entreguerras"
  ],
  "kind": "sync",
- "lastRun": "2026-12-05T06:30:00-03:00",
+ "lastRun": "2026-12-06T06:30:00-03:00",
  "processed": {
   "2f60520afdf5455fadd99c10fd26182f": {
    "deck": "hb-america-portuguesa",
