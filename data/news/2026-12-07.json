@@ -1,0 +1,96 @@
+{
+ "kind": "news",
+ "date": "2026-12-07",
+ "cards": [
+  {
+   "id": "2026-12-07-1",
+   "materia": "Economia",
+   "edital": "13.9; 13.2; Economia",
+   "titulo": "FMI fecha acordo técnico para liberar mais US$ 1,6 bilhão à Ucrânia, que já recebeu do Fundo um programa de mais de US$ 8 bilhões",
+   "resumo": "O FMI anunciou no domingo (6) um acordo em nível técnico com a Ucrânia para a nova revisão do programa de crédito de quatro anos, de mais de US$ 8 bilhões, aprovado no fim de 2025; a parcela de cerca de US$ 1,6 bilhão ainda depende do Conselho Executivo. O Fundo condiciona o desembolso a garantias dos doadores de que a Ucrânia terá financiamento suficiente e a medidas fiscais, como os aumentos de impostos aprovados pelo Parlamento ucraniano. A União Europeia é a maior financiadora externa de Kiev e estuda mais € 45 bilhões para 2027. Com a parcela, a Ucrânia terá recebido quase metade do programa atual.",
+   "porque": "Mostra como as instituições de Bretton Woods se adaptaram a uma guerra: o FMI, que tradicionalmente evitava emprestar a países em conflito, mudou suas regras em 2023 para apoiar a Ucrânia, sempre exigindo 'garantias de financiamento' para que a dívida seja sustentável. O tema liga governança econômica global, condicionalidades e geopolítica da guerra na Ucrânia. O Brasil, que defende reforma de cotas e mais voz do Sul Global no FMI, costuma apontar o contraste entre a rapidez do socorro à Ucrânia e as condições impostas a países em desenvolvimento.",
+   "fonte": "Valor Econômico (Bloomberg)",
+   "url": "https://valor.globo.com/mundo/noticia/2026/12/06/ucrnia-chega-a-acordo-com-fmi-para-obter-us-16-bilho-em-emprstimos.ghtml",
+   "img": "https://s2-valor.glbimg.com/QTgBDZvfEMWHUoMhLuGf1ElzwZM=/1200x/smart/filters:cover():strip_icc()/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/d/n/Nm0D9UQ7yUVo1tToNo2w/2026-10-21t170136z-573151485-rc2c4oa9lsof-rtrmadp-3-ukraine-crisis-eu-financing.jpg",
+   "imgCredit": "Foto: Valor Econômico",
+   "curso": false,
+   "ce": {
+    "s": "Um acordo em nível técnico (staff-level agreement) com o FMI basta para liberar o desembolso, sem necessidade de aprovação do Conselho Executivo do Fundo.",
+    "ans": "E",
+    "exp": "Errado: o acordo técnico é fechado pela equipe do FMI; o desembolso depende da aprovação do Conselho Executivo, onde votam os diretores que representam os países-membros (o Brasil lidera uma cadeira)."
+   }
+  },
+  {
+   "id": "2026-12-07-2",
+   "materia": "Política Internacional",
+   "edital": "13.7; 13.11",
+   "titulo": "Eisenkot anuncia 'governo de emergência' minoritário para substituir Netanyahu e tem até 13/12 para obter a confiança do Knesset",
+   "resumo": "O ex-chefe das Forças Armadas Gadi Eisenkot, líder do partido centrista Yashar, anunciou no domingo (6), horas antes do fim do prazo, que formou um 'governo de emergência', ainda minoritário, para tirar Benjamin Netanyahu do cargo de premiê. Ele recebeu do presidente Isaac Herzog a primeira chance de formar governo depois que os dois partidos liderados por árabes, com 19 cadeiras inéditas, o apoiaram, embora seu bloco tenha feito 48 cadeiras contra 53 do Likud e aliados na eleição de outubro. Agora precisa de maioria simples no Knesset até 13 de dezembro e negocia com partidos ultraortodoxos. Netanyahu acusa o rival de depender de 'inimigos do Estado'.",
+   "porque": "A troca de governo em Israel pode mexer no cessar-fogo e na reconstrução de Gaza, na relação com os EUA e nas conversas sobre um Estado palestino, temas centrais do conflito israelo-palestino no edital. O apoio inédito de partidos árabes a um governo mostra uma mudança na política interna israelense. O Brasil, que reconhece o Estado da Palestina desde 2010 e teve relações tensas com o governo Netanyahu, acompanha a mudança, que pode reabrir canais diplomáticos.",
+   "fonte": "BBC News",
+   "url": "https://www.bbc.com/news/articles/c6z9d0gqe2pno",
+   "img": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/f375/live/92dff5e0-f1bd-11f1-9630-09b3bd638639.jpg",
+   "imgCredit": "Foto: BBC News",
+   "curso": false,
+   "ce": {
+    "s": "No sistema parlamentarista israelense, o presidente encarrega um deputado de formar o governo, que só assume após obter a confiança da maioria do Knesset.",
+    "ans": "C",
+    "exp": "Certo: o presidente (hoje Isaac Herzog) indica quem tentará formar governo; o gabinete precisa de voto de confiança da maioria simples dos presentes no Knesset, de 120 cadeiras."
+   }
+  },
+  {
+   "id": "2026-12-07-3",
+   "materia": "Política Internacional",
+   "edital": "13.5; 13.4",
+   "titulo": "Em Roma, Le Pen e Meloni se reaproximam e pregam uma 'Europa das nações' de olho nas eleições de 2027 na França e na Itália",
+   "resumo": "Marine Le Pen, do Reagrupamento Nacional francês, discursou no domingo (6) no festival Atreju, organizado pelo partido da premiê italiana Giorgia Meloni, depois de anos de relação tensa entre as duas. Le Pen pediu um 'renascimento europeu' e uma 'Europa das nações', com reforma conservadora da UE e menos poder para Bruxelas. A França e a Itália têm eleições em 2027, e o espanhol Vox negocia entrar no governo da Espanha depois da vitória da direita no fim de novembro. Meloni busca liderar esse campo, que defende menos imigração e mais soberania nacional.",
+   "porque": "Revela o avanço da direita nacionalista na Europa e a disputa sobre o rumo da integração: supranacionalidade (mais poder para a Comissão e o Parlamento Europeu) contra cooperação intergovernamental. Isso pesa diretamente para o Brasil: a resistência ao acordo Mercosul–UE vem sobretudo da França, e governos mais protecionistas e soberanistas podem dificultar a implementação do acordo e endurecer a política migratória que afeta brasileiros na Europa.",
+   "fonte": "BBC News",
+   "url": "https://www.bbc.com/news/articles/c83vge4n64qyo",
+   "img": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7d73/live/01c5a560-f194-11f1-b30f-27f96ceff6c8.jpg",
+   "imgCredit": "Foto: BBC News",
+   "curso": false,
+   "ce": {
+    "s": "A expressão 'Europa das nações', usada pela direita soberanista, remete a uma integração de caráter intergovernamental, oposta ao aprofundamento supranacional da União Europeia.",
+    "ans": "C",
+    "exp": "Certo: a fórmula, associada a De Gaulle ('Europa das pátrias'), defende cooperação entre Estados soberanos em vez de transferir competências a instituições supranacionais."
+   }
+  },
+  {
+   "id": "2026-12-07-4",
+   "materia": "Política Internacional",
+   "edital": "13.7; 13.12",
+   "titulo": "Paquistão acusa serviço secreto da Índia por ataque à mina de cobre e ouro de Reko Diq; Nova Délhi e Cabul negam",
+   "resumo": "Separatistas da Frente de Libertação do Baluchistão atacaram no sábado (5) o acampamento da mina de Reko Diq, no Baluchistão, um dos maiores depósitos inexplorados de cobre e ouro do mundo, operado pela canadense Barrick; sete civis (três estrangeiros) e um soldado morreram, e a empresa suspendeu as operações. No domingo, o ministro do Interior, Mohsin Naqvi, disse que o ataque usou um carro-bomba com 2 toneladas de explosivos e acusou a agência de inteligência indiana (RAW) de orquestrá-lo. A Índia chamou a acusação de 'sem fundamento', e o Afeganistão negou que os atacantes tenham sido treinados em seu território.",
+   "porque": "Junta três processos cobrados no CACD: a rivalidade Índia–Paquistão (duas potências nucleares que se acusam de usar grupos armados como 'proxies'), o separatismo baluche contra a exploração de recursos pelo governo central e a corrida global por minerais críticos, como o cobre, essenciais à transição energética. O Brasil, grande produtor mineral e parceiro da Índia no BRICS e no IBAS, acompanha a disputa por esses recursos e defende solução pacífica das controvérsias.",
+   "fonte": "Al Jazeera (AP e Reuters)",
+   "url": "https://www.aljazeera.com/news/2026/12/7/pakistan-says-huge-car-bomb-used-in-mine-attack-blames-india",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-06T161919Z_1847440743_RC2F2PAECN2R_RTRMADP_3_PAKISTAN-SECURITY-MINE-1796604591.jpg?resize=1200%2C630",
+   "imgCredit": "Foto: Al Jazeera",
+   "curso": false,
+   "ce": {
+    "s": "O Baluchistão, palco de insurgência separatista, é a maior província do Paquistão em área e uma das mais ricas em recursos minerais.",
+    "ans": "C",
+    "exp": "Certo: o Baluchistão ocupa cerca de 44% do território paquistanês, tem gás, cobre e ouro e abriga o porto de Gwadar, peça do Corredor Econômico China–Paquistão; os separatistas acusam Islamabad de explorar essas riquezas."
+   }
+  },
+  {
+   "id": "2026-12-07-5",
+   "materia": "Política Internacional",
+   "edital": "13.2; 13.3",
+   "titulo": "No Fórum de Doha, Guterres diz que divisões entre as potências travam o Conselho de Segurança, inclusive na escolha do seu sucessor",
+   "resumo": "Em sua última viagem oficial ao Golfo como secretário-geral, António Guterres recebeu no Catar o Prêmio do Fórum de Doha e afirmou que as divisões entre as grandes potências impedem o Conselho de Segurança de chegar a um consenso sobre quem recomendar para sucedê-lo, já que seu mandato termina em 31 de dezembro. Ele disse que o Conselho vive um ambiente de 'impunidade', em que potências envolvidas em guerras violam o direito internacional, e citou o conflito entre EUA e Irã. Defendeu que o próximo secretário-geral seja independente das potências e reiterou a urgência de reformar o Conselho.",
+   "porque": "A escolha do secretário-geral segue o art. 97 da Carta: a Assembleia Geral nomeia por recomendação do Conselho de Segurança, onde os cinco membros permanentes têm poder de veto. A paralisia do Conselho é o argumento central da campanha brasileira, com o G4 (Brasil, Alemanha, Índia e Japão), por uma reforma que amplie os membros permanentes e não permanentes. O tema liga governança global, multilateralismo em crise e a PEB.",
+   "fonte": "ONU News",
+   "url": "https://news.un.org/pt/story/2026/12/1855094",
+   "img": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/12/05-12-2026_UN_Doha_SG_Award.jpg/image770x420cropped.jpg",
+   "imgCredit": "Foto: ONU News",
+   "curso": false,
+   "ce": {
+    "s": "Pela Carta da ONU, o secretário-geral é eleito pelo Conselho de Segurança, cabendo à Assembleia Geral apenas homologar a escolha.",
+    "ans": "E",
+    "exp": "Errado: é o inverso. O art. 97 diz que o secretário-geral é nomeado pela Assembleia Geral mediante recomendação do Conselho de Segurança (decisão sujeita a veto dos membros permanentes)."
+   }
+  }
+ ]
+}

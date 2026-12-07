@@ -39,10 +39,11 @@
   "geo-fontes-energia",
   "geo-industria-brasil",
   "pi-brasil-africa-oriente-medio",
-  "hm-eua-entreguerras"
+  "hm-eua-entreguerras",
+  "hm-antecedentes-segunda-guerra"
  ],
  "kind": "sync",
- "lastRun": "2026-12-06T06:30:00-03:00",
+ "lastRun": "2026-12-07T06:30:00-03:00",
  "processed": {
   "2f60520afdf5455fadd99c10fd26182f": {
    "deck": "hb-america-portuguesa",

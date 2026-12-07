@@ -1,0 +1,174 @@
+{
+ "kind": "deck",
+ "materia": "Atualidades",
+ "assunto": "Semana de 7 a 13/dez",
+ "edital": "13",
+ "week": "2026-W50",
+ "notionUrl": "",
+ "updatedAt": "2026-12-07",
+ "items": [
+  {
+   "id": "c1",
+   "t": "c",
+   "s": "Um acordo em nível técnico (staff-level agreement) com o FMI basta para liberar o desembolso, sem necessidade de aprovação do Conselho Executivo do Fundo.",
+   "ans": "E",
+   "exp": "Errado: o acordo técnico é fechado pela equipe do FMI; o desembolso depende da aprovação do Conselho Executivo, onde votam os diretores que representam os países-membros (o Brasil lidera uma cadeira).",
+   "ctx": "FMI fecha acordo técnico para liberar mais US$ 1,6 bilhão à Ucrânia, que já recebeu do Fundo um programa de mais de US$ 8 bilhões"
+  },
+  {
+   "id": "c2",
+   "t": "c",
+   "s": "No sistema parlamentarista israelense, o presidente encarrega um deputado de formar o governo, que só assume após obter a confiança da maioria do Knesset.",
+   "ans": "C",
+   "exp": "Certo: o presidente (hoje Isaac Herzog) indica quem tentará formar governo; o gabinete precisa de voto de confiança da maioria simples dos presentes no Knesset, de 120 cadeiras.",
+   "ctx": "Eisenkot anuncia 'governo de emergência' minoritário para substituir Netanyahu e tem até 13/12 para obter a confiança do Knesset"
+  },
+  {
+   "id": "c3",
+   "t": "c",
+   "s": "A expressão 'Europa das nações', usada pela direita soberanista, remete a uma integração de caráter intergovernamental, oposta ao aprofundamento supranacional da União Europeia.",
+   "ans": "C",
+   "exp": "Certo: a fórmula, associada a De Gaulle ('Europa das pátrias'), defende cooperação entre Estados soberanos em vez de transferir competências a instituições supranacionais.",
+   "ctx": "Em Roma, Le Pen e Meloni se reaproximam e pregam uma 'Europa das nações' de olho nas eleições de 2027 na França e na Itália"
+  },
+  {
+   "id": "c4",
+   "t": "c",
+   "s": "O Baluchistão, palco de insurgência separatista, é a maior província do Paquistão em área e uma das mais ricas em recursos minerais.",
+   "ans": "C",
+   "exp": "Certo: o Baluchistão ocupa cerca de 44% do território paquistanês, tem gás, cobre e ouro e abriga o porto de Gwadar, peça do Corredor Econômico China–Paquistão; os separatistas acusam Islamabad de explorar essas riquezas.",
+   "ctx": "Paquistão acusa serviço secreto da Índia por ataque à mina de cobre e ouro de Reko Diq; Nova Délhi e Cabul negam"
+  },
+  {
+   "id": "c5",
+   "t": "c",
+   "s": "Pela Carta da ONU, o secretário-geral é eleito pelo Conselho de Segurança, cabendo à Assembleia Geral apenas homologar a escolha.",
+   "ans": "E",
+   "exp": "Errado: é o inverso. O art. 97 diz que o secretário-geral é nomeado pela Assembleia Geral mediante recomendação do Conselho de Segurança (decisão sujeita a veto dos membros permanentes).",
+   "ctx": "No Fórum de Doha, Guterres diz que divisões entre as potências travam o Conselho de Segurança, inclusive na escolha do seu sucessor"
+  },
+  {
+   "id": "f1",
+   "t": "f",
+   "q": "Qual é a regra do FMI que condiciona empréstimos à Ucrânia em guerra?",
+   "a": "Garantias de financiamento (financing assurances) dos doadores, que asseguram a sustentabilidade da dívida.",
+   "exp": "Em 2023 o FMI mudou sua política para emprestar a países sob 'incerteza excepcionalmente alta', como a Ucrânia; programa atual, de mais de US$ 8 bi, é de 2025."
+  },
+  {
+   "id": "f2",
+   "t": "f",
+   "q": "Quem é Gadi Eisenkot e por que pode chegar ao poder em Israel?",
+   "a": "Ex-chefe do Estado-Maior, líder do partido centrista Yashar; recebeu a chance de formar governo com apoio inédito dos dois partidos árabes.",
+   "exp": "Anunciou um 'governo de emergência' minoritário em 6/12; precisa da confiança do Knesset até 13/12."
+  },
+  {
+   "id": "f3",
+   "t": "f",
+   "q": "O que é o festival Atreju e o que simbolizou em dezembro de 2026?",
+   "a": "Evento político do partido de Giorgia Meloni; marcou a reaproximação com Marine Le Pen em defesa de uma 'Europa das nações'.",
+   "exp": "França e Itália votam em 2027; o tema é a disputa supranacional × intergovernamental na UE, que afeta o acordo Mercosul–UE."
+  },
+  {
+   "id": "f4",
+   "t": "f",
+   "q": "Onde fica Reko Diq e por que o ataque ali é relevante?",
+   "a": "No Baluchistão (Paquistão); é um dos maiores depósitos inexplorados de cobre e ouro do mundo, operado pela canadense Barrick.",
+   "exp": "Islamabad acusou a RAW indiana; a Índia negou. Liga rivalidade indo-paquistanesa, separatismo baluche e minerais críticos."
+  },
+  {
+   "id": "f5",
+   "t": "f",
+   "q": "Como é escolhido o secretário-geral da ONU?",
+   "a": "A Assembleia Geral nomeia, mediante recomendação do Conselho de Segurança (art. 97 da Carta).",
+   "exp": "A recomendação do CSNU está sujeita ao veto dos P5; o mandato de Guterres termina em 31/12/2026."
+  }
+ ],
+ "resumo": [
+  {
+   "k": "capa",
+   "b": "FMI e Ucrânia, Israel pós-Netanyahu, direita europeia, Índia × Paquistão e a ONU travada"
+  },
+  {
+   "t": "FMI segue financiando Kiev",
+   "b": "Acordo técnico de 6/12 libera cerca de US$ 1,6 bilhão à Ucrânia, dentro do programa de mais de US$ 8 bilhões de 2025, se o Conselho Executivo aprovar e os doadores derem garantias.",
+   "l": [
+    "FMI mudou regras em 2023 para emprestar em guerra",
+    "UE é a maior financiadora de Kiev",
+    "Condicionalidade: mais impostos na Ucrânia"
+   ]
+  },
+  {
+   "t": "Israel: Eisenkot contra Netanyahu",
+   "b": "O ex-general anunciou um 'governo de emergência' minoritário e precisa da confiança do Knesset até 13/12, com apoio inédito dos partidos árabes.",
+   "l": [
+    "Presidente indica; Knesset dá confiança",
+    "Partidos árabes com 19 cadeiras",
+    "Impacto em Gaza e na relação com o Brasil"
+   ]
+  },
+  {
+   "t": "Europa das nações",
+   "b": "Le Pen e Meloni se reaproximaram em Roma e pregam reforma conservadora da UE, com menos poder para Bruxelas, antes das eleições de 2027.",
+   "l": [
+    "Supranacional × intergovernamental",
+    "França lidera resistência ao Mercosul–UE",
+    "Vox perto do governo espanhol"
+   ]
+  },
+  {
+   "t": "Índia × Paquistão, de novo",
+   "b": "Islamabad culpa a RAW indiana por ataque separatista à mina de Reko Diq, no Baluchistão; Nova Délhi e Cabul negam.",
+   "l": [
+    "Acusações de guerra por procuração",
+    "Separatismo baluche e recursos naturais",
+    "Cobre: mineral crítico da transição"
+   ]
+  },
+  {
+   "t": "ONU: Conselho travado",
+   "b": "Em Doha, Guterres disse que as divisões entre potências bloqueiam até a escolha de seu sucessor e pediu reforma do Conselho de Segurança.",
+   "l": [
+    "Art. 97: AGNU nomeia por recomendação do CSNU",
+    "Mandato de Guterres acaba em 31/12",
+    "G4 defende ampliar o Conselho"
+   ]
+  },
+  {
+   "t": "Fio da semana",
+   "b": "As notícias mostram o multilateralismo sob pressão: guerras financiadas por instituições de Bretton Woods, Conselho paralisado e nacionalismos na Europa.",
+   "l": [
+    "Governança global em crise",
+    "Potências médias buscam espaço",
+    "Brasil defende reforma das instituições"
+   ]
+  },
+  {
+   "t": "Onde o Brasil entra",
+   "b": "Reforma do CSNU e do FMI são bandeiras da PEB; a direita europeia pesa no acordo Mercosul–UE; Israel pode reabrir canais com Brasília.",
+   "l": [
+    "G4 e reforma do Conselho",
+    "Cotas e voz no FMI",
+    "Mercosul–UE e protecionismo francês"
+   ]
+  },
+  {
+   "t": "Conceitos para revisar",
+   "b": "Condicionalidade do FMI, parlamentarismo israelense, integração supranacional, guerra por procuração e minerais críticos.",
+   "l": [
+    "Staff-level × Conselho Executivo",
+    "Voto de confiança",
+    "Europa das pátrias (De Gaulle)"
+   ]
+  },
+  {
+   "k": "fim",
+   "t": "Pegadinhas que caem",
+   "l": [
+    "O CSNU não 'elege' o secretário-geral: recomenda; a AGNU nomeia",
+    "Acordo técnico do FMI não libera dinheiro sem o Conselho Executivo",
+    "'Europa das nações' é intergovernamental, não supranacional",
+    "O Baluchistão é a maior província paquistanesa em área"
+   ]
+  }
+ ]
+}

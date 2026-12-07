@@ -4,7 +4,7 @@
  "assunto": "Antecedentes da Segunda Guerra Mundial",
  "edital": "3.8",
  "notionUrl": "https://app.notion.com/p/40d77560e5fa8012a885e9133051e834",
- "updatedAt": "2026-11-07",
+ "updatedAt": "2026-12-07",
  "items": [
   {
    "id": "f1",
@@ -240,6 +240,70 @@
    "s": "A invasão alemã da Polônia, em 1º de setembro de 1939, foi precedida por ataques encenados pela SS, a Operação Himmler.",
    "ans": "C",
    "exp": "Falsa provocação para justificar a 'defesa' dos alemães."
+  },
+  {
+   "id": "c11",
+   "t": "c",
+   "s": "O Pacto de Não-Agressão Germano-Soviético, embora combatido por liberais, trotskistas e social-democratas, foi fundamental para retardar o início da Segunda Guerra Mundial.",
+   "ans": "E",
+   "exp": "Assinado em 23/8/1939, o pacto (Ribbentrop-Molotov) fez o contrário: garantiu à Alemanha que não teria de lutar em duas frentes e abriu caminho para a invasão da Polônia, nove dias depois.",
+   "trap": 2,
+   "ano": "2013",
+   "prova": "Tarde · Q48 opção B",
+   "ctx": "Fatores do início das hostilidades (múltipla escolha convertida em C/E)"
+  },
+  {
+   "id": "c12",
+   "t": "c",
+   "s": "A política da Paz Armada desencadeada por Hitler, ainda que não necessariamente expansionista, abriu o caminho para a guerra, por gerar desconfiança e temor generalizados.",
+   "ans": "E",
+   "exp": "'Paz Armada' designa o período anterior à Primeira Guerra (1871–1914). A política de Hitler foi abertamente expansionista (espaço vital, Áustria, Sudetos, Polônia).",
+   "trap": 6,
+   "ano": "2013",
+   "prova": "Tarde · Q48 opção C",
+   "ctx": "Fatores do início das hostilidades (múltipla escolha convertida em C/E)"
+  },
+  {
+   "id": "c13",
+   "t": "c",
+   "s": "A Liga das Nações condenou a anexação da Áustria pela Alemanha nazista, tendo sido veemente o protesto da França e da Inglaterra, que romperam relações diplomáticas com Berlim.",
+   "ans": "E",
+   "exp": "O Anschluss (março de 1938) foi aceito na prática: a Liga não reagiu e França e Reino Unido mantiveram relações com Berlim, na lógica do apaziguamento que culminaria em Munique.",
+   "trap": 5,
+   "ano": "2013",
+   "prova": "Tarde · Q48 opção D",
+   "ctx": "Fatores do início das hostilidades (múltipla escolha convertida em C/E)"
+  },
+  {
+   "id": "c14",
+   "t": "c",
+   "s": "A Grande Depressão selou o fracasso da ordem econômica clássica; entende-se a relação entre a crise de 1930 e a Segunda Guerra ao considerar que a recuperação econômica, sobretudo na Europa, assentou-se em larga medida na corrida armamentista, como no caso da Alemanha nazista.",
+   "ans": "C",
+   "exp": "O rearmamento foi motor da recuperação alemã (e depois britânica), ligando a crise econômica à escalada militar.",
+   "ano": "2013",
+   "prova": "Tarde · Q51 item 1",
+   "ctx": "Crise de 1929 e Segunda Guerra (texto de Jeffry Frieden)"
+  },
+  {
+   "id": "c15",
+   "t": "c",
+   "s": "Embora rapidamente disseminada, a crise de 1929 passou ao largo de países com pouca ou nenhuma industrialização, como os de grande parte da Ásia e da América Latina.",
+   "ans": "E",
+   "exp": "A crise atingiu duramente os exportadores de produtos primários pela queda dos preços e do comércio — o Brasil do café é o exemplo clássico.",
+   "trap": 5,
+   "ano": "2013",
+   "prova": "Tarde · Q51 item 2",
+   "ctx": "Crise de 1929 e Segunda Guerra (texto de Jeffry Frieden)"
+  },
+  {
+   "id": "c16",
+   "t": "c",
+   "s": "Em 1933, no auge da crise, Roosevelt e Hitler chegaram ao poder, e seus governos notabilizaram-se por oferecer respostas contundentes ao caos social e político de EUA e Alemanha.",
+   "ans": "C",
+   "exp": "Hitler tornou-se chanceler em janeiro de 1933 e Roosevelt tomou posse em março de 1933.",
+   "ano": "2013",
+   "prova": "Tarde · Q51 item 3",
+   "ctx": "Crise de 1929 e Segunda Guerra (texto de Jeffry Frieden)"
   }
  ],
  "resumo": [
