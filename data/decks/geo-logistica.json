@@ -4,7 +4,7 @@
  "assunto": "A logística no espaço mundial e brasileiro",
  "edital": "3.3",
  "notionUrl": "https://app.notion.com/p/42a77560e5fa809283cbc0a94a6e89d4",
- "updatedAt": "2026-12-03",
+ "updatedAt": "2026-12-08",
  "items": [
   {
    "id": "f1",
@@ -271,6 +271,58 @@
    "s": "O gasoduto Bolívia–Brasil (Gasbol) atravessa o estado de São Paulo e chega ao Rio Grande do Sul.",
    "ans": "C",
    "exp": "Vai de Santa Cruz de la Sierra até Canoas (RS), passando por MS, SP, PR e SC."
+  },
+  {
+   "id": "c13",
+   "t": "c",
+   "s": "Os investimentos em infraestrutura no território brasileiro, incluindo energia elétrica e transportes, mediante privatizações, concessões de serviços públicos a empresas privadas e parcerias público-privadas, estão se tornando, gradativamente, um problema para o governo federal em razão do desinteresse de grandes empresas nesse tipo de negócio.",
+   "ans": "E",
+   "exp": "Concessões e PPPs em energia e transportes atraem grandes grupos privados (nacionais e estrangeiros); o modelo de regulação híbrida avançou justamente pelo interesse corporativo em obras de escoamento.",
+   "trap": 5,
+   "ano": "2015",
+   "prova": "Q29 item 1",
+   "ctx": "Brasil, potência agropecuária, enfrenta desafios logísticos, de infraestrutura e legais para continuar crescendo e competindo no mercado internacional."
+  },
+  {
+   "id": "c14",
+   "t": "c",
+   "s": "As grandes distâncias entre as áreas produtoras de alimentos e os centros de industrialização, consumo, produção e portos, além de envolverem implicações de ordem local (ambiental, econômica, social, política), repercutem na escala nacional de uso do território brasileiro, dada a existência de fluxos de grande volume e baixo valor agregado entre regiões desprovidas de condições logísticas capazes de fazer frente às quantidades produzidas em larga escala.",
+   "ans": "C",
+   "exp": "Grãos e minérios são cargas de grande volume e baixo valor agregado; o descompasso entre as fronteiras agrícolas do Centro-Oeste/Matopiba e a infraestrutura de escoamento é um problema de escala nacional.",
+   "ano": "2015",
+   "prova": "Q29 item 2",
+   "ctx": "Brasil, potência agropecuária, enfrenta desafios logísticos, de infraestrutura e legais para continuar crescendo e competindo no mercado internacional."
+  },
+  {
+   "id": "c15",
+   "t": "c",
+   "s": "O atual modelo de uso do território brasileiro é marcado por uma regulação híbrida, cabendo tanto à iniciativa privada quanto ao poder público as ações de planejamento e execução de obras para escoamento da produção, por exemplo.",
+   "ans": "C",
+   "exp": "Estado (planejamento, financiamento, concessões) e empresas (tradings, operadores logísticos, concessionárias) dividem o planejamento e a execução das obras de escoamento.",
+   "ano": "2015",
+   "prova": "Q29 item 3",
+   "ctx": "Brasil, potência agropecuária, enfrenta desafios logísticos, de infraestrutura e legais para continuar crescendo e competindo no mercado internacional."
+  },
+  {
+   "id": "c16",
+   "t": "c",
+   "s": "Denominam-se demandas corporativas os investimentos públicos que, na visão política nacional, são destinados a superar as deficiências em transporte, conferir competitividade e promover o crescimento sustentável do país, a partir do investimento estatal no setor de logística, considerado área estratégica de segurança nacional.",
+   "ans": "E",
+   "exp": "Demandas corporativas são as exigências das grandes empresas por infraestrutura que atenda aos seus fluxos; o item troca o sujeito (empresas) pelo Estado e acrescenta a ideia de segurança nacional.",
+   "trap": 6,
+   "ano": "2015",
+   "prova": "Q29 item 4",
+   "ctx": "Brasil, potência agropecuária, enfrenta desafios logísticos, de infraestrutura e legais para continuar crescendo e competindo no mercado internacional."
+  },
+  {
+   "id": "c17",
+   "t": "c",
+   "s": "Compete à União explorar, diretamente ou mediante autorização, concessão ou permissão, os serviços de transporte ferroviário e aquaviário entre portos brasileiros e fronteiras nacionais, ou que transponham os limites de estado ou território.",
+   "ans": "C",
+   "exp": "É o texto do art. 21, XII, d, da Constituição: daí o papel federal (ANTT, Antaq, concessões) na logística ferroviária e aquaviária.",
+   "ano": "2017",
+   "prova": "Q29 item 2",
+   "ctx": "Processo legislativo e competências da União e dos estados (Direito)."
   }
  ],
  "resumo": [

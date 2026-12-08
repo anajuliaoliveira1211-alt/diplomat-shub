@@ -5,7 +5,7 @@
  "edital": "13",
  "week": "2026-W50",
  "notionUrl": "",
- "updatedAt": "2026-12-07",
+ "updatedAt": "2026-12-08",
  "items": [
   {
    "id": "c1",
@@ -81,93 +81,188 @@
    "q": "Como é escolhido o secretário-geral da ONU?",
    "a": "A Assembleia Geral nomeia, mediante recomendação do Conselho de Segurança (art. 97 da Carta).",
    "exp": "A recomendação do CSNU está sujeita ao veto dos P5; o mandato de Guterres termina em 31/12/2026."
+  },
+  {
+   "id": "c6",
+   "t": "c",
+   "s": "Segundo dados citados no Petit Journal a partir da The Economist, a participação da China no valor adicionado da indústria mundial caiu desde 2010, à medida que os salários chineses subiram.",
+   "ans": "E",
+   "exp": "Errado: a fatia subiu de 19% (2010) para 31% (2025), mesmo com salários industriais cerca de dez vezes maiores que em 2000; a indústria simples migrou para o interior chinês, não para vizinhos.",
+   "trap": 2,
+   "ctx": "Petit Journal: China superpotência industrial, petróleo do Quênia, direita europeia e dinheiro 'privado' de Trump"
+  },
+  {
+   "id": "f6",
+   "t": "f",
+   "q": "Como a China manteve a indústria de baixo valor mesmo com a alta dos salários?",
+   "a": "Deslocando-a das regiões costeiras ricas para o próprio interior, com crédito barato, energia subsidiada e terrenos com desconto.",
+   "exp": "É uma versão interna do 'modelo dos gansos voadores' asiático: o 'vizinho mais barato' fica dentro do próprio país."
+  },
+  {
+   "id": "c7",
+   "t": "c",
+   "s": "Para formar governo em Israel, Gadi Eisenkot depende do apoio de partidos árabes, já que seu bloco sozinho não alcança a maioria de 61 das 120 cadeiras do Knesset.",
+   "ans": "C",
+   "exp": "Certo: o Knesset tem 120 cadeiras, e a confiança exige maioria; sem os partidos árabes, a coalizão anti-Netanyahu não fecha a conta.",
+   "ctx": "Petit Journal: fim da era Netanyahu, crise do Mercosul, bitcoin e FMI na Ucrânia"
+  },
+  {
+   "id": "f7",
+   "t": "f",
+   "q": "O que a Decisão CMC nº 32/2000 estabelece no Mercosul?",
+   "a": "O compromisso de negociar em conjunto acordos comerciais com terceiros países ou blocos que envolvam preferências tarifárias.",
+   "exp": "É a regra posta em xeque pelo Uruguai (CPTPP), pela Argentina (acordo com os EUA) e agora pelo Brasil, que diz que negociará sozinho."
+  },
+  {
+   "id": "c8",
+   "t": "c",
+   "s": "O Acordo SPS da OMC proíbe qualquer exigência sanitária mais rigorosa que os padrões internacionais do Codex Alimentarius.",
+   "ans": "E",
+   "exp": "Errado: o Acordo SPS admite nível de proteção mais alto, desde que com justificativa científica ou avaliação de risco; medidas sem essa base podem ser contestadas na OMC.",
+   "trap": 1,
+   "ctx": "Câmara ouve hoje o Itamaraty sobre a reação às falas de Macron contra a carne do Mercosul e a hipótese de levar o caso à OMC"
+  },
+  {
+   "id": "f8",
+   "t": "f",
+   "q": "Que instrumentos o Brasil pode usar contra barreiras europeias à carne, segundo o requerimento levado ao Itamaraty?",
+   "a": "Medidas de reciprocidade (Lei de Reciprocidade, de 2025) ou recurso ao sistema de solução de controvérsias da OMC.",
+   "exp": "A audiência na Comissão de Agricultura da Câmara foi marcada para 8/12, com o diretor de Política Comercial do Itamaraty."
+  },
+  {
+   "id": "c9",
+   "t": "c",
+   "s": "Pelo roteiro europeu relatado pelo Politico, as sanções contra a Rússia seriam suspensas antes do cessar-fogo, como gesto para atrair Moscou à mesa.",
+   "ans": "E",
+   "exp": "Errado: a suspensão seria gradual e só depois do fim dos combates, com 'snapback' em caso de violação; a Comissão Europeia ainda negou ter prometido alívio.",
+   "trap": 2,
+   "ctx": "Europeus montam roteiro para negociar com a Rússia e mecanismo de 'snapback' de sanções, mas Bruxelas nega prometer alívio"
+  },
+  {
+   "id": "f9",
+   "t": "f",
+   "q": "O que é um mecanismo de 'snapback' de sanções?",
+   "a": "Cláusula que permite restabelecer automaticamente sanções suspensas se a outra parte descumprir o acordo.",
+   "exp": "Ficou conhecido pela Resolução 2231 (2015), que endossou o acordo nuclear com o Irã; a UE estuda algo parecido para a Rússia."
+  },
+  {
+   "id": "c10",
+   "t": "c",
+   "s": "A resolução do Conselho de Segurança sobre proteção da saúde em conflitos foi aprovada em 7/12 mesmo com a abstenção de EUA e Rússia, pois abstenção de membro permanente não equivale a veto.",
+   "ans": "C",
+   "exp": "Certo: 13 votos a favor e duas abstenções; pela prática do Conselho, só o voto contrário de um permanente bloqueia a resolução.",
+   "ctx": "Conselho de Segurança aprova resolução da Dinamarca sobre proteção de hospitais e equipes de saúde em guerras; EUA e Rússia se abstêm"
+  },
+  {
+   "id": "f10",
+   "t": "f",
+   "q": "O que são ataques de 'duplo toque' (double-tap)?",
+   "a": "Um segundo ataque contra o mesmo alvo, pouco depois do primeiro, atingindo socorristas e equipes médicas.",
+   "exp": "Condenados pela resolução dinamarquesa aprovada no CSNU em 7/12, a primeira sobre o tema desde a Resolução 2286 (2016)."
+  },
+  {
+   "id": "c11",
+   "t": "c",
+   "s": "Em entrevista ao New York Times, Delcy Rodríguez manteve a denúncia da operação americana de 3 de janeiro como agressão sem qualquer efeito positivo para a Venezuela.",
+   "ans": "E",
+   "exp": "Errado: ela chamou a data de 'marco importante' e 'início de uma transformação', o que sinaliza acomodação com Washington.",
+   "trap": 2,
+   "ctx": "Ao NYT, Delcy Rodríguez chama a captura de Maduro de 'marco' e 'início de uma transformação' na Venezuela"
+  },
+  {
+   "id": "f11",
+   "t": "f",
+   "q": "Qual é o tamanho da dívida externa venezuelana estimada pelo governo interino em dezembro de 2026?",
+   "a": "Cerca de US$ 237,5 bilhões, ou 242% do PIB.",
+   "exp": "Delcy Rodríguez diz buscar um acordo 'amistoso' de reestruturação com credores; as eleições prometidas seguem sem data."
   }
  ],
  "resumo": [
   {
    "k": "capa",
-   "b": "FMI e Ucrânia, Israel pós-Netanyahu, direita europeia, Índia × Paquistão e a ONU travada"
-  },
-  {
-   "t": "FMI segue financiando Kiev",
-   "b": "Acordo técnico de 6/12 libera cerca de US$ 1,6 bilhão à Ucrânia, dentro do programa de mais de US$ 8 bilhões de 2025, se o Conselho Executivo aprovar e os doadores derem garantias.",
-   "l": [
-    "FMI mudou regras em 2023 para emprestar em guerra",
-    "UE é a maior financiadora de Kiev",
-    "Condicionalidade: mais impostos na Ucrânia"
-   ]
+   "b": "Israel sem Netanyahu, Mercosul em crise, sanções à Rússia, Venezuela pós-Maduro e a ONU"
   },
   {
    "t": "Israel: Eisenkot contra Netanyahu",
-   "b": "O ex-general anunciou um 'governo de emergência' minoritário e precisa da confiança do Knesset até 13/12, com apoio inédito dos partidos árabes.",
+   "b": "Eisenkot disse a Herzog ter apoio para governar e precisa da confiança do Knesset até 13/12, com apoio inédito de partidos árabes. Netanyahu soma quase 19 anos no poder.",
    "l": [
     "Presidente indica; Knesset dá confiança",
-    "Partidos árabes com 19 cadeiras",
-    "Impacto em Gaza e na relação com o Brasil"
+    "Maioria de 61 das 120 cadeiras",
+    "Comissão sobre o 7 de outubro"
    ]
   },
   {
-   "t": "Europa das nações",
-   "b": "Le Pen e Meloni se reaproximaram em Roma e pregam reforma conservadora da UE, com menos poder para Bruxelas, antes das eleições de 2027.",
+   "t": "Mercosul à beira da ruptura",
+   "b": "Depois do pedido do Uruguai ao CPTPP e do acordo argentino com os EUA, Lula disse que o Brasil também negociará sozinho, desafiando a negociação conjunta.",
    "l": [
-    "Supranacional × intergovernamental",
-    "França lidera resistência ao Mercosul–UE",
-    "Vox perto do governo espanhol"
+    "Decisão CMC 32/2000",
+    "Tarifa externa comum em risco",
+    "Canadá e México no radar brasileiro"
    ]
   },
   {
-   "t": "Índia × Paquistão, de novo",
-   "b": "Islamabad culpa a RAW indiana por ataque separatista à mina de Reko Diq, no Baluchistão; Nova Délhi e Cabul negam.",
+   "t": "Carne, Macron e a OMC",
+   "b": "A Câmara ouve o Itamaraty sobre a reação às falas de Macron contra a carne do Mercosul; reciprocidade e recurso à OMC estão na mesa.",
    "l": [
-    "Acusações de guerra por procuração",
-    "Separatismo baluche e recursos naturais",
-    "Cobre: mineral crítico da transição"
+    "Acordo SPS: rigor exige base científica",
+    "Barreiras não tarifárias",
+    "Lei de Reciprocidade (2025)"
    ]
   },
   {
-   "t": "ONU: Conselho travado",
-   "b": "Em Doha, Guterres disse que as divisões entre potências bloqueiam até a escolha de seu sucessor e pediu reforma do Conselho de Segurança.",
+   "t": "Rússia: sanções e negociação",
+   "b": "Europeus desenham um formato de negociação e um 'snapback' que só suspenderia sanções após o cessar-fogo. O FMI segue financiando Kiev, com US$ 1,6 bilhão a caminho.",
    "l": [
-    "Art. 97: AGNU nomeia por recomendação do CSNU",
-    "Mandato de Guterres acaba em 31/12",
-    "G4 defende ampliar o Conselho"
+    "Alívio gradual, só após cessar-fogo",
+    "Snapback: herança da Resolução 2231",
+    "EUA e UE divergem sobre energia russa"
    ]
   },
   {
-   "t": "Fio da semana",
-   "b": "As notícias mostram o multilateralismo sob pressão: guerras financiadas por instituições de Bretton Woods, Conselho paralisado e nacionalismos na Europa.",
+   "t": "Venezuela pós-Maduro",
+   "b": "Delcy Rodríguez chamou a captura de Maduro de 'início de uma transformação', sinal de acomodação com Washington; dívida externa de 242% do PIB e eleições sem data.",
    "l": [
-    "Governança global em crise",
-    "Potências médias buscam espaço",
-    "Brasil defende reforma das instituições"
+    "Não intervenção: art. 19 da Carta da OEA",
+    "Reestruturação com credores",
+    "Brasil: fronteira, migração e energia"
+   ]
+  },
+  {
+   "t": "ONU: normas e impasses",
+   "b": "O CSNU aprovou resolução sobre proteção da saúde em guerras com abstenção de EUA e Rússia; Guterres alertou que divisões travam até a escolha de seu sucessor.",
+   "l": [
+    "Abstenção de permanente não é veto",
+    "Ataques de 'duplo toque'",
+    "Reforma do CSNU: bandeira do G4"
+   ]
+  },
+  {
+   "t": "China e a economia global",
+   "b": "A China caminha para exportar US$ 4 trilhões e já detém 31% do valor adicionado industrial do mundo; antidumping contra Pequim quase dobrou, com o Brasil entre os queixosos.",
+   "l": [
+    "Superávit acima de US$ 1 trilhão",
+    "Indústria migra para o interior",
+    "Defesa comercial brasileira"
    ]
   },
   {
    "t": "Onde o Brasil entra",
-   "b": "Reforma do CSNU e do FMI são bandeiras da PEB; a direita europeia pesa no acordo Mercosul–UE; Israel pode reabrir canais com Brasília.",
+   "b": "A semana testa a PEB em várias frentes: liderança no Mercosul, barreiras europeias ao agro, reforma da ONU e do FMI e estabilidade na vizinhança.",
    "l": [
-    "G4 e reforma do Conselho",
-    "Cotas e voz no FMI",
-    "Mercosul–UE e protecionismo francês"
-   ]
-  },
-  {
-   "t": "Conceitos para revisar",
-   "b": "Condicionalidade do FMI, parlamentarismo israelense, integração supranacional, guerra por procuração e minerais críticos.",
-   "l": [
-    "Staff-level × Conselho Executivo",
-    "Voto de confiança",
-    "Europa das pátrias (De Gaulle)"
+    "Integração regional × acordos próprios",
+    "Agro e protecionismo europeu",
+    "Multilateralismo reformado"
    ]
   },
   {
    "k": "fim",
    "t": "Pegadinhas que caem",
    "l": [
-    "O CSNU não 'elege' o secretário-geral: recomenda; a AGNU nomeia",
+    "Abstenção de membro permanente no CSNU não é veto",
     "Acordo técnico do FMI não libera dinheiro sem o Conselho Executivo",
-    "'Europa das nações' é intergovernamental, não supranacional",
-    "O Baluchistão é a maior província paquistanesa em área"
+    "O Acordo SPS admite padrões acima dos internacionais, com base científica",
+    "Membros do Mercosul devem negociar acordos comerciais em conjunto (Dec. 32/2000)",
+    "O CSNU recomenda; a AGNU nomeia o secretário-geral"
    ]
   }
  ]
