@@ -5,7 +5,7 @@
  "edital": "13",
  "week": "2026-W50",
  "notionUrl": "",
- "updatedAt": "2026-12-08",
+ "updatedAt": "2026-12-09",
  "items": [
   {
    "id": "c1",
@@ -175,34 +175,112 @@
    "q": "Qual é o tamanho da dívida externa venezuelana estimada pelo governo interino em dezembro de 2026?",
    "a": "Cerca de US$ 237,5 bilhões, ou 242% do PIB.",
    "exp": "Delcy Rodríguez diz buscar um acordo 'amistoso' de reestruturação com credores; as eleições prometidas seguem sem data."
+  },
+  {
+   "id": "c12",
+   "t": "c",
+   "s": "Na Saxônia-Anhalt, o candidato da AfD foi eleito governador apenas com os votos da própria bancada, sem defecções de outros partidos.",
+   "ans": "E",
+   "exp": "Errado: a AfD tem 39 das 83 cadeiras; o candidato teve 41 e depois 44 votos em votação secreta, o que indica apoio de deputados de outros partidos, provavelmente da CDU.",
+   "trap": 4,
+   "ctx": "Petit Journal: AfD chega a um governo estadual, superávit chinês, virada em Israel e ameaça de Trump às tropas"
+  },
+  {
+   "id": "f12",
+   "t": "f",
+   "q": "O que é o 'cordão sanitário' (Brandmauer) na política alemã?",
+   "a": "O compromisso dos partidos tradicionais, como a CDU, de não cooperar nem formar maiorias com a extrema direita da AfD.",
+   "exp": "Foi rompido na prática em 8/12 de 2026, quando deputados de outros partidos ajudaram a eleger um governador da AfD na Saxônia-Anhalt."
+  },
+  {
+   "id": "c13",
+   "t": "c",
+   "s": "A Assembleia dos Estados Partes do TPI aceitou restringir a competência do tribunal sobre líderes políticos e militares em troca da suspensão das sanções americanas.",
+   "ans": "E",
+   "exp": "Errado: a resolução de 7/12 criou um grupo de contato para dialogar com os EUA, mas recusou mexer na jurisdição ou no Estatuto de Roma.",
+   "trap": 5,
+   "ctx": "Estados-membros do TPI aprovam grupo de contato para negociar com os EUA, mas recusam limitar a jurisdição do tribunal"
+  },
+  {
+   "id": "f13",
+   "t": "f",
+   "q": "Por que os EUA contestam a jurisdição do TPI?",
+   "a": "Não são parte do Estatuto de Roma e rejeitam que o tribunal julgue seus nacionais, ou os de aliados, por crimes cometidos no território de Estados partes.",
+   "exp": "As sanções anunciadas em outubro de 2026 valem a partir de 7 de abril; o Brasil é Estado parte desde 2002."
+  },
+  {
+   "id": "c14",
+   "t": "c",
+   "s": "A cúpula de líderes do G20 de 2026, sob presidência americana, ocorre em Miami, e Lula confirmou presença.",
+   "ans": "C",
+   "exp": "Certo: será em 14 e 15/12, no resort Trump National Doral. Lula disse que levará as guerras e os gastos com armas à pauta.",
+   "ctx": "Lula vai ao G20 de Miami em 14 e 15/12; briefing do Itamaraty sobre a viagem é adiado após ameaça em frente ao palácio"
+  },
+  {
+   "id": "f14",
+   "t": "f",
+   "q": "Qual foi a principal iniciativa da presidência brasileira do G20 (2024)?",
+   "a": "A Aliança Global contra a Fome e a Pobreza, lançada na cúpula do Rio de Janeiro.",
+   "exp": "O G20 tem presidência rotativa e não tem secretariado permanente; em 2026 a presidência é dos EUA, com cúpula em Miami."
+  },
+  {
+   "id": "c15",
+   "t": "c",
+   "s": "Segundo o secretário-geral da OTAN, a presença militar da aliança nos países que aderiram após 1989 pode ser negociada com a Rússia como parte de um acordo de paz na Ucrânia.",
+   "ans": "E",
+   "exp": "Errado: Rutte disse em 7/12 que essas forças estão fora da negociação e chamou a exigência russa de 'absolutamente inaceitável'.",
+   "trap": 2,
+   "ctx": "Rutte diz que tropas da OTAN no flanco leste não entram na negociação com a Rússia; Kremlin não prevê nova rodada antes do Ano Novo"
+  },
+  {
+   "id": "f15",
+   "t": "f",
+   "q": "Que garantias a Rússia exigia da OTAN antes da invasão da Ucrânia em 2022?",
+   "a": "Garantias juridicamente vinculantes de que a OTAN não se expandiria e abriria mão de atividade militar no Leste Europeu e na Ucrânia.",
+   "exp": "Moscou quer reabrir o tema na negociação atual; os europeus querem primeiro o fim dos combates."
+  },
+  {
+   "id": "c16",
+   "t": "c",
+   "s": "Ao aderir à Aliança Solar Internacional, o Quênia passou a integrar um organismo criado por iniciativa da Índia e da França.",
+   "ans": "C",
+   "exp": "Certo: a ISA foi lançada na COP21 (2015) por Modi e Hollande e tem sede na Índia. O Brasil também é membro.",
+   "ctx": "Índia e Quênia assinam tratado de extradição em Nova Délhi; Quênia adere à Aliança Solar Internacional"
+  },
+  {
+   "id": "f16",
+   "t": "f",
+   "q": "O que Índia e Quênia assinaram em 8/12 de 2026, em Nova Délhi?",
+   "a": "Um tratado de extradição, durante a 4ª Comissão Conjunta; o Quênia também aderiu à Aliança Solar Internacional e à Aliança dos Grandes Felinos.",
+   "exp": "Exemplo de cooperação Sul–Sul indiana na África e no Oceano Índico, em concorrência com a China."
   }
  ],
  "resumo": [
   {
    "k": "capa",
-   "b": "Israel sem Netanyahu, Mercosul em crise, sanções à Rússia, Venezuela pós-Maduro e a ONU"
+   "b": "Netanyahu cai, Mercosul racha, TPI resiste aos EUA, AfD governa e G20 em Miami"
   },
   {
-   "t": "Israel: Eisenkot contra Netanyahu",
-   "b": "Eisenkot disse a Herzog ter apoio para governar e precisa da confiança do Knesset até 13/12, com apoio inédito de partidos árabes. Netanyahu soma quase 19 anos no poder.",
+   "t": "Israel: o fim da era Netanyahu",
+   "b": "Eisenkot diz ter apoio para governar e precisa da confiança do Knesset. Os ultraortodoxos do Judaísmo Unido da Torá trocaram de lado, e a abstenção árabe basta.",
    "l": [
-    "Presidente indica; Knesset dá confiança",
-    "Maioria de 61 das 120 cadeiras",
-    "Comissão sobre o 7 de outubro"
+    "Posse exige maioria simples",
+    "61 de 120 é a maioria absoluta",
+    "Fim de quase 19 anos de Netanyahu"
    ]
   },
   {
    "t": "Mercosul à beira da ruptura",
-   "b": "Depois do pedido do Uruguai ao CPTPP e do acordo argentino com os EUA, Lula disse que o Brasil também negociará sozinho, desafiando a negociação conjunta.",
+   "b": "Depois do pedido do Uruguai ao CPTPP e do acordo argentino com os EUA, Lula disse que o Brasil também negociará sozinho.",
    "l": [
-    "Decisão CMC 32/2000",
+    "Decisão CMC 32/2000: negociação conjunta",
     "Tarifa externa comum em risco",
     "Canadá e México no radar brasileiro"
    ]
   },
   {
    "t": "Carne, Macron e a OMC",
-   "b": "A Câmara ouve o Itamaraty sobre a reação às falas de Macron contra a carne do Mercosul; reciprocidade e recurso à OMC estão na mesa.",
+   "b": "A Câmara ouviu o Itamaraty sobre as falas de Macron contra a carne do Mercosul; reciprocidade e recurso à OMC estão na mesa.",
    "l": [
     "Acordo SPS: rigor exige base científica",
     "Barreiras não tarifárias",
@@ -210,59 +288,60 @@
    ]
   },
   {
-   "t": "Rússia: sanções e negociação",
-   "b": "Europeus desenham um formato de negociação e um 'snapback' que só suspenderia sanções após o cessar-fogo. O FMI segue financiando Kiev, com US$ 1,6 bilhão a caminho.",
+   "t": "Ucrânia: negociação travada",
+   "b": "Rutte diz que as tropas da OTAN no leste não estão na mesa; o Kremlin não prevê nova rodada antes do Ano Novo. Europeus desenham sanções com 'snapback'.",
    "l": [
-    "Alívio gradual, só após cessar-fogo",
-    "Snapback: herança da Resolução 2231",
-    "EUA e UE divergem sobre energia russa"
+    "Rússia quer rediscutir a OTAN pós-1989",
+    "Europa quer cessar-fogo primeiro",
+    "FMI segue financiando Kiev"
+   ]
+  },
+  {
+   "t": "TPI resiste às sanções dos EUA",
+   "b": "Os 125 membros criaram um grupo de contato para negociar com Washington, sem aceitar limitar a jurisdição sobre líderes políticos e militares.",
+   "l": [
+    "Sanções valem a partir de 7 de abril",
+    "EUA não são parte do Estatuto de Roma",
+    "Brasil é Estado parte desde 2002"
+   ]
+  },
+  {
+   "t": "AfD chega ao poder",
+   "b": "Pela primeira vez desde 1945, a extrema direita governa um estado alemão (Saxônia-Anhalt), com votos secretos de fora da AfD.",
+   "l": [
+    "Cordão sanitário rompido na prática",
+    "Crise na CDU de Merz",
+    "Leste alemão: mais pobre, mais AfD"
+   ]
+  },
+  {
+   "t": "G20 em Miami",
+   "b": "Lula vai à cúpula de 14 e 15/12, sob presidência americana. Xi e Trump devem se reunir com a trégua comercial vencendo em 10 de janeiro.",
+   "l": [
+    "Lula pautará guerras e gastos militares",
+    "Superávit chinês perto de US$ 1,2 tri",
+    "Bilateral Lula–Trump sem confirmação"
    ]
   },
   {
    "t": "Venezuela pós-Maduro",
-   "b": "Delcy Rodríguez chamou a captura de Maduro de 'início de uma transformação', sinal de acomodação com Washington; dívida externa de 242% do PIB e eleições sem data.",
+   "b": "Delcy Rodríguez chamou a captura de Maduro de 'início de uma transformação', sinal de acomodação com Washington; eleições seguem sem data.",
    "l": [
-    "Não intervenção: art. 19 da Carta da OEA",
-    "Reestruturação com credores",
-    "Brasil: fronteira, migração e energia"
-   ]
-  },
-  {
-   "t": "ONU: normas e impasses",
-   "b": "O CSNU aprovou resolução sobre proteção da saúde em guerras com abstenção de EUA e Rússia; Guterres alertou que divisões travam até a escolha de seu sucessor.",
-   "l": [
-    "Abstenção de permanente não é veto",
-    "Ataques de 'duplo toque'",
-    "Reforma do CSNU: bandeira do G4"
-   ]
-  },
-  {
-   "t": "China e a economia global",
-   "b": "A China caminha para exportar US$ 4 trilhões e já detém 31% do valor adicionado industrial do mundo; antidumping contra Pequim quase dobrou, com o Brasil entre os queixosos.",
-   "l": [
-    "Superávit acima de US$ 1 trilhão",
-    "Indústria migra para o interior",
-    "Defesa comercial brasileira"
-   ]
-  },
-  {
-   "t": "Onde o Brasil entra",
-   "b": "A semana testa a PEB em várias frentes: liderança no Mercosul, barreiras europeias ao agro, reforma da ONU e do FMI e estabilidade na vizinhança.",
-   "l": [
-    "Integração regional × acordos próprios",
-    "Agro e protecionismo europeu",
-    "Multilateralismo reformado"
-   ]
+    "Dívida externa de cerca de 242% do PIB",
+    "Reestruturação 'amistosa' com credores",
+    "CSNU: abstenção não é veto"
+   ],
+   "n": "Também na semana: resolução do CSNU sobre proteção da saúde em guerras."
   },
   {
    "k": "fim",
    "t": "Pegadinhas que caem",
    "l": [
+    "O TPI não é órgão da ONU; a CIJ é",
     "Abstenção de membro permanente no CSNU não é veto",
-    "Acordo técnico do FMI não libera dinheiro sem o Conselho Executivo",
-    "O Acordo SPS admite padrões acima dos internacionais, com base científica",
-    "Membros do Mercosul devem negociar acordos comerciais em conjunto (Dec. 32/2000)",
-    "O CSNU recomenda; a AGNU nomeia o secretário-geral"
+    "Posse em Israel exige maioria simples, não 61 votos",
+    "O Acordo SPS admite padrões mais altos, com base científica",
+    "Membros do Mercosul devem negociar em conjunto (Dec. 32/2000)"
    ]
   }
  ]

@@ -1,0 +1,130 @@
+{
+ "kind": "news",
+ "date": "2026-12-09",
+ "cards": [
+  {
+   "id": "2026-12-09-pj76936457",
+   "pj_guid": "76936457",
+   "podcast": "Petit Journal · BP 1195 · 30 min",
+   "materia": "Política Internacional",
+   "edital": "6; 10.1; 13.8",
+   "titulo": "Petit Journal: AfD chega a um governo estadual, superávit chinês, virada em Israel e ameaça de Trump às tropas",
+   "resumo": "Episódio de 08/12 com Tanguy Baghdadi e Daniel Sousa. Os tópicos abaixo resumem, com minhas palavras, o que foi discutido; as leituras e opiniões são dos apresentadores.",
+   "topicos": [
+    {
+     "t": "AfD elege governador na Saxônia-Anhalt",
+     "b": "Pela primeira vez desde a Segunda Guerra, a extrema direita vai governar um estado alemão: Ulrich Siegmund, da AfD, foi eleito pelo Parlamento estadual em dois turnos. A bancada tem 39 das 83 cadeiras, e ele teve 41 e depois 44 votos, o que indica votos secretos de deputados da CDU."
+    },
+    {
+     "t": "Crise na CDU e o 'cordão sanitário'",
+     "b": "A CDU, partido do chanceler Friedrich Merz, orientava não votar na AfD; o líder estadual reagiu com um 'Deus proteja a Saxônia-Anhalt'. Para os apresentadores, o episódio mostra a dificuldade da direita tradicional de conter a migração de seus quadros para a AfD."
+    },
+    {
+     "t": "A agenda da AfD e o leste alemão",
+     "b": "O partido defende 'remigração', abandono de metas climáticas, saída da UE e volta do marco. A antiga Alemanha Oriental é a região mais pobre do país, e o discurso culpa o fim do gás russo, o desligamento das usinas nucleares e a UE pela perda de poder de compra."
+    },
+    {
+     "t": "China rumo a novo recorde comercial",
+     "b": "Segundo dados divulgados em 8/12, o superávit comercial chinês somou cerca de US$ 1,16 trilhão de janeiro a novembro. A demanda interna fraca empurra a produção para fora, e parte das vendas chega aos EUA por fábricas chinesas em terceiros países."
+    },
+    {
+     "t": "Xi e Trump no G20 de Miami",
+     "b": "Os dados aumentam a pressão antes do encontro entre Xi Jinping e Donald Trump à margem do G20, na semana que vem. A trégua comercial entre os dois vence em 10 de janeiro, e os EUA propuseram novas tarifas contra o excesso de capacidade industrial chinês."
+    },
+    {
+     "t": "Israel: ultraortodoxos trocam de lado",
+     "b": "O Judaísmo Unido da Torá, aliado de Netanyahu desde 2009, negociou apoio a Gadi Eisenkot. Como a posse exige só maioria simples, a abstenção dos partidos árabes bastaria para derrubar Netanyahu, mas a base de Eisenkot ficaria frágil."
+    },
+    {
+     "t": "Trump ameaça retirar tropas",
+     "b": "Trump ameaçou suspender a ajuda militar à Ucrânia e retirar tropas da Europa, da Ásia e da África se o Congresso não aprovar o orçamento até sexta (11/12). Segundo a Reuters, um memorando do Pentágono prevê suspender o apoio à Ucrânia; os EUA têm cerca de 80 mil militares na Europa."
+    },
+    {
+     "t": "Bases são poder, não favor",
+     "b": "Para os apresentadores, a ameaça é mais grave no discurso que no documento, mas reforça a mensagem de que os aliados não podem confiar nos EUA. Bases no exterior dão a Washington projeção e influência; abrir mão delas enfraqueceria o próprio poder americano."
+    }
+   ],
+   "porque": "O episódio liga a crise da democracia liberal na Europa (extrema direita, fim do cordão sanitário), a disputa comercial EUA–China às vésperas do G20, a política interna de Israel e a credibilidade das alianças militares americanas (OTAN, Ásia). São temas de ordem internacional, comércio e segurança que o edital cobra, com efeito indireto sobre o Brasil via comércio com a China e o G20.",
+   "ce": {
+    "s": "O Knesset, Parlamento unicameral de Israel, tem 120 cadeiras, e um novo governo só toma posse depois de obter a confiança da casa.",
+    "ans": "C",
+    "exp": "Certo: o presidente indica quem tentará formar governo, e o gabinete precisa do voto de confiança do Knesset. Para a posse basta maioria simples dos votos; 61 cadeiras são a maioria absoluta."
+   },
+   "img": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/00abc407024f7578d01ec6636bef5913.jpg",
+   "imgCredit": "Arte: Petit Journal",
+   "url": "https://www.spreaker.com/episode/afd-chega-ao-poder-bp-1195--76936457",
+   "fonte": "Petit Journal (podcast) · tópicos escritos a partir do episódio",
+   "curso": false
+  },
+  {
+   "id": "2026-12-09-1",
+   "materia": "Política Internacional",
+   "edital": "13.11; 13.1",
+   "titulo": "Estados-membros do TPI aprovam grupo de contato para negociar com os EUA, mas recusam limitar a jurisdição do tribunal",
+   "resumo": "Em 7/12, na Assembleia dos Estados Partes em Haia, os 125 membros do Tribunal Penal Internacional aprovaram por unanimidade uma resolução que cria um grupo de até 11 países, incluindo a Holanda, para dialogar com Estados não membros. A prioridade é suspender ou adiar as sanções americanas contra o tribunal, anunciadas em outubro e previstas para valer em 7 de abril. A Assembleia não aceitou a exigência dos EUA de limitar o poder do TPI de investigar líderes políticos e militares, e o grupo não poderá decidir em nome dos membros. Segundo a AP, 13 atuais e ex-funcionários do tribunal já estão sob sanções americanas.",
+   "porque": "A disputa é sobre jurisdição: os EUA não são parte do Estatuto de Roma e rejeitam que o TPI julgue seus nacionais (e de aliados) por crimes cometidos em territórios de Estados partes. O caso testa a resistência das instituições multilaterais à pressão de uma superpotência. O Brasil é Estado parte desde 2002 e defende o tribunal; o tema cai no edital de crimes de guerra e TPI.",
+   "fonte": "Al-Monitor (Reuters)",
+   "url": "https://www.al-monitor.com/originals/2026/12/icc-states-adopt-resolution-trying-mitigate-or-delay-us-sanctions",
+   "img": "https://www.al-monitor.com/sites/default/files/styles/social_media_share/public/2026-12/2026-12-07T142615Z_1_LYNXMPEMB61A0_RTROPTP_3_WARCRIMES-USA-SANCTIONS.JPG?h=c9f93661&itok=JpkOgOnw",
+   "imgCredit": "Foto: Al-Monitor (Reuters)",
+   "curso": false,
+   "ce": {
+    "s": "O Tribunal Penal Internacional é um dos órgãos principais da ONU, ao lado da Corte Internacional de Justiça.",
+    "ans": "E",
+    "exp": "Errado: o TPI é uma organização independente, criada pelo Estatuto de Roma (1998, em vigor desde 2002), com acordo de relacionamento com a ONU. A CIJ, sim, é órgão principal da ONU e julga Estados, não indivíduos."
+   }
+  },
+  {
+   "id": "2026-12-09-2",
+   "materia": "Política Internacional",
+   "edital": "6; 13.1; 2",
+   "titulo": "Lula vai ao G20 de Miami em 14 e 15/12; briefing do Itamaraty sobre a viagem é adiado após ameaça em frente ao palácio",
+   "resumo": "O Itamaraty informou que a cúpula do G20, sob presidência dos EUA, será em 14 e 15 de dezembro em Miami, no resort Trump National Doral, e que Lula participará. O briefing do ministério sobre a viagem, marcado para 8/12, foi adiado depois que um homem ameaçou atear fogo a uma picape em frente ao Palácio do Itamaraty, que precisou ser evacuado; ele se entregou à polícia. Lula disse que levará à cúpula as guerras e o aumento dos gastos com armas, e um encontro bilateral com Trump ainda não foi confirmado.",
+   "porque": "É a última viagem internacional de Lula em 2026 e acontece num G20 presidido por um governo que questiona o multilateralismo e mantém tarifas da Seção 301 contra o Brasil. O G20 reúne as maiores economias, e o Brasil o presidiu em 2024 (Aliança Global contra a Fome). A cúpula também deve ter encontro Xi–Trump, que afeta o comércio brasileiro com os dois maiores parceiros.",
+   "fonte": "Itamaraty; The Rio Times; Mix Vale",
+   "url": "https://www.gov.br/mre/pt-br/canais_atendimento/imprensa/aviso-as-redacoes/briefing-sobre-a-participacao-do-presidente-da-republica-na-cupula-do-g20",
+   "curso": false,
+   "ce": {
+    "s": "O G20 nasceu em 1999 como foro de ministros de finanças e presidentes de bancos centrais e passou a reunir chefes de Estado e de governo a partir de 2008, em resposta à crise financeira global.",
+    "ans": "C",
+    "exp": "Certo: criado após as crises asiática e russa, o G20 foi elevado ao nível de líderes na cúpula de Washington (novembro de 2008). Não tem secretariado permanente: a presidência é rotativa."
+   }
+  },
+  {
+   "id": "2026-12-09-3",
+   "materia": "Política Internacional",
+   "edital": "13.10; 13.1",
+   "titulo": "Rutte diz que tropas da OTAN no flanco leste não entram na negociação com a Rússia; Kremlin não prevê nova rodada antes do Ano Novo",
+   "resumo": "Em 7/12, o secretário-geral da OTAN, Mark Rutte, disse que as forças da aliança nos membros do leste estão fora de qualquer negociação de paz sobre a Ucrânia e chamou de 'absolutamente inaceitável' a exigência russa de retirá-las dos países que aderiram depois de 1989. Ele afirmou que a Rússia não está disposta, no momento, a negociar de verdade. No mesmo dia, o Kremlin disse ser cedo para falar em impasse, mas que não há acordo para nova rodada trilateral (EUA, Ucrânia e Rússia) antes do Ano Novo; Kiev ainda espera uma reunião, sem data.",
+   "porque": "A Rússia quer usar a negociação sobre a Ucrânia para rediscutir a arquitetura de segurança europeia pós-Guerra Fria, como já pedia antes da invasão de 2022 (garantias de que a OTAN não se expandiria nem atuaria no leste). Os europeus querem primeiro o fim dos combates. É o tema central da ordem internacional, e o Brasil defende uma solução negociada.",
+   "fonte": "The Defense Post (Reuters); Ukrainska Pravda",
+   "url": "https://thedefensepost.com/2026/12/08/nato-eastern-flank-ukraine-talks/",
+   "img": "https://thedefensepost.com/wp-content/uploads/2026/12/nato-eastern-flank-talks.jpg",
+   "imgCredit": "Foto: The Defense Post",
+   "curso": false,
+   "ce": {
+    "s": "Polônia, Hungria e República Tcheca foram os primeiros países do antigo Pacto de Varsóvia a ingressar na OTAN, em 1999.",
+    "ans": "C",
+    "exp": "Certo: foi a primeira expansão da OTAN para o leste após a Guerra Fria. Em 2004 vieram os Bálticos, Bulgária, Romênia, Eslováquia e Eslovênia. (A Alemanha Oriental entrou em 1990, ao ser incorporada pela Alemanha unificada.)"
+   }
+  },
+  {
+   "id": "2026-12-09-4",
+   "materia": "Política Internacional",
+   "edital": "10.1; 13.4",
+   "titulo": "Índia e Quênia assinam tratado de extradição em Nova Délhi; Quênia adere à Aliança Solar Internacional",
+   "resumo": "Em 8/12, na 4ª reunião da Comissão Conjunta Índia–Quênia, em Nova Délhi, o chanceler indiano, S. Jaishankar, e o queniano Musalia Mudavadi assinaram um tratado de extradição. O Quênia também aderiu a duas plataformas lideradas pela Índia: a Aliança Solar Internacional e a Aliança Internacional dos Grandes Felinos. Os dois países reforçaram a cooperação em segurança marítima no Oceano Índico, comércio, energia, mineração e área digital.",
+   "porque": "A Índia amplia sua presença na África com cooperação Sul–Sul e com organismos próprios (como a Aliança Solar), em disputa por influência com a China e na rota do Oceano Índico. O caso ilustra a diplomacia de potências médias do Sul Global, modelo que o Brasil também pratica na África. O Brasil é membro da Aliança Solar Internacional.",
+   "fonte": "Nation (Quênia); Kenyans.co.ke",
+   "url": "https://nation.africa/kenya/news/kenya-signs-extradition-treaty-with-india-11244006",
+   "img": "https://nation.africa/resource/image/11244014/landscape_ratio3x2/1200/800/a3daa59c00bd3e376adfd2ccc4cca8b3/A03C4D68E296D99B861FA6910E5F448D/mudavadi-india-kenya.jpg",
+   "imgCredit": "Foto: Nation",
+   "curso": false,
+   "ce": {
+    "s": "A Aliança Solar Internacional foi lançada por Índia e França em 2015, durante a COP21, em Paris.",
+    "ans": "C",
+    "exp": "Certo: a ISA foi anunciada por Narendra Modi e François Hollande na COP21 e tem sede em Gurugram, na Índia. Promove energia solar sobretudo em países tropicais."
+   }
+  }
+ ]
+}
