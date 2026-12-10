@@ -1,0 +1,96 @@
+{
+ "kind": "news",
+ "date": "2026-12-10",
+ "cards": [
+  {
+   "id": "2026-12-10-1",
+   "materia": "Política Internacional",
+   "edital": "13.8",
+   "titulo": "Conselho da UE autoriza a assinatura do acordo de livre comércio com a Índia; Modi assina em Bruxelas em 16/12",
+   "resumo": "Em 9/12, o Conselho da União Europeia autorizou a assinatura e a aplicação provisória do acordo de livre comércio com a Índia, concluído politicamente em 27 de janeiro de 2026, na 16ª Cúpula UE–Índia. A assinatura está marcada para 16/12, em Bruxelas, entre o primeiro-ministro Narendra Modi, o presidente do Conselho Europeu, António Costa, e a presidente da Comissão, Ursula von der Leyen. Depois, o texto vai ao Parlamento Europeu para consentimento, antes de o Conselho decidir a conclusão. O acordo reduz ou elimina tarifas sobre mais de 90% dos bens num comércio bilateral de cerca de € 180 bilhões por ano.",
+   "porque": "A UE diversifica parceiros diante das tarifas americanas e da dependência da China, e a Índia deixa de lado a resistência tradicional a grandes acordos de livre comércio. O rito é o mesmo do acordo Mercosul–UE (assinatura, aplicação provisória e consentimento do Parlamento Europeu), que vigora provisoriamente desde 1º de maio. Para o Brasil, a Índia, parceira no BRICS e no IBAS, passa a disputar preferências no mercado europeu, e o caso mostra a força dos acordos bilaterais num momento de paralisia da OMC.",
+   "fonte": "Business Standard (com comunicado do Conselho da UE)",
+   "url": "https://www.business-standard.com/economy/news/india-eu-trade-deal-council-clears-pact-pm-modi-sign-brussels-december-16-126121000165_1.html",
+   "img": "https://bsmedia.business-standard.com/_media/bs/img/article/2026-01/27/thumb/fitandfill/1200X628/1769504735-9213.jpg",
+   "imgCredit": "Foto: Business Standard (PTI)",
+   "curso": false,
+   "ce": {
+    "s": "Segundo o Conselho da UE, depois de assinado, o acordo de livre comércio UE–Índia será submetido ao Parlamento Europeu para consentimento, antes da decisão de conclusão.",
+    "ans": "C",
+    "exp": "Certo: o Conselho autoriza a assinatura e a aplicação provisória; o Parlamento Europeu dá o consentimento e só então o Conselho conclui o acordo. Foi o mesmo caminho do acordo Mercosul–UE."
+   }
+  },
+  {
+   "id": "2026-12-10-2",
+   "materia": "Política Internacional",
+   "edital": "13.1; 13.14",
+   "titulo": "Conselho de Segurança prepara 11ª sondagem para escolher o sucessor de Guterres; P5 seguem divididos",
+   "resumo": "O Conselho de Segurança da ONU prepara para sexta-feira (11/12) a 11ª sondagem informal para indicar o próximo secretário-geral; o mandato de António Guterres termina em 31 de dezembro. A costa-riquenha Rebeca Grynspan, chefe da UNCTAD, liderou as rodadas anteriores, mas a emiradense Lana Nusseibeh ganhou terreno: em 30/11 teve oito votos favoráveis e reduziu de três para um o número de membros permanentes contrários. Também concorrem o argentino Rafael Grossi (AIEA) e candidatos da Guiana, do Equador, de Uganda e da Turquia. Segundo a imprensa, EUA e Rússia apoiam Nusseibeh, e o Reino Unido resiste por acusações, negadas pelos Emirados, de apoio às RSF no Sudão.",
+   "porque": "Pelo art. 97 da Carta, o secretário-geral é nomeado pela Assembleia Geral por recomendação do Conselho de Segurança, o que dá aos cinco membros permanentes um veto de fato. Há pressão por uma primeira mulher no cargo, e a rotação regional informal apontaria para a América Latina e o Caribe, região com quatro candidatos. O impasse a três semanas do fim do mandato expõe a disputa entre potências pela ONU; o Brasil defende a reforma do Conselho e mais transparência no processo de escolha.",
+   "fonte": "The American Bazaar",
+   "url": "https://americanbazaaronline.com/2026/12/09/un-security-council-prepares-11th-vote-to-choose-guterres-successor-as-divisions-persist-494264/",
+   "img": "https://americanbazaaronline.com/wp-content/uploads/2026/12/un-v-500x326.png",
+   "imgCredit": "Foto: The American Bazaar",
+   "curso": false,
+   "ce": {
+    "s": "Pela Carta da ONU, o secretário-geral é eleito diretamente pelo Conselho de Segurança, sem participação da Assembleia Geral.",
+    "ans": "E",
+    "exp": "Errado: pelo art. 97, a Assembleia Geral nomeia o secretário-geral mediante recomendação do Conselho de Segurança. Na recomendação, o candidato precisa de 9 votos e de nenhum veto dos membros permanentes."
+   }
+  },
+  {
+   "id": "2026-12-10-3",
+   "materia": "Política Internacional",
+   "edital": "4; 13.8",
+   "titulo": "Governo Milei tenta parecer no Senado para o acordo comercial com os EUA e quer aprová-lo até 22/12",
+   "resumo": "A base de Javier Milei tenta obter nesta quinta-feira (10/12), na Comissão de Relações Exteriores do Senado argentino, o parecer sobre a lei de 'Fortalecimento da Aliança Estratégica Argentina–Estados Unidos', que reúne o Acordo de Comércio e Investimento Recíprocos e outros instrumentos. A meta é votar no plenário em 17/12 e concluir na Câmara em 22/12. Pelo texto, os EUA dão tratamento de nação mais favorecida a 1.675 posições tarifárias argentinas, e a Argentina zera o imposto de importação de 221 itens, fixa 2% para outros 20 (sobretudo autopeças) e abre cotas para veículos, carnes e produtos agrícolas. Economistas ouvidos pela Prensa Latina criticam o acordo como 'um conjunto de compromissos unilaterais' da Argentina.",
+   "porque": "Reduzir tarifas por conta própria para um terceiro país choca com a Tarifa Externa Comum e com a regra de negociação conjunta do Mercosul (Decisão CMC 32/2000), num momento em que Uruguai e Argentina buscam caminhos próprios. Para o Brasil, a principal parceira no bloco pode dar preferências a produtos americanos que concorrem com os brasileiros, como autopeças e máquinas. O caso liga integração regional, relações Brasil–Argentina e a política comercial dos EUA para a América Latina.",
+   "fonte": "Medios Rioja (Argentina)",
+   "url": "https://mediosrioja.com.ar/senado-aceleran-firma-del-dictamen-del-acuerdo-entre-argentina-y-estados-unidos/",
+   "img": "https://www.prensa-latina.cu/wp-content/uploads/2026/12/Comercial-Argentina-1.jpg",
+   "imgCredit": "Foto: Prensa Latina",
+   "curso": false,
+   "ce": {
+    "s": "A Decisão CMC 32/2000 reafirmou o compromisso dos Estados Partes do Mercosul de negociar em conjunto acordos comerciais com terceiros países ou blocos que outorguem preferências tarifárias.",
+    "ans": "C",
+    "exp": "Certo: é a base jurídica da negociação conjunta no Mercosul. Acordos bilaterais com preferências tarifárias, como o da Argentina com os EUA, desafiam essa regra e a Tarifa Externa Comum."
+   }
+  },
+  {
+   "id": "2026-12-10-4",
+   "materia": "Política Internacional",
+   "edital": "10.1; 13.1",
+   "titulo": "China e Rússia fazem 21ª consulta de segurança estratégica em Pequim e prometem aprofundar a coordenação",
+   "resumo": "Em 8/12, Wang Yi, chefe da diplomacia chinesa, e Sergei Shoigu, secretário do Conselho de Segurança da Rússia, copresidiram em Pequim a 21ª rodada da consulta de segurança estratégica entre os dois países. Segundo a imprensa oficial chinesa, chegaram a um 'novo consenso' para aprofundar a coordenação estratégica, no ano dos 30 anos da parceria estratégica de coordenação e dos 25 anos do Tratado de Boa Vizinhança (2001). Wang defendeu a 'estabilidade estratégica global' e uma governança global 'mais justa e equitativa'; o comunicado chinês cita ainda a oposição conjunta ao rearmamento do Japão, e Shoigu falou em atuar juntos na ONU, na OCS, no BRICS e na APEC.",
+   "porque": "O mecanismo mostra a convergência sino-russa diante dos EUA, agora com o Japão como alvo comum, enquanto Washington negocia a guerra na Ucrânia e disputa influência na Ásia. Os dois são membros permanentes do Conselho de Segurança e parceiros do Brasil no BRICS, o que pesa nas votações da ONU e na agenda do bloco. Para a política externa brasileira, que defende a multipolaridade sem alinhamentos automáticos, o desafio é cooperar com ambos sem parecer parte de um eixo antiocidental.",
+   "fonte": "CGTN",
+   "url": "https://news.cgtn.com/news/2026-12-08/China-Russia-hold-new-round-of-strategic-security-consultation-1SI4jUn2jiU/p.html",
+   "img": "https://news.cgtn.com/news/2026-12-08/China-Russia-hold-new-round-of-strategic-security-consultation-1SI4jUn2jiU/img/11ee75cfc7654a93aba2c353f62d3af3/11ee75cfc7654a93aba2c353f62d3af3-250.png",
+   "imgCredit": "Foto: CGTN",
+   "curso": false,
+   "ce": {
+    "s": "O Tratado de Boa Vizinhança e Cooperação Amistosa entre China e Rússia, marco da parceria bilateral, foi assinado em 2001.",
+    "ans": "C",
+    "exp": "Certo: foi assinado em julho de 2001 por Jiang Zemin e Vladimir Putin, no mesmo ano da criação da Organização para Cooperação de Xangai. Em 2026 completa 25 anos."
+   }
+  },
+  {
+   "id": "2026-12-10-5",
+   "materia": "Política Internacional",
+   "edital": "13.1; 16",
+   "titulo": "Ucrânia, EUA e oito parceiros europeus fecham posições para a próxima fase das negociações de paz",
+   "resumo": "Em 9/12, o negociador-chefe ucraniano, Rustem Umerov, anunciou que Ucrânia, Estados Unidos e oito parceiros europeus, no formato Kyiv–Washington–E8, chegaram a posições comuns para a próxima etapa das negociações para encerrar a guerra com a Rússia. O anúncio veio depois da videoconferência semanal do grupo, que revisou rascunhos sobre garantias de segurança e o 'Plano de Prosperidade da Ucrânia', voltado à reconstrução. Moscou não comentou, e o Kremlin já indicou que não prevê nova rodada antes do Ano Novo.",
+   "porque": "As garantias de segurança são o nó da negociação: Kiev quer proteção contra nova invasão sem entrar na OTAN, e a Rússia rejeita tropas ocidentais no país. A coordenação entre EUA e Europa reduz o risco de um acordo imposto à Ucrânia e redesenha a segurança europeia. O Brasil defende uma saída negociada com as duas partes à mesa e, com a China, lançou na ONU o grupo 'Amigos da Paz'; o fim da guerra também mexe com os preços de fertilizantes e grãos.",
+   "fonte": "Kyiv Post",
+   "url": "https://www.kyivpost.com/post/92521",
+   "img": "https://static.kyivpost.com/storage/2026/11/15/5f29424db9f16a23e60546d771353661.jpg?w=1200&q=90&f=jpg",
+   "imgCredit": "Foto: Kyiv Post (AFP)",
+   "curso": false,
+   "ce": {
+    "s": "O Brasil votou a favor da resolução da Assembleia Geral da ONU, de março de 2022, que deplorou a agressão russa contra a Ucrânia.",
+    "ans": "C",
+    "exp": "Certo: o Brasil votou a favor da resolução ES-11/1 (2/3/2022), mas não aderiu às sanções unilaterais contra a Rússia e defende a negociação entre as partes."
+   }
+  }
+ ]
+}

@@ -5,7 +5,7 @@
  "edital": "13",
  "week": "2026-W50",
  "notionUrl": "",
- "updatedAt": "2026-12-09",
+ "updatedAt": "2026-12-10",
  "items": [
   {
    "id": "c1",
@@ -253,12 +253,87 @@
    "q": "O que Índia e Quênia assinaram em 8/12 de 2026, em Nova Délhi?",
    "a": "Um tratado de extradição, durante a 4ª Comissão Conjunta; o Quênia também aderiu à Aliança Solar Internacional e à Aliança dos Grandes Felinos.",
    "exp": "Exemplo de cooperação Sul–Sul indiana na África e no Oceano Índico, em concorrência com a China."
+  },
+  {
+   "id": "c17",
+   "t": "c",
+   "s": "Segundo o Conselho da UE, depois de assinado, o acordo de livre comércio UE–Índia será submetido ao Parlamento Europeu para consentimento, antes da decisão de conclusão.",
+   "ans": "C",
+   "exp": "Certo: o Conselho autoriza a assinatura e a aplicação provisória; o Parlamento Europeu dá o consentimento e só então o Conselho conclui o acordo. Foi o mesmo caminho do acordo Mercosul–UE.",
+   "ctx": "Conselho da UE autoriza a assinatura do acordo de livre comércio com a Índia; Modi assina em Bruxelas em 16/12"
+  },
+  {
+   "id": "f17",
+   "t": "f",
+   "q": "O que o Conselho da UE decidiu em 9/12/2026 sobre a Índia?",
+   "a": "Autorizou a assinatura e a aplicação provisória do acordo de livre comércio UE–Índia, a ser assinado em 16/12, em Bruxelas.",
+   "exp": "O acordo foi concluído politicamente em janeiro de 2026 e cobre mais de 90% dos bens; depois da assinatura, vai ao Parlamento Europeu."
+  },
+  {
+   "id": "c18",
+   "t": "c",
+   "s": "Pela Carta da ONU, o secretário-geral é eleito diretamente pelo Conselho de Segurança, sem participação da Assembleia Geral.",
+   "ans": "E",
+   "exp": "Errado: pelo art. 97, a Assembleia Geral nomeia o secretário-geral mediante recomendação do Conselho de Segurança. Na recomendação, o candidato precisa de 9 votos e de nenhum veto dos membros permanentes.",
+   "ctx": "Conselho de Segurança prepara 11ª sondagem para escolher o sucessor de Guterres; P5 seguem divididos"
+  },
+  {
+   "id": "f18",
+   "t": "f",
+   "q": "Como é escolhido o secretário-geral da ONU?",
+   "a": "Nomeado pela Assembleia Geral por recomendação do Conselho de Segurança (art. 97 da Carta).",
+   "exp": "Na recomendação, o candidato precisa de 9 votos e de nenhum veto do P5. Guterres sai em 31/12/2026."
+  },
+  {
+   "id": "c19",
+   "t": "c",
+   "s": "A Decisão CMC 32/2000 reafirmou o compromisso dos Estados Partes do Mercosul de negociar em conjunto acordos comerciais com terceiros países ou blocos que outorguem preferências tarifárias.",
+   "ans": "C",
+   "exp": "Certo: é a base jurídica da negociação conjunta no Mercosul. Acordos bilaterais com preferências tarifárias, como o da Argentina com os EUA, desafiam essa regra e a Tarifa Externa Comum.",
+   "ctx": "Governo Milei tenta parecer no Senado para o acordo comercial com os EUA e quer aprová-lo até 22/12"
+  },
+  {
+   "id": "f19",
+   "t": "f",
+   "q": "O que os EUA e a Argentina trocam no acordo comercial bilateral que Milei leva ao Congresso?",
+   "a": "Os EUA dão tratamento de nação mais favorecida a 1.675 posições argentinas; a Argentina zera tarifas de 221 itens e fixa 2% para 20 (sobretudo autopeças).",
+   "exp": "O acordo desafia a Tarifa Externa Comum e a negociação conjunta do Mercosul (Dec. CMC 32/2000)."
+  },
+  {
+   "id": "c20",
+   "t": "c",
+   "s": "O Tratado de Boa Vizinhança e Cooperação Amistosa entre China e Rússia, marco da parceria bilateral, foi assinado em 2001.",
+   "ans": "C",
+   "exp": "Certo: foi assinado em julho de 2001 por Jiang Zemin e Vladimir Putin, no mesmo ano da criação da Organização para Cooperação de Xangai. Em 2026 completa 25 anos.",
+   "ctx": "China e Rússia fazem 21ª consulta de segurança estratégica em Pequim e prometem aprofundar a coordenação"
+  },
+  {
+   "id": "f20",
+   "t": "f",
+   "q": "Que mecanismo reuniu Wang Yi e Sergei Shoigu em Pequim em 8/12/2026?",
+   "a": "A 21ª rodada da consulta de segurança estratégica China–Rússia.",
+   "exp": "Saiu um 'novo consenso' para aprofundar a coordenação, com oposição ao rearmamento japonês e atuação conjunta na ONU, OCS, BRICS e APEC."
+  },
+  {
+   "id": "c21",
+   "t": "c",
+   "s": "O Brasil votou a favor da resolução da Assembleia Geral da ONU, de março de 2022, que deplorou a agressão russa contra a Ucrânia.",
+   "ans": "C",
+   "exp": "Certo: o Brasil votou a favor da resolução ES-11/1 (2/3/2022), mas não aderiu às sanções unilaterais contra a Rússia e defende a negociação entre as partes.",
+   "ctx": "Ucrânia, EUA e oito parceiros europeus fecham posições para a próxima fase das negociações de paz"
+  },
+  {
+   "id": "f21",
+   "t": "f",
+   "q": "O que é o formato Kyiv–Washington–E8?",
+   "a": "Videoconferência semanal entre Ucrânia, EUA e oito parceiros europeus que, em 9/12, fechou posições para a próxima fase das negociações de paz.",
+   "exp": "Os rascunhos tratam de garantias de segurança e do 'Plano de Prosperidade da Ucrânia' (reconstrução)."
   }
  ],
  "resumo": [
   {
    "k": "capa",
-   "b": "Netanyahu cai, Mercosul racha, TPI resiste aos EUA, AfD governa e G20 em Miami"
+   "b": "Netanyahu cai, Mercosul racha, TPI resiste, UE fecha com a Índia e a ONU busca novo chefe"
   },
   {
    "t": "Israel: o fim da era Netanyahu",
@@ -271,11 +346,11 @@
   },
   {
    "t": "Mercosul à beira da ruptura",
-   "b": "Depois do pedido do Uruguai ao CPTPP e do acordo argentino com os EUA, Lula disse que o Brasil também negociará sozinho.",
+   "b": "O Uruguai pediu adesão ao CPTPP, Milei leva ao Senado o acordo com os EUA (votação prevista para 17/12) e Lula diz que o Brasil também pode negociar sozinho.",
    "l": [
     "Decisão CMC 32/2000: negociação conjunta",
-    "Tarifa externa comum em risco",
-    "Canadá e México no radar brasileiro"
+    "Tarifa Externa Comum em risco",
+    "EUA dão NMF a 1.675 itens argentinos"
    ]
   },
   {
@@ -288,11 +363,20 @@
    ]
   },
   {
-   "t": "Ucrânia: negociação travada",
-   "b": "Rutte diz que as tropas da OTAN no leste não estão na mesa; o Kremlin não prevê nova rodada antes do Ano Novo. Europeus desenham sanções com 'snapback'.",
+   "t": "UE e Índia: acordo pronto",
+   "b": "Em 9/12, o Conselho da UE autorizou a assinatura e a aplicação provisória do acordo de livre comércio com a Índia; Modi assina em Bruxelas em 16/12.",
    "l": [
-    "Rússia quer rediscutir a OTAN pós-1989",
-    "Europa quer cessar-fogo primeiro",
+    "Mais de 90% das tarifas cortadas ou zeradas",
+    "Comércio de cerca de € 180 bi por ano",
+    "Parlamento Europeu dá o consentimento depois"
+   ]
+  },
+  {
+   "t": "Ucrânia: posições alinhadas",
+   "b": "Ucrânia, EUA e oito europeus fecharam posições para a próxima fase. A OTAN tira do debate as tropas do flanco leste, e o Kremlin só prevê nova rodada depois do Ano Novo.",
+   "l": [
+    "Garantias de segurança são o nó",
+    "Europeus desenham sanções com 'snapback'",
     "FMI segue financiando Kiev"
    ]
   },
@@ -306,12 +390,12 @@
    ]
   },
   {
-   "t": "AfD chega ao poder",
-   "b": "Pela primeira vez desde 1945, a extrema direita governa um estado alemão (Saxônia-Anhalt), com votos secretos de fora da AfD.",
+   "t": "Quem sucede Guterres?",
+   "b": "O Conselho de Segurança faz em 11/12 a 11ª sondagem informal. Grynspan (Costa Rica) liderou, mas Nusseibeh (Emirados) ganhou apoio; o mandato de Guterres acaba em 31/12.",
    "l": [
-    "Cordão sanitário rompido na prática",
-    "Crise na CDU de Merz",
-    "Leste alemão: mais pobre, mais AfD"
+    "Art. 97: AG nomeia por recomendação do CSNU",
+    "Veto do P5 vale na recomendação",
+    "Grossi (Argentina) também concorre"
    ]
   },
   {
@@ -321,24 +405,15 @@
     "Lula pautará guerras e gastos militares",
     "Superávit chinês perto de US$ 1,2 tri",
     "Bilateral Lula–Trump sem confirmação"
-   ]
-  },
-  {
-   "t": "Venezuela pós-Maduro",
-   "b": "Delcy Rodríguez chamou a captura de Maduro de 'início de uma transformação', sinal de acomodação com Washington; eleições seguem sem data.",
-   "l": [
-    "Dívida externa de cerca de 242% do PIB",
-    "Reestruturação 'amistosa' com credores",
-    "CSNU: abstenção não é veto"
    ],
-   "n": "Também na semana: resolução do CSNU sobre proteção da saúde em guerras."
+   "n": "Também na semana: a AfD passa a governar a Saxônia-Anhalt, e China e Rússia aprofundam a coordenação de segurança."
   },
   {
    "k": "fim",
    "t": "Pegadinhas que caem",
    "l": [
     "O TPI não é órgão da ONU; a CIJ é",
-    "Abstenção de membro permanente no CSNU não é veto",
+    "O secretário-geral é nomeado pela AG, por recomendação do CSNU",
     "Posse em Israel exige maioria simples, não 61 votos",
     "O Acordo SPS admite padrões mais altos, com base científica",
     "Membros do Mercosul devem negociar em conjunto (Dec. 32/2000)"
