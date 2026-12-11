@@ -5,7 +5,7 @@
  "edital": "13",
  "week": "2026-W50",
  "notionUrl": "",
- "updatedAt": "2026-12-10",
+ "updatedAt": "2026-12-11",
  "items": [
   {
    "id": "c1",
@@ -328,38 +328,121 @@
    "q": "O que é o formato Kyiv–Washington–E8?",
    "a": "Videoconferência semanal entre Ucrânia, EUA e oito parceiros europeus que, em 9/12, fechou posições para a próxima fase das negociações de paz.",
    "exp": "Os rascunhos tratam de garantias de segurança e do 'Plano de Prosperidade da Ucrânia' (reconstrução)."
+  },
+  {
+   "id": "c22",
+   "t": "c",
+   "s": "A França é a grande economia que mais depende da energia nuclear para gerar eletricidade: cerca de dois terços de sua geração elétrica vêm de usinas nucleares.",
+   "ans": "C",
+   "exp": "Certo: a nuclear responde por cerca de 65% a 70% da eletricidade francesa, a maior proporção entre as grandes economias. No Brasil, Angra 1 e 2 geram só cerca de 2% da eletricidade.",
+   "ctx": "Petit Journal: avião americano em Moscou, reatores na França, Hezbollah contra o governo e Irã em crise"
+  },
+  {
+   "id": "f22",
+   "t": "f",
+   "q": "Qual a proposta de Macron para a energia nuclear anunciada em dezembro de 2026?",
+   "a": "Construir oito novos reatores, além dos seis que a EDF já vai erguer: 14 no total, em nome da soberania energética e da reindustrialização.",
+   "exp": "Os riscos são o custo para um Estado endividado e a água para resfriar usinas; o plano depende da eleição de 2027."
+  },
+  {
+   "id": "c23",
+   "t": "c",
+   "s": "Como o Brasil é parte do Estatuto de Roma, uma eventual vinda de Vladimir Putin à posse obrigaria o país a cooperar com o TPI no cumprimento do mandado de prisão expedido contra ele.",
+   "ans": "C",
+   "exp": "Certo: os Estados partes têm o dever de cooperar com o Tribunal (arts. 86 e 89 do Estatuto), inclusive prendendo e entregando quem tem mandado expedido. O Brasil ratificou o Estatuto em 2002.",
+   "ctx": "Lula convida Trump, Xi, Putin e Zelensky para a posse de 5 de janeiro; Milei fica de fora e Israel aguarda"
+  },
+  {
+   "id": "f23",
+   "t": "f",
+   "q": "Por que a posse de Lula será em 5 de janeiro de 2027?",
+   "a": "Porque a Emenda Constitucional 111/2021 mudou a posse do presidente de 1º para 5 de janeiro, a partir do mandato iniciado em 2027.",
+   "exp": "Para a posse, o Itamaraty convidou Trump, Xi, Putin e Zelensky; Milei ficou de fora, e Israel aguarda o novo governo."
+  },
+  {
+   "id": "c24",
+   "t": "c",
+   "s": "Os três princípios não nucleares do Japão (não possuir, não produzir e não permitir a introdução de armas nucleares) foram enunciados pelo premiê Eisaku Sato no fim dos anos 1960.",
+   "ans": "C",
+   "exp": "Certo: Sato os anunciou em 1967, e a Dieta os endossou em resolução de 1971. Sato recebeu o Nobel da Paz de 1974, em parte por eles.",
+   "ctx": "Japão prepara exceção aos três princípios não nucleares para aceitar navios com armas nucleares em emergências"
+  },
+  {
+   "id": "f24",
+   "t": "f",
+   "q": "Quais são os três princípios não nucleares do Japão?",
+   "a": "Não possuir, não produzir e não permitir a introdução de armas nucleares no território japonês.",
+   "exp": "Enunciados por Sato em 1967; a revisão da estratégia de segurança de 2026 prevê exceção para escalas de navios em emergências."
+  },
+  {
+   "id": "c25",
+   "t": "c",
+   "s": "Ao fixar compromissos bilaterais de compra de produtos americanos pela China, a trégua comercial EUA–China aplica a lógica da cláusula da nação mais favorecida do GATT.",
+   "ans": "E",
+   "exp": "Errado: a cláusula da nação mais favorecida (art. I do GATT) exige estender a todos os membros da OMC a vantagem dada a um. Metas bilaterais de compra são 'comércio administrado', que discrimina terceiros fornecedores, como o Brasil na soja.",
+   "ctx": "Trump diz que vai prorrogar a trégua comercial com a China, que vence em 10/1, às vésperas de encontrar Xi no G20"
+  },
+  {
+   "id": "f25",
+   "t": "f",
+   "q": "O que é a trégua comercial EUA–China de Busan?",
+   "a": "O acordo de outubro de 2025 entre Trump e Xi que reduziu tarifas e suspendeu restrições chinesas às terras raras em troca de compras agrícolas.",
+   "exp": "Vencia em 10/1/2027; Trump disse em 10/12 que vai prorrogá-la, antes do G20 na Flórida."
+  },
+  {
+   "id": "c26",
+   "t": "c",
+   "s": "Um único mês com temperatura média global 2 °C acima do nível pré-industrial significa que o limite do Acordo de Paris foi formalmente ultrapassado.",
+   "ans": "E",
+   "exp": "Errado: o Acordo de Paris mira manter o aumento médio 'bem abaixo de 2 °C' e buscar 1,5 °C, medidos como médias de longo prazo (cerca de 20 anos), e não por um mês isolado.",
+   "trap": 5,
+   "ctx": "Novembro de 2026 é o primeiro mês registrado com temperatura média global 2 °C acima do nível pré-industrial"
+  },
+  {
+   "id": "f26",
+   "t": "f",
+   "q": "Qual recorde climático o Copernicus anunciou em 10/12/2026?",
+   "a": "Novembro de 2026 foi o primeiro mês com temperatura média global mais de 2 °C acima do nível pré-industrial.",
+   "exp": "As metas de Paris valem para médias de longo prazo; 2026 deve ser o ano mais quente já medido."
+  },
+  {
+   "id": "c27",
+   "t": "c",
+   "s": "Moçambique e Brasil são membros da Comunidade dos Países de Língua Portuguesa (CPLP), criada em 1996.",
+   "ans": "C",
+   "exp": "Certo: a CPLP foi criada em Lisboa, em 1996, e hoje tem nove membros, entre eles Brasil, Portugal, Angola e Moçambique.",
+   "ctx": "Ataques de grupos armados em Cabo Delgado, em Moçambique, deslocam quase 55 mil pessoas em dez dias, diz a ONU"
+  },
+  {
+   "id": "f27",
+   "t": "f",
+   "q": "Qual a origem da crise em Cabo Delgado (Moçambique)?",
+   "a": "Uma insurgência ligada ao Estado Islâmico, ativa desde 2017 na província do gás natural, no norte do país.",
+   "exp": "Entre 28/11 e 7/12/2026, ataques deslocaram quase 55 mil pessoas, segundo a OCHA."
   }
  ],
  "resumo": [
   {
    "k": "capa",
-   "b": "Netanyahu cai, Mercosul racha, TPI resiste, UE fecha com a Índia e a ONU busca novo chefe"
+   "b": "Eisenkot assume, Mercosul racha, trégua EUA–China e o planeta passa de 2 °C"
   },
   {
    "t": "Israel: o fim da era Netanyahu",
-   "b": "Eisenkot diz ter apoio para governar e precisa da confiança do Knesset. Os ultraortodoxos do Judaísmo Unido da Torá trocaram de lado, e a abstenção árabe basta.",
+   "b": "Em 10/12, o Knesset aprovou o governo de Gadi Eisenkot por 58 a 50. O acordo com o Judaísmo Unido da Torá limita as isenções do serviço militar dos ultraortodoxos.",
    "l": [
     "Posse exige maioria simples",
     "61 de 120 é a maioria absoluta",
     "Fim de quase 19 anos de Netanyahu"
-   ]
+   ],
+   "n": "O Brasil só convidará Israel para a posse de Lula depois de ver o novo governo."
   },
   {
    "t": "Mercosul à beira da ruptura",
-   "b": "O Uruguai pediu adesão ao CPTPP, Milei leva ao Senado o acordo com os EUA (votação prevista para 17/12) e Lula diz que o Brasil também pode negociar sozinho.",
+   "b": "Uruguai pede adesão ao CPTPP, Milei leva ao Senado o acordo com os EUA e Lula ameaça negociar sozinho. Milei, sem convite para a posse de Lula, nega o fim do bloco.",
    "l": [
     "Decisão CMC 32/2000: negociação conjunta",
     "Tarifa Externa Comum em risco",
-    "EUA dão NMF a 1.675 itens argentinos"
-   ]
-  },
-  {
-   "t": "Carne, Macron e a OMC",
-   "b": "A Câmara ouviu o Itamaraty sobre as falas de Macron contra a carne do Mercosul; reciprocidade e recurso à OMC estão na mesa.",
-   "l": [
-    "Acordo SPS: rigor exige base científica",
-    "Barreiras não tarifárias",
-    "Lei de Reciprocidade (2025)"
+    "Posse de Lula em 5/1, sem Milei"
    ]
   },
   {
@@ -373,40 +456,49 @@
   },
   {
    "t": "Ucrânia: posições alinhadas",
-   "b": "Ucrânia, EUA e oito europeus fecharam posições para a próxima fase. A OTAN tira do debate as tropas do flanco leste, e o Kremlin só prevê nova rodada depois do Ano Novo.",
+   "b": "Ucrânia, EUA e oito europeus fecharam posições para a próxima fase. Um avião do governo americano foi duas vezes de Londres a Moscou, o que sugere diplomacia de ida e volta.",
    "l": [
     "Garantias de segurança são o nó",
     "Europeus desenham sanções com 'snapback'",
-    "FMI segue financiando Kiev"
+    "Kremlin só prevê rodada após o Ano Novo"
    ]
   },
   {
    "t": "TPI resiste às sanções dos EUA",
    "b": "Os 125 membros criaram um grupo de contato para negociar com Washington, sem aceitar limitar a jurisdição sobre líderes políticos e militares.",
    "l": [
-    "Sanções valem a partir de 7 de abril",
     "EUA não são parte do Estatuto de Roma",
-    "Brasil é Estado parte desde 2002"
+    "Brasil é Estado parte desde 2002",
+    "Putin, com mandado, é convidado à posse"
    ]
   },
   {
    "t": "Quem sucede Guterres?",
-   "b": "O Conselho de Segurança faz em 11/12 a 11ª sondagem informal. Grynspan (Costa Rica) liderou, mas Nusseibeh (Emirados) ganhou apoio; o mandato de Guterres acaba em 31/12.",
+   "b": "A 11ª sondagem do Conselho de Segurança foi adiada, em parte porque o Reino Unido resiste à emiradense Lana Nusseibeh. O mandato de Guterres acaba em 31/12.",
    "l": [
     "Art. 97: AG nomeia por recomendação do CSNU",
     "Veto do P5 vale na recomendação",
-    "Grossi (Argentina) também concorre"
+    "Grynspan e Grossi também concorrem"
    ]
   },
   {
-   "t": "G20 em Miami",
-   "b": "Lula vai à cúpula de 14 e 15/12, sob presidência americana. Xi e Trump devem se reunir com a trégua comercial vencendo em 10 de janeiro.",
+   "t": "G20 na Flórida e a trégua EUA–China",
+   "b": "Lula vai à cúpula de 14 e 15/12. Trump disse que vai prorrogar a trégua com a China, que vence em 10/1, em troca de mais compras de soja.",
    "l": [
-    "Lula pautará guerras e gastos militares",
-    "Superávit chinês perto de US$ 1,2 tri",
-    "Bilateral Lula–Trump sem confirmação"
+    "Trégua de Busan (out./2025)",
+    "Terras raras x compras agrícolas",
+    "Soja americana compete com a brasileira"
+   ]
+  },
+  {
+   "t": "Clima: 2 °C em novembro",
+   "b": "Pela primeira vez, um mês ficou mais de 2 °C acima do nível pré-industrial, e 2026 deve ser o ano mais quente. A última COP terminou sem acordo político.",
+   "l": [
+    "Paris mede médias de longo prazo",
+    "Meta: bem abaixo de 2 °C, buscando 1,5 °C",
+    "Energia nuclear volta: França e Japão"
    ],
-   "n": "Também na semana: a AfD passa a governar a Saxônia-Anhalt, e China e Rússia aprofundam a coordenação de segurança."
+   "n": "Também na semana: AfD governa a Saxônia-Anhalt e ataques em Cabo Delgado deslocam 55 mil."
   },
   {
    "k": "fim",
@@ -415,8 +507,8 @@
     "O TPI não é órgão da ONU; a CIJ é",
     "O secretário-geral é nomeado pela AG, por recomendação do CSNU",
     "Posse em Israel exige maioria simples, não 61 votos",
-    "O Acordo SPS admite padrões mais altos, com base científica",
-    "Membros do Mercosul devem negociar em conjunto (Dec. 32/2000)"
+    "Metas bilaterais de compra violam a lógica da NMF",
+    "Um mês acima de 2 °C não rompe Paris: vale a média longa"
    ]
   }
  ]

@@ -1,0 +1,151 @@
+{
+ "kind": "news",
+ "date": "2026-12-11",
+ "cards": [
+  {
+   "id": "2026-12-11-pj76965148",
+   "pj_guid": "76965148",
+   "podcast": "Petit Journal · BP 1196 · 30 min",
+   "materia": "Política Internacional",
+   "edital": "13.4; 13.10; 13.12",
+   "titulo": "Petit Journal: avião americano em Moscou, reatores na França, Hezbollah contra o governo e Irã em crise",
+   "resumo": "Episódio de 10/12 com Tanguy Baghdadi e Daniel Sousa. Os tópicos abaixo resumem, com minhas palavras, o que foi discutido; as leituras e opiniões são dos apresentadores.",
+   "topicos": [
+    {
+     "t": "O avião do Departamento de Justiça em Moscou",
+     "b": "Um Boeing 757 operado pelo Departamento de Justiça dos EUA voou de Londres a Moscou no domingo (6/12) e voltou à Rússia na terça (8/12), passando também por São Petersburgo. O Kremlin se recusou a explicar a viagem e só disse que não há visita prevista do enviado Steve Witkoff."
+    },
+    {
+     "t": "Diplomacia de ida e volta?",
+     "b": "Como Zelensky estava em Londres nesses dias, os apresentadores levantam a hipótese de uma 'shuttle diplomacy' americana entre Kiev e Moscou. Voos assim costumam servir a missões de alto nível ou trocas de prisioneiros; a ida e volta em dois dias sugere negociação."
+    },
+    {
+     "t": "França anuncia mais oito reatores",
+     "b": "Macron anunciou a construção de oito novos reatores, além dos seis que a estatal EDF já vai erguer: 14 ao longo de décadas, em nome da soberania energética e da reindustrialização com eletricidade de baixo carbono. Os problemas são o custo para um Estado endividado e a água para resfriar as usinas num clima mais quente."
+    },
+    {
+     "t": "Energia nuclear e a eleição de 2027",
+     "b": "Como Macron está no fim do mandato, o plano depende de quem vencer em 2027: a direita do Reunião Nacional apoia a energia nuclear, e a França Insubmissa, de Mélenchon, é contra."
+    },
+    {
+     "t": "Segurança energética num mundo fragmentado",
+     "b": "A crise de Ormuz e os ataques a refinarias na Rússia e no Oriente Médio em 2026 tornaram os derivados de petróleo ainda mais escassos. Para os apresentadores, a busca por autonomia (nuclear, refinarias próprias) deixa o sistema mais caro e menos integrado, e a demanda de data centers e IA só aumenta."
+    },
+    {
+     "t": "Hezbollah desafia o governo libanês",
+     "b": "O Hezbollah exige de volta cerca de 500 kg de explosivos apreendidos pelo Exército em outubro e diz que seriam usados só contra Israel. Seus apoiadores bloquearam acessos a Beirute, inclusive ao aeroporto Rafic Hariri, e pela primeira vez em áreas cristãs; o presidente Joseph Aoun defende o desarmamento do grupo."
+    },
+    {
+     "t": "Trump Media perde com o bitcoin",
+     "b": "A dona da Truth Social apostou cerca de US$ 2,5 bilhões em bitcoin; com a queda da moeda, as ações bateram mínima histórica e investidores pediram o resgate dos títulos conversíveis. Os apresentadores lembram que El Salvador também pôs parte das reservas em bitcoin, um ativo volátil demais para esse papel."
+    },
+    {
+     "t": "Irã decreta feriado de emergência",
+     "b": "Em 9/12, o governo iraniano parou o país para conter um surto de gripe e racionar gás e energia no inverno. A guerra iniciada em fevereiro danificou a infraestrutura energética e dificultou a importação de remédios e vacinas."
+    }
+   ],
+   "porque": "O episódio junta temas que o edital cobra: negociação da guerra na Ucrânia e o papel dos EUA como mediador, a volta da energia nuclear como resposta à insegurança energética (com reflexo no debate brasileiro sobre Angra 3 e diversificação da matriz), o desafio de um ator armado não estatal à soberania do Estado libanês e o custo humano das sanções e da guerra no Irã. Mostra também como choques no petróleo, de Ormuz às refinarias, chegam a países importadores de derivados, como o Brasil.",
+   "ce": {
+    "s": "A França é a grande economia que mais depende da energia nuclear para gerar eletricidade: cerca de dois terços de sua geração elétrica vêm de usinas nucleares.",
+    "ans": "C",
+    "exp": "Certo: a nuclear responde por cerca de 65% a 70% da eletricidade francesa, a maior proporção entre as grandes economias. No Brasil, Angra 1 e 2 geram só cerca de 2% da eletricidade."
+   },
+   "img": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/00abc407024f7578d01ec6636bef5913.jpg",
+   "imgCredit": "Arte: Petit Journal",
+   "url": "https://www.spreaker.com/episode/o-aviao-misterioso-bp-1196--76965148",
+   "fonte": "Petit Journal (podcast) · tópicos escritos a partir do episódio",
+   "curso": false
+  },
+  {
+   "id": "2026-12-11-1",
+   "materia": "Política Internacional",
+   "edital": "2; 4",
+   "titulo": "Lula convida Trump, Xi, Putin e Zelensky para a posse de 5 de janeiro; Milei fica de fora e Israel aguarda",
+   "resumo": "O governo brasileiro já enviou quase todos os convites para a posse do quarto mandato de Lula, em 5 de janeiro de 2027, a primeira na nova data fixada pela Emenda Constitucional 111/2021. Foram convidados Donald Trump, Xi Jinping, Vladimir Putin e Volodymyr Zelensky; o argentino Javier Milei ficou de fora, depois de meses de atritos e de Buenos Aires não ter reconhecido formalmente o resultado da eleição brasileira. Israel ainda não recebeu convite: o Planalto espera a definição do novo governo de Gadi Eisenkot, porque as relações estão rebaixadas, sem embaixadores, desde que Lula comparou a ofensiva em Gaza ao Holocausto, em 2024.",
+   "porque": "A lista de convidados é um gesto de política externa. Chamar ao mesmo tempo EUA, China, Rússia e Ucrânia expressa o universalismo e a equidistância que o Brasil reivindica; excluir Milei rompe a tradição de convidar o vizinho e principal sócio do Mercosul, num momento em que o bloco já está em crise. O convite a Putin é delicado: como Estado parte do Estatuto de Roma, o Brasil teria de cooperar com o mandado de prisão do TPI se ele viesse, e foi por isso que Putin não veio ao G20 do Rio, em 2024.",
+   "fonte": "Diario de Pernambuco",
+   "url": "https://diariodepernambuco.com.br/brasil/2026/12/11731227-lula-convida-trump-putin-e-xi-para-posse-barra-milei-e-espera-mudanca-em-israel.html",
+   "img": "https://www.diariodepernambuco.com.br/_midias/jpg/2026/12/10/600x400/1_trump_e_lula-1009629.jpeg",
+   "imgCredit": "Foto: Diario de Pernambuco (Ricardo Stuckert/PR)",
+   "curso": false,
+   "ce": {
+    "s": "Como o Brasil é parte do Estatuto de Roma, uma eventual vinda de Vladimir Putin à posse obrigaria o país a cooperar com o TPI no cumprimento do mandado de prisão expedido contra ele.",
+    "ans": "C",
+    "exp": "Certo: os Estados partes têm o dever de cooperar com o Tribunal (arts. 86 e 89 do Estatuto), inclusive prendendo e entregando quem tem mandado expedido. O Brasil ratificou o Estatuto em 2002."
+   }
+  },
+  {
+   "id": "2026-12-11-2",
+   "materia": "Política Internacional",
+   "edital": "10.1; 13.10",
+   "titulo": "Japão prepara exceção aos três princípios não nucleares para aceitar navios com armas nucleares em emergências",
+   "resumo": "Segundo a agência Kyodo, o Japão vai incluir na revisão da sua Estratégia de Segurança Nacional, prevista para este mês, uma exceção aos três princípios não nucleares (não possuir, não produzir e não permitir a introdução de armas nucleares). Navios com armas nucleares poderiam fazer escala ou atravessar águas japonesas quando não houver outro modo de proteger a população e o território. O objetivo é manter crível a dissuasão nuclear estendida pelos EUA, num momento em que a premiê Sanae Takaichi defende rever a adesão estrita aos princípios. A mudança preocupa parte do próprio partido governista, que teme dar argumentos à China, e se soma à reação russa ao plano de instalar mísseis hipersônicos em Hokkaido.",
+   "porque": "O único país atacado com armas nucleares relativiza um símbolo da sua identidade pacifista, adotado nos anos 1960, diante da expansão do arsenal chinês e da Coreia do Norte. É um sinal da erosão das normas de não proliferação e da importância do 'guarda-chuva nuclear' nas alianças dos EUA na Ásia. Interessa ao Brasil, que defende o desarmamento: o país é parte do TNP e do Tratado de Tlatelolco e assinou o Tratado de Proibição de Armas Nucleares (TPAN), e a Constituição só admite atividade nuclear para fins pacíficos.",
+   "fonte": "The Defense Post (com Kyodo News)",
+   "url": "https://thedefensepost.com/2026/12/10/japan-nuclear-ships-port-calls/",
+   "img": "https://thedefensepost.com/wp-content/uploads/2026/02/virginia-class-submarine-featured-scaled.jpg",
+   "imgCredit": "Foto: The Defense Post",
+   "curso": false,
+   "ce": {
+    "s": "Os três princípios não nucleares do Japão (não possuir, não produzir e não permitir a introdução de armas nucleares) foram enunciados pelo premiê Eisaku Sato no fim dos anos 1960.",
+    "ans": "C",
+    "exp": "Certo: Sato os anunciou em 1967, e a Dieta os endossou em resolução de 1971. Sato recebeu o Nobel da Paz de 1974, em parte por eles."
+   }
+  },
+  {
+   "id": "2026-12-11-3",
+   "materia": "Política Internacional",
+   "edital": "10.1; 13.8",
+   "titulo": "Trump diz que vai prorrogar a trégua comercial com a China, que vence em 10/1, às vésperas de encontrar Xi no G20",
+   "resumo": "Em 10/12, Donald Trump disse que EUA e China vão estender a trégua comercial que expira em 10 de janeiro e que os chineses 'vão comprar muito mais soja'. A trégua, acertada por Trump e Xi Jinping em Busan, em outubro de 2025, baixou tarifas e suspendeu restrições chinesas à exportação de terras raras em troca de compras agrícolas, e foi prorrogada por dois meses em novembro. Os dois devem se encontrar no G20 que os EUA sediam na Flórida, em 14 e 15/12; a embaixada chinesa disse que os líderes pretendem ir às reuniões que cada um sedia (APEC na China e G20 nos EUA). Analistas lembram que o novo prazo e as garantias sobre terras raras e compras agrícolas ainda não foram divulgados.",
+   "porque": "A rivalidade EUA–China, administrada por tréguas bilaterais, define o ambiente do comércio internacional enquanto a OMC segue paralisada. Para o Brasil, o efeito é direto: a China é o principal destino da soja brasileira, e cada compromisso chinês de comprar soja americana pode deslocar exportações brasileiras. Lula estará no mesmo G20, sob presidência americana.",
+   "fonte": "Gulf News (com AFP)",
+   "url": "https://gulfnews.com/business/economy/trump-signals-extension-of-us-china-trade-truce-1.500779303",
+   "img": "https://media.assettype.com/gulfnews%2F2026-07-15%2Fm1ws02sn%2Fpreview.jpg?w=1200&ar=40%3A21&auto=format%2Ccompress&ogImage=true&mode=crop&enlarge=true&overlay=false&overlay_position=bottom&overlay_width=100",
+   "imgCredit": "Foto: Gulf News",
+   "curso": false,
+   "ce": {
+    "s": "Ao fixar compromissos bilaterais de compra de produtos americanos pela China, a trégua comercial EUA–China aplica a lógica da cláusula da nação mais favorecida do GATT.",
+    "ans": "E",
+    "exp": "Errado: a cláusula da nação mais favorecida (art. I do GATT) exige estender a todos os membros da OMC a vantagem dada a um. Metas bilaterais de compra são 'comércio administrado', que discrimina terceiros fornecedores, como o Brasil na soja."
+   }
+  },
+  {
+   "id": "2026-12-11-4",
+   "materia": "Política Internacional",
+   "edital": "13.4",
+   "titulo": "Novembro de 2026 é o primeiro mês registrado com temperatura média global 2 °C acima do nível pré-industrial",
+   "resumo": "O serviço climático Copernicus, da União Europeia, informou em 10/12 que novembro de 2026 foi o primeiro mês da série com temperatura média global mais de 2 °C acima do período pré-industrial, com 12 dias seguidos nesse patamar entre 19 e 30 de novembro. Há mais de 70% de chance de 2026 igualar ou superar 2024 como o ano mais quente já medido. O recorde veio no mesmo mês em que a conferência anual da ONU sobre o clima terminou sem acordo político. Para o diretor do Copernicus, Carlo Buontempo, o dado é uma 'prévia' do clima futuro, mas não significa por si só que a meta de 1,5 °C do Acordo de Paris foi perdida.",
+   "porque": "As metas de Paris (bem abaixo de 2 °C, com esforços para 1,5 °C) se referem a médias de longo prazo, não a um mês isolado; o dado, porém, mostra que o aquecimento avança mais rápido que os compromissos nacionais (NDCs). Para o Brasil, que presidiu a COP30, em Belém, e é vulnerável a secas na Amazônia e no Sul, o fracasso da última COP e o recorde de calor pressionam a agenda de financiamento climático e de transição energética.",
+   "fonte": "Al Jazeera (com AFP e Reuters)",
+   "url": "https://www.aljazeera.com/news/2026/12/10/global-temperatures-exceed-2-degrees-for-first-time-on-record",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/AP26306811291496-1796896351.jpg?resize=1920%2C1440",
+   "imgCredit": "Foto: Al Jazeera (AP)",
+   "curso": false,
+   "ce": {
+    "s": "Um único mês com temperatura média global 2 °C acima do nível pré-industrial significa que o limite do Acordo de Paris foi formalmente ultrapassado.",
+    "ans": "E",
+    "exp": "Errado: o Acordo de Paris mira manter o aumento médio 'bem abaixo de 2 °C' e buscar 1,5 °C, medidos como médias de longo prazo (cerca de 20 anos), e não por um mês isolado.",
+    "trap": 5
+   }
+  },
+  {
+   "id": "2026-12-11-5",
+   "materia": "Política Internacional",
+   "edital": "13.6; 13.12",
+   "titulo": "Ataques de grupos armados em Cabo Delgado, em Moçambique, deslocam quase 55 mil pessoas em dez dias, diz a ONU",
+   "resumo": "O Escritório da ONU para a Coordenação de Assuntos Humanitários (OCHA) informou que ataques de grupos armados não estatais nos distritos de Balama, Namuno e Montepuez, em Cabo Delgado, entre 28/11 e 7/12, deslocaram ao menos 54.880 pessoas e mataram pelo menos 17. Famílias já fogem para as províncias vizinhas de Niassa e Nampula, e há um surto de cólera em Ancuabe. As áreas atingidas não estavam entre as prioridades dos planos humanitários da ONU para 2026 e 2027, o que obriga a desviar recursos escassos. A insurgência, ligada ao Estado Islâmico, atinge a província do gás natural desde 2017.",
+   "porque": "O caso une terrorismo transnacional, crise humanitária e disputa por recursos (os grandes projetos de gás de Cabo Delgado), com resposta de forças de Ruanda e, até 2024, da missão da SADC. Moçambique é sócio do Brasil na CPLP e um dos principais destinos da cooperação brasileira na África, e a crise testa o financiamento humanitário num momento de cortes de doadores.",
+   "fonte": "The Defense Post (com OCHA/ONU)",
+   "url": "https://thedefensepost.com/2026/12/09/insurgent-attacks-northern-mozambique/",
+   "img": "https://thedefensepost.com/wp-content/uploads/2026/12/insurgent-attacks-displace-mozambique-0.jpg",
+   "imgCredit": "Foto: The Defense Post",
+   "curso": false,
+   "ce": {
+    "s": "Moçambique e Brasil são membros da Comunidade dos Países de Língua Portuguesa (CPLP), criada em 1996.",
+    "ans": "C",
+    "exp": "Certo: a CPLP foi criada em Lisboa, em 1996, e hoje tem nove membros, entre eles Brasil, Portugal, Angola e Moçambique."
+   }
+  }
+ ]
+}

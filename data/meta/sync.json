@@ -43,10 +43,11 @@
   "hm-antecedentes-segunda-guerra",
   "geo-logistica",
   "hm-fascismos-consolidacao",
-  "geo-urbanizacao-brasil"
+  "geo-urbanizacao-brasil",
+  "geo-globalizacao"
  ],
  "kind": "sync",
- "lastRun": "2026-12-10T06:30:00-03:00",
+ "lastRun": "2026-12-11T06:30:00-03:00",
  "processed": {
   "2f60520afdf5455fadd99c10fd26182f": {
    "deck": "hb-america-portuguesa",
@@ -230,7 +231,7 @@
   },
   "40177560e5fa80cc9d8de6fa853df51f": {
    "deck": "geo-fontes-energia-brasil",
-   "edited": "2026-10-29T13:37:26.691Z"
+   "edited": "2026-12-02T15:32:32.148Z"
   },
   "40d77560e5fa8012a885e9133051e834": {
    "deck": "hm-antecedentes-segunda-guerra",
