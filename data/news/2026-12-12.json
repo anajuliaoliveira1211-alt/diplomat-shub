@@ -1,0 +1,142 @@
+{
+ "kind": "news",
+ "date": "2026-12-12",
+ "cards": [
+  {
+   "id": "2026-12-12-pj76986091",
+   "pj_guid": "76986091",
+   "podcast": "Petit Journal · Invest 141 · 14 min",
+   "materia": "Economia",
+   "edital": "Economia; 13.8; 13.9",
+   "titulo": "Petit Journal: dólar volta a subir, juros do Fed, choque de energia e inflação no Brasil",
+   "resumo": "Episódio de 11/12 com Tanguy Baghdadi e Daniel Sousa. Os tópicos abaixo resumem, com minhas palavras, o que foi discutido; as leituras e opiniões são dos apresentadores.",
+   "topicos": [
+    {
+     "t": "O dólar volta a se fortalecer",
+     "b": "No início de 2026, falava-se em enfraquecimento do dólar, com incerteza sobre a economia americana e investidores diversificando aplicações. Nas últimas semanas, a moeda voltou a ganhar força de forma significativa diante das principais moedas."
+    },
+    {
+     "t": "Fed sobe juros, contra a vontade de Trump",
+     "b": "O Federal Reserve voltou a elevar a taxa básica nesta semana. Com a renda fixa americana rendendo mais e de forma previsível, mais capital vai para os EUA, o que aumenta a procura por dólares."
+    },
+    {
+     "t": "Choque de energia poupa mais os EUA",
+     "b": "O choque geopolítico no Oriente Médio encareceu a energia no mundo todo. Como os EUA são exportadores líquidos de energia, sofrem relativamente menos que outras grandes economias, e isso também sustenta o dólar."
+    },
+    {
+     "t": "O dilema de Trump: comércio ou inflação",
+     "b": "Um dólar fraco ajudaria as exportações e a meta de reduzir o déficit comercial; um dólar forte barateia importados e ajuda a conter a inflação. Para os apresentadores, depois da derrota republicana nas eleições de meio de mandato, o governo terá de priorizar a inflação."
+    },
+    {
+     "t": "Efeitos no resto do mundo",
+     "b": "Juros mais altos nos EUA reduzem o espaço para cortes de juros em outros países. A desvalorização das outras moedas pressiona a inflação local, embora possa melhorar a competitividade das exportações."
+    },
+    {
+     "t": "Dólar ainda hegemônico",
+     "b": "O dólar não tem a hegemonia dos anos 1990, porque há mais diversificação monetária e de mercados, mas continua sendo a principal referência do sistema financeiro internacional."
+    },
+    {
+     "t": "Brasil: inflação acima do teto",
+     "b": "A meta brasileira é de 3%, com tolerância de 1,5 ponto, e a inflação está acima de 4,5%. Dólar forte e juros altos nos EUA dificultam a queda da Selic e a atividade; os apresentadores lembram que há também fatores fiscais domésticos."
+    }
+   ],
+   "porque": "O episódio é uma boa revisão de Economia Internacional: a relação entre juros, fluxos de capital e câmbio, o papel do dólar como moeda-chave e o trilema entre competitividade comercial e controle da inflação. Mostra também como decisões do Fed se transmitem a emergentes como o Brasil, limitando a política monetária do Banco Central, e liga o choque de energia no Oriente Médio à economia global.",
+   "ce": {
+    "s": "No regime de metas de inflação brasileiro em vigor, a meta é contínua, de 3%, com intervalo de tolerância de 1,5 ponto percentual para cima ou para baixo.",
+    "ans": "C",
+    "exp": "Certo: desde 2025 a meta é contínua (Decreto 12.079/2024). Considera-se descumprida quando o IPCA acumulado em 12 meses fica fora do intervalo de 1,5% a 4,5% por seis meses seguidos."
+   },
+   "img": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/00abc407024f7578d01ec6636bef5913.jpg",
+   "imgCredit": "Arte: Petit Journal",
+   "url": "https://www.spreaker.com/episode/o-renascimento-do-dolar-invest-141--76986091",
+   "fonte": "Petit Journal (podcast) · tópicos escritos a partir do episódio",
+   "curso": false
+  },
+  {
+   "id": "2026-12-12-1",
+   "materia": "Política Internacional",
+   "edital": "2; 13.10",
+   "titulo": "Itamaraty saúda Eisenkot, novo premiê de Israel, e pede retomada do diálogo e o fim da violência em Gaza e na Cisjordânia",
+   "resumo": "Em 11/12, o Itamaraty divulgou nota cumprimentando Gadi Eisenkot, cujo governo foi aprovado pelo Knesset em 10/12 por 58 votos a 50, encerrando a era Netanyahu. O Brasil diz esperar que o novo governo se engaje de forma construtiva por uma paz justa e duradoura, baseada na solução de dois Estados, e adote medidas concretas para pôr fim à violência em Gaza e na Cisjordânia. A nota também fala numa 'nova etapa' nas relações bilaterais, marcada pela retomada do diálogo.",
+   "porque": "As relações Brasil–Israel estão rebaixadas desde 2024, quando Lula comparou a ofensiva em Gaza ao Holocausto e foi declarado persona non grata; hoje nenhum dos dois países tem embaixador titular, só encarregados de negócios. A troca de governo abre uma janela de reaproximação, mas o Brasil mantém suas posições tradicionais: solução de dois Estados, reconhecimento da Palestina e crítica aos assentamentos. Tema de PEB e de Oriente Médio, e teste do discurso de diálogo com todos os lados.",
+   "fonte": "CNN Brasil",
+   "url": "https://www.cnnbrasil.com.br/politica/brasil-parabeniza-eisenkot-e-pede-retomada-do-dialogo-com-israel/",
+   "img": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/10/2026-10-25T204552Z_1_LOP300925102026RP1_RTRMADP_BASEIMAGE-960X540_ISRAEL-ELECTION-EISENKOT-EVENT.jpg?w=960&h=540&crop=1",
+   "imgCredit": "Foto: CNN Brasil",
+   "curso": false,
+   "ce": {
+    "s": "O Brasil reconhece o Estado da Palestina desde 2010, nas fronteiras de 1967, e defende a solução de dois Estados.",
+    "ans": "C",
+    "exp": "Certo: o reconhecimento foi anunciado em dezembro de 2010, no fim do 2º governo Lula, com base nas fronteiras anteriores à Guerra dos Seis Dias (1967)."
+   }
+  },
+  {
+   "id": "2026-12-12-2",
+   "materia": "Política Internacional",
+   "edital": "13.1; 13.14; 2",
+   "titulo": "Escolha do sucessor de Guterres fica para depois do G20 de Miami; sondagem do Conselho de Segurança vai para 16/12",
+   "resumo": "A 11ª sondagem informal do Conselho de Segurança para o cargo de secretário-geral, prevista para 11/12, foi adiada para 16/12, um dia depois da cúpula do G20 em Miami (14 e 15/12). A ideia é que os líderes dos membros permanentes negociem um nome de consenso à margem da cúpula. EUA e Rússia apoiariam a emiradense Lana Nusseibeh, e o Reino Unido é o único do P5 que ainda a desencoraja; a costarriquenha Rebeca Grynspan lidera em votos, mas enfrenta dois possíveis vetos. O mandato de Guterres termina em 31/12, e Rubio já falou em período interino se não houver acordo.",
+   "porque": "Mostra como a escolha do secretário-geral depende do P5: a Carta (art. 97) prevê nomeação pela Assembleia Geral por recomendação do Conselho, onde vale o veto. Também revela o G20 sob a presidência americana, com agenda enxuta, a África do Sul excluída e a expectativa de uma declaração só da presidência, sem consenso. Lula vai a Miami, e o Brasil, que defende a reforma do Conselho e uma mulher latino-americana no cargo, acompanha a disputa.",
+   "fonte": "PassBlue",
+   "url": "https://passblue.com/2026/12/11/big-powers-take-the-un-secretary-general-race-to-the-g20-summit/",
+   "curso": false,
+   "ce": {
+    "s": "A África do Sul, excluída da cúpula de Miami, é membro fundador do G20 e exerceu a primeira presidência africana do grupo, em 2025.",
+    "ans": "C",
+    "exp": "Certo: a África do Sul está no G20 desde sua criação, em 1999, e presidiu o grupo em 2025, com cúpula em Joanesburgo. Os EUA a deixaram de fora das reuniões de 2026."
+   }
+  },
+  {
+   "id": "2026-12-12-3",
+   "materia": "Economia",
+   "edital": "13.8; 10.1",
+   "titulo": "China completa 25 anos na OMC defendendo o superávit recorde, enquanto UE e EUA endurecem a defesa comercial",
+   "resumo": "Em 11/12, a China completou 25 anos como membro da OMC e defendeu seu superávit comercial recorde, dizendo que quer comprar mais, mas que outros países se recusam a vender. Na adesão, em 2001, Pequim cortou tarifas para cerca de 7% e reescreveu milhares de leis, mas aceitou salvaguardas especiais e o tratamento de economia de não mercado em investigações antidumping. A data chega dias depois de a UE apresentar instrumentos para barrar importações mais depressa em caso de guerra comercial, e às vésperas de um encontro Trump–Xi no G20.",
+   "porque": "A adesão chinesa foi o maior choque da história do sistema multilateral de comércio e está no centro da crise da OMC: subsídios, excesso de capacidade, status de economia de não mercado e paralisia do Órgão de Apelação. EUA e UE passaram a usar instrumentos unilaterais, e a disputa envolve o Brasil, cujo maior parceiro comercial é a China e que pode ganhar ou perder com desvios de comércio, como o da soja.",
+   "fonte": "South China Morning Post",
+   "url": "https://scmp.com/economy/china-economy/article/3377615/we-want-buy-yet-they-refuse-sell-china-defends-trade-surplus-25th-wto-anniversary",
+   "curso": false,
+   "ce": {
+    "s": "Pelo Protocolo de Adesão de 2001, a China podia ser tratada como economia de não mercado em investigações antidumping por 15 anos.",
+    "ans": "C",
+    "exp": "Certo: a seção 15 do Protocolo permitia usar preços de terceiros países até dezembro de 2016. Depois, a China contestou na OMC a manutenção do método por UE e EUA."
+   }
+  },
+  {
+   "id": "2026-12-12-4",
+   "materia": "Política Internacional",
+   "edital": "4; 13.8",
+   "titulo": "Colômbia e Venezuela assinam memorando para reativar gasoduto parado desde 2015 e importar gás venezuelano",
+   "resumo": "Em 11/12, em Caracas, a colombiana Ecopetrol e a venezuelana PDVSA assinaram memorando para estudar a reabilitação do gasoduto Antonio Ricaurte, de 225 km, que liga La Guajira à região do lago de Maracaibo e não opera desde 2015. A Colômbia vive déficit de gás: importações cobriram 37,1% da demanda em setembro. O acordo prevê também serviços colombianos em dez campos de petróleo venezuelanos, mas nenhum gás poderá fluir sem licença do OFAC, o órgão de sanções do Tesouro dos EUA.",
+   "porque": "É integração energética sul-americana em movimento, depois de anos de ruptura entre os dois vizinhos. Mostra como as sanções americanas ainda condicionam a reinserção da Venezuela após a saída de Maduro, e como a segurança energética pesa na política externa. Liga Política Internacional e Geografia (recursos energéticos e infraestrutura) e interessa ao Brasil, que também discute gasodutos regionais, como o gás de Vaca Muerta via Bolívia.",
+   "fonte": "The Rio Times",
+   "url": "https://www.riotimesonline.com/colombia-venezuela-gas-import-memorandum-ecopetrol-pdvsa",
+   "img": "https://www.riotimesonline.com/wp-content/uploads/2026/11/m22r03m-cover.jpg",
+   "imgCredit": "Foto: The Rio Times",
+   "curso": false,
+   "ce": {
+    "s": "Desde a inauguração, em 2007, o gasoduto Antonio Ricaurte sempre levou gás da Venezuela para a Colômbia.",
+    "ans": "E",
+    "exp": "Errado: o gasoduto funcionou no sentido contrário, levando gás colombiano para a Venezuela até 2015. O memorando de 2026 prevê invertê-lo para abastecer a Colômbia."
+   }
+  },
+  {
+   "id": "2026-12-12-5",
+   "materia": "Política Internacional",
+   "edital": "2; 4; 13.8",
+   "titulo": "Governo quer acordo de livre comércio com o Canadá em seis meses, pelo Mercosul ou, se o bloco travar, sozinho",
+   "resumo": "O governo Lula avalia que um acordo de livre comércio com o Canadá pode ser concluído em cerca de seis meses; o vice-presidente Geraldo Alckmin defendeu o entendimento em 10/12. Brasília prefere negociar via Mercosul, mas admite a via bilateral se Argentina, Paraguai e Uruguai não acompanharem. O primeiro-ministro canadense, Mark Carney, disse em 7/12 que o Canadá está aberto a negociar com o Brasil ou com o bloco. As negociações Mercosul–Canadá começaram em 2018 e foram interrompidas na pandemia.",
+   "porque": "A notícia mostra a crise do Mercosul por dentro: depois de criticar Argentina e Uruguai por buscarem acordos próprios, o Brasil agora ameaça fazer o mesmo, o que contraria a Decisão CMC 32/2000 e põe em risco a Tarifa Externa Comum. Também revela a estratégia de diversificar parceiros diante das tarifas de Trump, aproveitando um Canadá que também quer depender menos dos EUA. Tema de PEB, integração regional e comércio.",
+   "fonte": "BM&C News",
+   "url": "https://bmcnews.com.br/internacional/governo-lula-mira-acordo-canada-ate-6-meses-cogita-via-bilateral/",
+   "img": "https://bmcnews.com.br/wp-content/uploads/2026/12/capa-e2b8062699c4d3197631.jpg",
+   "imgCredit": "Foto: BM&C News",
+   "curso": false,
+   "ce": {
+    "s": "A Decisão CMC nº 32/2000 determina que os Estados partes do Mercosul negociem em conjunto acordos com terceiros países que envolvam preferências tarifárias.",
+    "ans": "C",
+    "exp": "Certo: a decisão reafirmou o compromisso de negociar de forma conjunta, coerente com a união aduaneira e a Tarifa Externa Comum. Acordos individuais a enfraqueceriam."
+   }
+  }
+ ]
+}

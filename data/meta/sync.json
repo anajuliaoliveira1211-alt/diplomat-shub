@@ -44,10 +44,11 @@
   "geo-logistica",
   "hm-fascismos-consolidacao",
   "geo-urbanizacao-brasil",
-  "geo-globalizacao"
+  "geo-globalizacao",
+  "geo-conceitos-fundamentais"
  ],
  "kind": "sync",
- "lastRun": "2026-12-11T06:30:00-03:00",
+ "lastRun": "2026-12-12T05:40:00-03:00",
  "processed": {
   "2f60520afdf5455fadd99c10fd26182f": {
    "deck": "hb-america-portuguesa",
@@ -257,6 +258,10 @@
    "deck": "pi-brasil-india-africa-sul",
    "edited": "2026-11-05T17:48:00.655Z"
   },
+  "42277560e5fa80279857c1c163be3696": {
+   "deck": "pi-brasil-africa-oriente-medio",
+   "edited": "2026-12-02T15:04:00.072Z"
+  },
   "42277560e5fa807c9a0ec086bfcd3479": {
    "deck": "pi-brasil-japao-russia",
    "edited": "2026-11-24T20:48:10.713Z"
@@ -264,10 +269,6 @@
   "42a77560e5fa809283cbc0a94a6e89d4": {
    "deck": "geo-logistica",
    "edited": "2026-12-02T16:59:17.824Z"
-  },
-  "42277560e5fa80279857c1c163be3696": {
-   "deck": "pi-brasil-africa-oriente-medio",
-   "edited": "2026-12-02T15:04:00.072Z"
   }
  }
 }

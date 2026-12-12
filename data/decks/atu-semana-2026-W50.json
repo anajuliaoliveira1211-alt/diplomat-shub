@@ -5,7 +5,7 @@
  "edital": "13",
  "week": "2026-W50",
  "notionUrl": "",
- "updatedAt": "2026-12-11",
+ "updatedAt": "2026-12-12",
  "items": [
   {
    "id": "c1",
@@ -419,12 +419,102 @@
    "q": "Qual a origem da crise em Cabo Delgado (Moçambique)?",
    "a": "Uma insurgência ligada ao Estado Islâmico, ativa desde 2017 na província do gás natural, no norte do país.",
    "exp": "Entre 28/11 e 7/12/2026, ataques deslocaram quase 55 mil pessoas, segundo a OCHA."
+  },
+  {
+   "id": "c28",
+   "t": "c",
+   "s": "No regime de metas de inflação brasileiro em vigor, a meta é contínua, de 3%, com intervalo de tolerância de 1,5 ponto percentual para cima ou para baixo.",
+   "ans": "C",
+   "exp": "Certo: desde 2025 a meta é contínua (Decreto 12.079/2024). Considera-se descumprida quando o IPCA acumulado em 12 meses fica fora do intervalo de 1,5% a 4,5% por seis meses seguidos.",
+   "ctx": "Petit Journal: dólar volta a subir, juros do Fed, choque de energia e inflação no Brasil"
+  },
+  {
+   "id": "f28",
+   "t": "f",
+   "q": "Qual é a situação diplomática entre Brasil e Israel em dezembro de 2026?",
+   "a": "Relações rebaixadas: sem embaixadores titulares desde 2024–2025, embaixadas chefiadas por encarregados de negócios.",
+   "exp": "Em 11/12, o Itamaraty saudou o novo premiê, Gadi Eisenkot, e pediu a retomada do diálogo."
+  },
+  {
+   "id": "c29",
+   "t": "c",
+   "s": "O Brasil reconhece o Estado da Palestina desde 2010, nas fronteiras de 1967, e defende a solução de dois Estados.",
+   "ans": "C",
+   "exp": "Certo: o reconhecimento foi anunciado em dezembro de 2010, no fim do 2º governo Lula, com base nas fronteiras anteriores à Guerra dos Seis Dias (1967).",
+   "ctx": "Itamaraty saúda Eisenkot, novo premiê de Israel, e pede retomada do diálogo e o fim da violência em Gaza e na Cisjordânia"
+  },
+  {
+   "id": "f29",
+   "t": "f",
+   "q": "Quem pagou o preço do dólar forte, segundo o Petit Invest 141, e por quê?",
+   "a": "Os emergentes, como o Brasil: o real se desvaloriza, a inflação sobe e sobra menos espaço para cortar juros.",
+   "exp": "O Fed subiu juros, e o choque de energia afetou menos os EUA, que são exportadores líquidos."
+  },
+  {
+   "id": "c30",
+   "t": "c",
+   "s": "A África do Sul, excluída da cúpula de Miami, é membro fundador do G20 e exerceu a primeira presidência africana do grupo, em 2025.",
+   "ans": "C",
+   "exp": "Certo: a África do Sul está no G20 desde sua criação, em 1999, e presidiu o grupo em 2025, com cúpula em Joanesburgo. Os EUA a deixaram de fora das reuniões de 2026.",
+   "ctx": "Escolha do sucessor de Guterres fica para depois do G20 de Miami; sondagem do Conselho de Segurança vai para 16/12"
+  },
+  {
+   "id": "f30",
+   "t": "f",
+   "q": "Para quando foi adiada a 11ª sondagem para secretário-geral da ONU?",
+   "a": "Para 16/12, depois da cúpula do G20 em Miami (14 e 15/12).",
+   "exp": "O P5 tenta um nome de consenso; o mandato de Guterres acaba em 31/12."
+  },
+  {
+   "id": "c31",
+   "t": "c",
+   "s": "Pelo Protocolo de Adesão de 2001, a China podia ser tratada como economia de não mercado em investigações antidumping por 15 anos.",
+   "ans": "C",
+   "exp": "Certo: a seção 15 do Protocolo permitia usar preços de terceiros países até dezembro de 2016. Depois, a China contestou na OMC a manutenção do método por UE e EUA.",
+   "ctx": "China completa 25 anos na OMC defendendo o superávit recorde, enquanto UE e EUA endurecem a defesa comercial"
+  },
+  {
+   "id": "f31",
+   "t": "f",
+   "q": "Em que data a China entrou na OMC e o que aceitou em troca?",
+   "a": "Em 11/12/2001. Cortou tarifas para cerca de 7% e aceitou salvaguardas especiais e o status de economia de não mercado em antidumping por 15 anos.",
+   "exp": "Nos 25 anos da adesão, Pequim defendeu seu superávit recorde."
+  },
+  {
+   "id": "c32",
+   "t": "c",
+   "s": "Desde a inauguração, em 2007, o gasoduto Antonio Ricaurte sempre levou gás da Venezuela para a Colômbia.",
+   "ans": "E",
+   "exp": "Errado: o gasoduto funcionou no sentido contrário, levando gás colombiano para a Venezuela até 2015. O memorando de 2026 prevê invertê-lo para abastecer a Colômbia.",
+   "ctx": "Colômbia e Venezuela assinam memorando para reativar gasoduto parado desde 2015 e importar gás venezuelano"
+  },
+  {
+   "id": "f32",
+   "t": "f",
+   "q": "O que prevê o memorando Ecopetrol–PDVSA de 11/12/2026?",
+   "a": "Estudar a reabilitação do gasoduto Antonio Ricaurte (La Guajira–Maracaibo), parado desde 2015, para levar gás venezuelano à Colômbia.",
+   "exp": "Depende de licença do OFAC, o órgão de sanções do Tesouro dos EUA."
+  },
+  {
+   "id": "c33",
+   "t": "c",
+   "s": "A Decisão CMC nº 32/2000 determina que os Estados partes do Mercosul negociem em conjunto acordos com terceiros países que envolvam preferências tarifárias.",
+   "ans": "C",
+   "exp": "Certo: a decisão reafirmou o compromisso de negociar de forma conjunta, coerente com a união aduaneira e a Tarifa Externa Comum. Acordos individuais a enfraqueceriam.",
+   "ctx": "Governo quer acordo de livre comércio com o Canadá em seis meses, pelo Mercosul ou, se o bloco travar, sozinho"
+  },
+  {
+   "id": "f33",
+   "t": "f",
+   "q": "Por que um acordo bilateral Brasil–Canadá é sensível no Mercosul?",
+   "a": "Porque a Decisão CMC 32/2000 exige negociação conjunta com terceiros, e acordos individuais minam a Tarifa Externa Comum.",
+   "exp": "O governo quer o acordo em seis meses, pelo bloco ou sozinho."
   }
  ],
  "resumo": [
   {
    "k": "capa",
-   "b": "Eisenkot assume, Mercosul racha, trégua EUA–China e o planeta passa de 2 °C"
+   "b": "Eisenkot assume, Mercosul racha, G20 em Miami, China 25 anos na OMC e o planeta a 2 °C"
   },
   {
    "t": "Israel: o fim da era Netanyahu",
@@ -434,24 +524,24 @@
     "61 de 120 é a maioria absoluta",
     "Fim de quase 19 anos de Netanyahu"
    ],
-   "n": "O Brasil só convidará Israel para a posse de Lula depois de ver o novo governo."
+   "n": "Em 11/12, o Itamaraty saudou Eisenkot e pediu a retomada do diálogo; não há embaixadores desde 2024."
   },
   {
    "t": "Mercosul à beira da ruptura",
-   "b": "Uruguai pede adesão ao CPTPP, Milei leva ao Senado o acordo com os EUA e Lula ameaça negociar sozinho. Milei, sem convite para a posse de Lula, nega o fim do bloco.",
+   "b": "Uruguai pede adesão ao CPTPP, Milei leva ao Senado o acordo com os EUA e Lula ameaça negociar sozinho, a começar pelo Canadá, que o governo quer fechar em seis meses.",
    "l": [
     "Decisão CMC 32/2000: negociação conjunta",
     "Tarifa Externa Comum em risco",
-    "Posse de Lula em 5/1, sem Milei"
+    "Carney aceita negociar com Brasil ou bloco"
    ]
   },
   {
-   "t": "UE e Índia: acordo pronto",
-   "b": "Em 9/12, o Conselho da UE autorizou a assinatura e a aplicação provisória do acordo de livre comércio com a Índia; Modi assina em Bruxelas em 16/12.",
+   "t": "Comércio: UE, Índia e China",
+   "b": "A UE autorizou assinar o acordo com a Índia (16/12) e criou instrumentos para barrar importações em guerra comercial. A China fez 25 anos na OMC defendendo o superávit recorde.",
    "l": [
-    "Mais de 90% das tarifas cortadas ou zeradas",
-    "Comércio de cerca de € 180 bi por ano",
-    "Parlamento Europeu dá o consentimento depois"
+    "UE–Índia: mais de 90% das tarifas cortadas",
+    "China na OMC desde 11/12/2001",
+    "Não mercado em antidumping por 15 anos"
    ]
   },
   {
@@ -474,20 +564,20 @@
   },
   {
    "t": "Quem sucede Guterres?",
-   "b": "A 11ª sondagem do Conselho de Segurança foi adiada, em parte porque o Reino Unido resiste à emiradense Lana Nusseibeh. O mandato de Guterres acaba em 31/12.",
+   "b": "A 11ª sondagem do Conselho de Segurança ficou para 16/12, depois do G20: o P5 tenta um consenso. EUA e Rússia apoiam Lana Nusseibeh; o Reino Unido resiste.",
    "l": [
     "Art. 97: AG nomeia por recomendação do CSNU",
     "Veto do P5 vale na recomendação",
-    "Grynspan e Grossi também concorrem"
+    "Mandato de Guterres acaba em 31/12"
    ]
   },
   {
-   "t": "G20 na Flórida e a trégua EUA–China",
-   "b": "Lula vai à cúpula de 14 e 15/12. Trump disse que vai prorrogar a trégua com a China, que vence em 10/1, em troca de mais compras de soja.",
+   "t": "G20 na Flórida, dólar forte",
+   "b": "Lula vai à cúpula de 14 e 15/12, sem a África do Sul. Trump promete prorrogar a trégua com a China. O Fed subiu juros e o dólar volta a se fortalecer, pressionando emergentes.",
    "l": [
     "Trégua de Busan (out./2025)",
-    "Terras raras x compras agrícolas",
-    "Soja americana compete com a brasileira"
+    "Declaração só da presidência, sem consenso",
+    "Juros altos nos EUA limitam a Selic"
    ]
   },
   {
@@ -498,7 +588,7 @@
     "Meta: bem abaixo de 2 °C, buscando 1,5 °C",
     "Energia nuclear volta: França e Japão"
    ],
-   "n": "Também na semana: AfD governa a Saxônia-Anhalt e ataques em Cabo Delgado deslocam 55 mil."
+   "n": "Também na semana: Colômbia e Venezuela querem reativar gasoduto e ataques em Cabo Delgado deslocam 55 mil."
   },
   {
    "k": "fim",
