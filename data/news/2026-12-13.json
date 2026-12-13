@@ -1,0 +1,78 @@
+{
+ "kind": "news",
+ "date": "2026-12-13",
+ "cards": [
+  {
+   "id": "2026-12-13-1",
+   "materia": "Política Internacional",
+   "edital": "13.4; 13.10; 6",
+   "titulo": "Canadá e Índia concluem acordo de livre comércio que corta tarifas de mais de 95% do comércio e selam a reaproximação",
+   "resumo": "Em 12/12, em Ottawa, o premiê Mark Carney e Narendra Modi anunciaram o fim das negociações de um acordo abrangente de livre comércio (CEPA) que reduz ou elimina tarifas sobre mais de 95% do comércio bilateral; potássio e máquinas agrícolas canadenses passam a entrar na Índia sem tarifa. Os dois países também assinaram arranjos de defesa, de segurança da informação e uma força-tarefa conjunta de segurança. A assinatura formal fica para 2027. O acordo vem dois anos depois de os dois países expulsarem diplomatas por causa do assassinato de um ativista sikh no Canadá, em 2023, que Ottawa atribuiu a agentes indianos.",
+   "porque": "Os dois líderes apresentaram o acordo como forma de diversificar parceiros diante das tarifas de Trump, a mesma lógica que leva a UE a assinar com a Índia em 16/12 e o Brasil a buscar o Canadá. Para o Brasil, há efeito direto: o Canadá passa a disputar com o potássio e o agro brasileiros o mercado indiano, e o governo quer fechar seu próprio acordo com Ottawa, pelo Mercosul ou sozinho. Liga comércio internacional, regionalismo e a fragmentação da ordem multilateral da OMC.",
+   "fonte": "CBC News",
+   "url": "https://www.cbc.ca/news/politics/carney-canada-india-modi-bilateral-meeting-diplomatic-ties-9.7459282",
+   "img": "https://i.cbc.ca/ais/d626245f-c0b1-4c62-9ebf-937d9cfb86e0,1797116119463/full/max/0/default.jpg?im=Crop%2Crect%3D%280%2C719%2C8390%2C4719%29%3BResize%3D620",
+   "imgCredit": "Foto: CBC News",
+   "curso": false,
+   "ce": {
+    "s": "O acordo Canadá–Índia anunciado em dezembro de 2026 já entrou em vigor, eliminando de imediato as tarifas sobre todo o comércio bilateral.",
+    "ans": "E",
+    "exp": "Foram concluídas as negociações; a assinatura formal está prevista para 2027, e o corte atinge mais de 95% do comércio, não todo."
+   }
+  },
+  {
+   "id": "2026-12-13-2",
+   "materia": "Política Internacional",
+   "edital": "1.5; 13.2; 13.14",
+   "titulo": "Lula embarca para o G20 de Miami disposto a barrar a troca da África do Sul pela Polônia e sem esperar declaração de consenso",
+   "resumo": "Lula viaja neste domingo (13/12) para a cúpula do G20 em Doral, na Flórida (14 e 15/12), presidida pelos EUA. O Brasil vai contestar a exclusão da África do Sul, único país africano com cadeira própria no grupo, e a tentativa americana de incluir a Polônia: o Itamaraty diz não ter objeção à Polônia em si, mas avalia que a mudança altera o equilíbrio do G20. Lula deve defender multilateralismo, reforma das instituições e transição energética, em contraste com os eixos da presidência americana (desregulamentação, abundância energética e tecnologia). A diplomacia brasileira considera improvável uma declaração de consenso, e o mais provável é um texto só da presidência (chair's statement).",
+   "porque": "Mostra a política externa brasileira defendendo a representação do Sul Global e a regra de consenso num foro que o Brasil presidiu em 2024. O G20 não tem tratado constitutivo nem regras formais de adesão: a composição de 1999 é mantida por consenso, e a UA virou membro em 2023 justamente por iniciativa coletiva. A disputa revela a erosão da governança econômica global sob Trump e testa a relação Brasil–EUA, sem bilateral marcada com Trump, mas com encontro previsto com Xi.",
+   "fonte": "CNN Brasil",
+   "url": "https://www.cnnbrasil.com.br/politica/lula-vai-contrapor-eua-no-g20-e-brasil-nao-espera-declaracao-de-consenso/",
+   "img": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/Reuters_Direct_Media/BrazilOnlineReportDomesticNews/tagreuters.com2025binary_LYNXMPELBA125-BASEIMAGE.jpg?w=800&h=533&crop=1",
+   "imgCredit": "Foto: CNN Brasil",
+   "curso": false,
+   "ce": {
+    "s": "A União Africana passou a integrar o G20 como membro permanente em 2023, mas a África do Sul continua sendo o único país africano com assento individual no grupo.",
+    "ans": "C",
+    "exp": "A UA entrou na cúpula de Nova Délhi (2023); a África do Sul é o único Estado africano membro individual."
+   }
+  },
+  {
+   "id": "2026-12-13-3",
+   "materia": "Política Internacional",
+   "edital": "13.6; 13.13; 5",
+   "titulo": "Embaixadores da UE fecham o 22º pacote de sanções contra a Rússia: mais bancos, frota-sombra, cripto e sanções renovadas por 36 meses",
+   "resumo": "Em 11/12, os embaixadores dos 27 chegaram a acordo sobre o 22º pacote de sanções contra a Rússia, depois que a Bulgária retirou objeções ligadas ao esporte; os chanceleres devem adotá-lo formalmente em 14/12. O pacote mira o complexo militar-industrial, mais navios da 'frota-sombra' que transporta petróleo russo, transações com criptoativos usadas para driblar sanções e cerca de 60 bancos, além de restringir vistos a militares que lutaram na Ucrânia (medida suavizada por pressão francesa) e vetar atletas que representem a Rússia. A grande novidade é renovar todas as sanções econômicas por 36 meses, em vez da renovação semestral que exigia unanimidade a cada vez.",
+   "porque": "Sanções unilaterais da UE (decididas por unanimidade no Conselho, na PESC) são instrumento central de pressão sobre Moscou enquanto as negociações de paz avançam. Renovar por três anos protege o regime contra vetos de governos simpáticos à Rússia, como a Hungria. O Brasil não adere a sanções sem respaldo do Conselho de Segurança da ONU, posição tradicional da PEB, mas sente os efeitos no comércio de fertilizantes, diesel e no mercado de petróleo.",
+   "fonte": "The Kyiv Independent",
+   "url": "https://kyivindependent.com/eu-ambassadors-agree-on-22nd-package-of-russia-sanctions/",
+   "img": "https://assets.kyivindependent.com/content/images/2026/09/GettyImages-1512920640_20260922-144329.jpeg",
+   "imgCredit": "Foto: The Kyiv Independent",
+   "curso": false,
+   "ce": {
+    "s": "O Brasil tradicionalmente só aplica sanções internacionais aprovadas pelo Conselho de Segurança da ONU, não aderindo a regimes unilaterais como o da UE contra a Rússia.",
+    "ans": "C",
+    "exp": "A PEB internaliza sanções do CSNU (art. 41 da Carta) e não se associa a sanções unilaterais."
+   }
+  },
+  {
+   "id": "2026-12-13-4",
+   "materia": "Política Internacional",
+   "edital": "13.1; 13.6; 13.9",
+   "titulo": "Conselho de Segurança prorroga por só dois meses as sanções ao Sudão; EUA dizem que o órgão faz 'vista grossa' à guerra",
+   "resumo": "Em 11/12, o Conselho de Segurança aprovou por unanimidade (15 votos) uma resolução redigida pelos EUA que renova até 12/2/2027 o regime de sanções criado pela Resolução 1591 (2005), com embargo de armas focado em Darfur, proibição de viagens e congelamento de bens. É mais uma prorrogação técnica e curta: desde setembro, os EUA tentam ampliar o embargo a todo o território sudanês, o que Rússia e China rejeitam. O embaixador americano disse que o regime está 'desatualizado e é burlado com frequência'; o governo sudanês, que preferia a renovação sem ampliação, aprovou o resultado.",
+   "porque": "A guerra entre as Forças Armadas sudanesas e as Forças de Apoio Rápido (RSF), desde abril de 2023, é a maior crise humanitária do mundo, e o impasse mostra os limites do Conselho quando o P5 diverge. Sanções do art. 41 da Carta obrigam todos os membros, inclusive o Brasil, que as incorpora por decreto. O tema liga segurança coletiva, direitos humanos e a disputa por influência no Chifre da África e no mar Vermelho, onde atuam Emirados, Egito e Rússia.",
+   "fonte": "Anadolu Agency",
+   "url": "https://aa.com.tr/en/world/un-security-council-extends-sudan-sanctions-regime-for-2-months/4156122",
+   "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/11/thumbs_b_c_b9fcf3d3a34fd7eeb6bf8c092239eed3.jpg",
+   "imgCredit": "Foto: Anadolu Agency",
+   "curso": false,
+   "ce": {
+    "s": "Em dezembro de 2026, o Conselho de Segurança ampliou o embargo de armas a todo o território do Sudão, superando a resistência de Rússia e China.",
+    "ans": "E",
+    "exp": "Houve só uma prorrogação técnica de dois meses do regime da Res. 1591, focado em Darfur; a ampliação segue travada."
+   }
+  }
+ ]
+}

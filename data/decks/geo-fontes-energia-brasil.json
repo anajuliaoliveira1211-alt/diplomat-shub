@@ -4,7 +4,7 @@
  "assunto": "Fontes de energia no Brasil",
  "edital": "3.3",
  "notionUrl": "https://app.notion.com/p/40177560e5fa80cc9d8de6fa853df51f",
- "updatedAt": "2026-11-02",
+ "updatedAt": "2026-12-13",
  "items": [
   {
    "id": "f1",
@@ -360,6 +360,70 @@
    "ans": "E",
    "exp": "Não exige refinarias na região; depende da oferta de matéria-prima, sobretudo a soja.",
    "trap": 1
+  },
+  {
+   "id": "c16",
+   "t": "c",
+   "s": "A China e a União Europeia adotaram políticas de geração de energia e de desenvolvimento de tecnologias limpas como estratégias para o cumprimento do acordo de Paris (2015), e a competição entre países na geração de energia limpa poderá ser um dos elementos de reordenamento do território, da produção e da competitividade entre países no mundo globalizado.",
+   "ans": "C",
+   "exp": "Gabarito definitivo: Certo. China e UE lideram investimentos em renováveis (solar, eólica, baterias), e a transição energética virou eixo de competição industrial e de reorganização produtiva.",
+   "ano": "2017",
+   "prova": "1ª fase (caderno 1) · Q27 item 2",
+   "ctx": "Texto sobre a busca por energia menos poluente após a Eco 92 e Quioto (China e Japão misturando etanol à gasolina)."
+  },
+  {
+   "id": "c17",
+   "t": "c",
+   "s": "No Brasil, o setor sucroalcooleiro, além da produção de açúcar e álcool, tem intensificado a geração de energia a partir da queima da biomassa da cana, o que representa uma alternativa ao tradicional modelo de energia hidrelétrica.",
+   "ans": "C",
+   "exp": "Gabarito definitivo: Certo. A cogeração com bagaço de cana gera eletricidade sobretudo na entressafra das chuvas (maio–novembro), complementando as hidrelétricas.",
+   "ano": "2017",
+   "prova": "1ª fase (caderno 1) · Q27 item 3",
+   "ctx": "Texto sobre a busca por energia menos poluente após a Eco 92 e Quioto (China e Japão misturando etanol à gasolina)."
+  },
+  {
+   "id": "c18",
+   "t": "c",
+   "s": "Um dos pontos de discordância que justifica a saída do Reino Unido do bloco europeu é a visão dicotômica no que se refere às políticas de geração de energia: o Reino Unido defende o uso intensivo do carvão mineral, considerado altamente poluente, porém abundante e barato, enquanto a União Europeia defende fontes alternativas como solar, eólica e biocombustíveis.",
+   "ans": "E",
+   "exp": "Gabarito definitivo: Errado. O Brexit não teve a energia como motivo (pesaram soberania, imigração e regulação), e o Reino Unido vinha abandonando o carvão: fechou sua última usina a carvão em 2024.",
+   "trap": 5,
+   "ano": "2017",
+   "prova": "1ª fase (caderno 1) · Q27 item 4",
+   "ctx": "Texto sobre a busca por energia menos poluente após a Eco 92 e Quioto (China e Japão misturando etanol à gasolina)."
+  },
+  {
+   "id": "c19",
+   "t": "c",
+   "s": "A contribuição brasileira às metas do Acordo de Paris contempla o aumento da participação de energias renováveis em sua matriz energética, mas não inclui compromissos no âmbito florestal, seja de redução do desmatamento, seja de reflorestamento.",
+   "ans": "E",
+   "exp": "Gabarito definitivo: Errado. A NDC brasileira de 2015 previa 45% de renováveis na matriz até 2030, mas também desmatamento ilegal zero na Amazônia e restauração de 12 milhões de hectares de florestas.",
+   "trap": 4,
+   "ano": "2017",
+   "prova": "1ª fase (caderno 1) · Q16 item 2",
+   "ctx": "Acordo de Paris (2015) e as metas de redução de emissões."
+  },
+  {
+   "id": "c20",
+   "t": "c",
+   "s": "Em sua busca por crescente autonomia, o Brasil privilegiou a articulação multilateral no trato com países desenvolvidos e a construção de relações bilaterais estratégicas, como é a da Argentina, país com o qual assinou o Tratado de Itaipu nos anos 70 do século passado.",
+   "ans": "E",
+   "exp": "Gabarito definitivo: Errado. O Tratado de Itaipu (1973) foi assinado com o Paraguai. Com a Argentina, o Brasil assinou em 1979 o Acordo Tripartite (Itaipu-Corpus), que compatibilizou as usinas no rio Paraná.",
+   "trap": 3,
+   "ano": "2015",
+   "prova": "Q20 item 3",
+   "ctx": "Políticas externas brasileira e argentina e relações entre os dois países."
+  },
+  {
+   "id": "c21",
+   "t": "c",
+   "s": "Os investimentos em infraestrutura no território brasileiro, incluindo energia elétrica e transportes, mediante privatizações, concessões de serviços públicos a empresas privadas e parcerias público-privadas, estão se tornando, gradativamente, um problema para o governo federal em razão do desinteresse de grandes empresas nesse tipo de negócio.",
+   "ans": "E",
+   "exp": "Gabarito definitivo: Errado. Leilões de energia e de concessões atraíram grandes grupos nacionais e estrangeiros; o modelo de concessões e PPPs é um instrumento central de expansão da infraestrutura.",
+   "trap": 5,
+   "ano": "2015",
+   "prova": "Q29 item 1",
+   "ctx": "O Brasil, potência agropecuária, enfrenta desafios logísticos, de infraestrutura e legais."
   }
  ],
  "resumo": [
