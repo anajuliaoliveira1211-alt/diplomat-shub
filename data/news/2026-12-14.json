@@ -1,0 +1,78 @@
+{
+ "kind": "news",
+ "date": "2026-12-14",
+ "cards": [
+  {
+   "id": "2026-12-14-1",
+   "materia": "Política Internacional",
+   "edital": "13.2; 13.8; 13.10; 6",
+   "titulo": "Na véspera do G20 de Miami, Brasil é o único país a travar o trecho de energia e condiciona a assinatura a pontos de comércio",
+   "resumo": "Às vésperas da cúpula do G20 em Doral, na Flórida (14 e 15/12), o Brasil era o único membro a rejeitar o capítulo de segurança energética da declaração final, porque o texto proposto pela presidência americana, centrado na 'abundância energética' e na expansão dos fósseis, não menciona mudança do clima, descarbonização nem energia limpa. Com apoio da China e de outros BRICS, o Brasil também condiciona a assinatura a quatro pontos comerciais: tratar da reforma da OMC, não enfraquecer a cláusula de nação mais favorecida, não aceitar barreiras unilaterais e não usar o trabalho forçado como pretexto para barreiras fora dos critérios da OIT e da OMC. Em minerais críticos, Brasília, Pequim e Buenos Aires defendem a soberania dos países produtores. Se não houver consenso até 15/12, a tendência é os EUA publicarem só uma declaração da presidência (chair's statement).",
+   "porque": "Atores: Brasil, EUA (presidência do G20 em 2026), China e BRICS. O Itamaraty teme que o texto de Miami vire referência para as próximas presidências e diluir a agenda de transição energética que o Brasil levou ao G20 do Rio (2024) e à COP30. Liga PEB, governança econômica global (G20, OMC, NMF do art. I do GATT), meio ambiente e minerais críticos, em que o Brasil é grande produtor.",
+   "fonte": "ClimaInfo, com informações do Metrópoles",
+   "url": "https://climainfo.org.br/2026/12/13/g20-brasil-lidera-oposicao-a-propostas-dos-eua-sobre-energia-e-comercio/",
+   "img": "https://climainfo.org.br/wp-content/uploads/2026/12/lula-g20-2026.webp",
+   "imgCredit": "Foto: ClimaInfo",
+   "curso": false,
+   "ce": {
+    "s": "As declarações de cúpula do G20 são adotadas por consenso, de modo que a objeção de um único membro pode levar a presidência a divulgar apenas uma declaração em seu próprio nome.",
+    "ans": "C",
+    "exp": "Certo. O G20 é um fórum informal, sem tratado constitutivo nem votação: a declaração de líderes exige consenso. Sem ele, a presidência pode emitir um chair's statement, que só a compromete, como os EUA devem fazer em Miami."
+   }
+  },
+  {
+   "id": "2026-12-14-2",
+   "materia": "Política Internacional",
+   "edital": "13.8; 13.10; 13.4",
+   "titulo": "Em Miami, Xi diz a Costa e von der Leyen que a UE é parceira e promete 'equilíbrio dinâmico' no comércio, mas pede que o bloco não se 'diversifique para longe da China'",
+   "resumo": "Em 13/12, à margem do G20 de Miami, Xi Jinping recebeu o presidente do Conselho Europeu, António Costa, e a presidente da Comissão, Ursula von der Leyen, no primeiro encontro presencial desde a cúpula UE–China de julho de 2025 em Pequim. Xi disse que a China vê a UE como parceira, apoia sua 'autonomia estratégica' e quer um 'equilíbrio dinâmico' no comércio, mas avisou que a estratégia europeia de 'de-risking' não deve sacrificar a cooperação nem 'diversificar para longe da China'. A reunião veio dias depois de Bruxelas lançar um pacote para reduzir a dependência da China, com tarifas, cotas e preços mínimos sobre produtos estratégicos, e com o déficit comercial europeu com a China acima de US$ 1 bilhão por dia. Os europeus também pediram que Pequim apoie um caminho crível para a paz na Ucrânia.",
+   "porque": "Mostra a reconfiguração do triângulo EUA–UE–China: a UE endurece a defesa comercial contra a China ao mesmo tempo em que enfrenta tarifas de Trump, e Pequim tenta afastar Bruxelas de Washington. Cai em ordem internacional e grandes potências, comércio e OMC, e afeta o Brasil, que depende da China como 1º parceiro e implementa o acordo Mercosul–UE.",
+   "fonte": "Xinhua; Conselho da UE (read-out conjunto); Euronews",
+   "url": "https://english.news.cn/20261214/533d9b22ecb94703a92fa2d1af8d8d0b/c.html",
+   "img": "https://images.euronews.com/articles/stories/09/93/04/27/1200x675_cmsv2_43b66e29-89d9-5adc-956d-a4a876f91add-9930427.jpg",
+   "imgCredit": "Foto: Euronews",
+   "curso": false,
+   "ce": {
+    "s": "António Costa e Ursula von der Leyen, que se reuniram com Xi Jinping em Miami, presidem, respectivamente, o Conselho Europeu e a Comissão Europeia.",
+    "ans": "C",
+    "exp": "Certo. Costa (ex-premiê português) preside o Conselho Europeu desde dezembro de 2024; von der Leyen preside a Comissão desde 2019. Cuidado para não confundir o Conselho Europeu (chefes de Estado e de governo) com o Conselho da UE (ministros) nem com o Conselho da Europa (Estrasburgo, fora da UE)."
+   }
+  },
+  {
+   "id": "2026-12-14-3",
+   "materia": "Política Internacional",
+   "edital": "13.6; 13.13; 4",
+   "titulo": "UE adia o levantamento das sanções a Delcy Rodríguez após pressão do PP espanhol; regime de 69 sancionados vence em 10/1",
+   "resumo": "A Alta Representante da UE, Kaja Kallas, adiou a votação, prevista para a reunião de chanceleres em Bruxelas, que retiraria a presidente interina da Venezuela, Delcy Rodríguez, da lista de sanções do bloco. O pedido veio do governo cessante de Pedro Sánchez, pressionado pelo Partido Popular, que venceu as eleições espanholas de novembro e exige a libertação de todos os presos políticos antes de qualquer alívio. Kallas defende o levantamento ('não é habitual sancionarmos chefes de Estado'), mas disse respeitar o adiamento porque a decisão exige unanimidade. As sanções a 69 pessoas do regime vencem em 10/1, e o bloco terá de decidir até lá sobre Delcy e sobre a renovação das demais 68.",
+   "porque": "Mostra como a UE calibra sanções para acompanhar a transição venezuelana após a captura de Maduro, e como a política doméstica de um Estado-membro pesa numa decisão que exige unanimidade na PESC. O Brasil, vizinho e interlocutor de Caracas, convidou Delcy para a posse de Lula em 5/1 e acompanha a normalização da Venezuela, inclusive na energia.",
+   "fonte": "Executive Digest",
+   "url": "https://executivedigest.sapo.pt/venezuela-ue-adia-levantamento-de-sancoes-a-delcy-rodriguez-apos-pressao-do-pp-espanhol",
+   "img": "https://executivedigest.b-cdn.net/wp-content/uploads/2026/01/40fd7a31742eb0da5d35d42565755d82-1536x1024.jpg",
+   "imgCredit": "Foto: Executive Digest",
+   "curso": false,
+   "ce": {
+    "s": "As sanções da União Europeia no âmbito da Política Externa e de Segurança Comum são adotadas pelo Conselho da UE por maioria qualificada, o que permite superar a objeção de um Estado-membro isolado.",
+    "ans": "E",
+    "exp": "Errado. Decisões de sanções da PESC exigem unanimidade no Conselho da UE; por isso a objeção espanhola bastou para adiar a retirada de Delcy Rodríguez da lista."
+   }
+  },
+  {
+   "id": "2026-12-14-4",
+   "materia": "Economia",
+   "edital": "13.8; 4; Geografia (energia)",
+   "titulo": "Venezuela anuncia produção de 1,3 milhão de barris por dia, a maior desde março de 2019, e mira 2 milhões em 2030",
+   "resumo": "Em 13/12, a presidente interina Delcy Rodríguez anunciou que a PDVSA chegou a 1.303.000 barris de petróleo por dia, nível que, segundo o governo, não se via desde março de 2019, dois meses depois de os EUA sancionarem a PDVSA. O número cumpre a meta anunciada em novembro de fechar o ano em 1,3 milhão; a meta oficial é chegar a 2 milhões em 2030 e perto de 3 milhões em 2036. O dado é do governo e não foi verificado de forma independente. A recuperação vem com novos acordos regionais, como o memorando com a Colômbia para reativar o gasoduto binacional e o da PDVSA com a Ecopetrol para reavaliar dez campos.",
+   "porque": "A Venezuela tem as maiores reservas provadas de petróleo do mundo, e sua volta ao mercado depende do alívio de sanções dos EUA e da UE durante a transição pós-Maduro. Liga geopolítica do petróleo, sanções e integração energética sul-americana; para o Brasil, mexe com a oferta regional de energia, com Roraima (abastecida por energia venezuelana até 2019) e com o espaço de empresas brasileiras na reconstrução.",
+   "fonte": "Notícias al Día (Venezuela), com dados do governo venezuelano",
+   "url": "https://noticialdia.com/principal/pdvsa-alcanza-1-303-000-barriles-diarios-la-cifra-mas-alta-desde-2019/",
+   "img": "https://camnd-ma.com/wp-content/firewall/uploads/2026/12/PLANTILLA-WORDPRESS-100.webp",
+   "imgCredit": "Foto: Notícias al Día",
+   "curso": false,
+   "ce": {
+    "s": "A Venezuela, membro fundador da OPEP, detém as maiores reservas provadas de petróleo do mundo, concentradas sobretudo na Faixa do Orinoco.",
+    "ans": "C",
+    "exp": "Certo. A Venezuela foi uma das cinco fundadoras da OPEP (Bagdá, 1960) e tem cerca de 300 bilhões de barris de reservas provadas, a maior parte de petróleo extrapesado na Faixa do Orinoco, à frente da Arábia Saudita."
+   }
+  }
+ ]
+}

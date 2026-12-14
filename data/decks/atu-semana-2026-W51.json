@@ -1,0 +1,164 @@
+{
+ "kind": "deck",
+ "materia": "Atualidades",
+ "assunto": "Semana de 14 a 20/dez",
+ "edital": "13",
+ "week": "2026-W51",
+ "notionUrl": "",
+ "updatedAt": "2026-12-14",
+ "items": [
+  {
+   "id": "c1",
+   "t": "c",
+   "s": "As declarações de cúpula do G20 são adotadas por consenso, de modo que a objeção de um único membro pode levar a presidência a divulgar apenas uma declaração em seu próprio nome.",
+   "ans": "C",
+   "exp": "Certo. O G20 é um fórum informal, sem tratado constitutivo nem votação: a declaração de líderes exige consenso. Sem ele, a presidência pode emitir um chair's statement, que só a compromete, como os EUA devem fazer em Miami.",
+   "ctx": "Na véspera do G20 de Miami, Brasil é o único país a travar o trecho de energia e condiciona a assinatura a pontos de comércio"
+  },
+  {
+   "id": "f1",
+   "t": "f",
+   "q": "Por que o Brasil travou o capítulo de energia da declaração do G20 de Miami?",
+   "a": "Porque o texto da presidência americana, centrado na 'abundância energética' e nos fósseis, não citava mudança do clima, descarbonização nem energia limpa.",
+   "exp": "O Brasil defende que segurança energética depende de diversificação e transição. Também condicionou a assinatura à reforma da OMC, à cláusula NMF e à rejeição de barreiras unilaterais, com apoio da China e de outros BRICS."
+  },
+  {
+   "id": "c2",
+   "t": "c",
+   "s": "António Costa e Ursula von der Leyen, que se reuniram com Xi Jinping em Miami, presidem, respectivamente, o Conselho Europeu e a Comissão Europeia.",
+   "ans": "C",
+   "exp": "Certo. Costa (ex-premiê português) preside o Conselho Europeu desde dezembro de 2024; von der Leyen preside a Comissão desde 2019. Cuidado para não confundir o Conselho Europeu (chefes de Estado e de governo) com o Conselho da UE (ministros) nem com o Conselho da Europa (Estrasburgo, fora da UE).",
+   "ctx": "Em Miami, Xi diz a Costa e von der Leyen que a UE é parceira e promete 'equilíbrio dinâmico' no comércio, mas pede que o bloco não se 'diversifique para longe da China'"
+  },
+  {
+   "id": "f2",
+   "t": "f",
+   "q": "O que Xi Jinping pediu à UE no encontro de 13/12 em Miami com Costa e von der Leyen?",
+   "a": "Que o 'de-risking' europeu não sacrifique a cooperação nem leve a UE a se 'diversificar para longe da China'; em troca, prometeu buscar um 'equilíbrio dinâmico' no comércio.",
+   "exp": "Contexto: a UE lançou pacote com tarifas, cotas e preços mínimos sobre produtos estratégicos, e seu déficit com a China passa de US$ 1 bilhão por dia. Foi o primeiro encontro presencial desde a cúpula de julho de 2025."
+  },
+  {
+   "id": "c3",
+   "t": "c",
+   "s": "As sanções da União Europeia no âmbito da Política Externa e de Segurança Comum são adotadas pelo Conselho da UE por maioria qualificada, o que permite superar a objeção de um Estado-membro isolado.",
+   "ans": "E",
+   "exp": "Errado. Decisões de sanções da PESC exigem unanimidade no Conselho da UE; por isso a objeção espanhola bastou para adiar a retirada de Delcy Rodríguez da lista.",
+   "ctx": "UE adia o levantamento das sanções a Delcy Rodríguez após pressão do PP espanhol; regime de 69 sancionados vence em 10/1",
+   "trap": 6
+  },
+  {
+   "id": "f3",
+   "t": "f",
+   "q": "Por que a Espanha conseguiu adiar sozinha o levantamento das sanções da UE a Delcy Rodríguez?",
+   "a": "Porque sanções da PESC exigem unanimidade no Conselho da UE.",
+   "exp": "O PP, vencedor das eleições espanholas de novembro, condiciona o alívio à libertação dos presos políticos. As sanções a 69 venezuelanos vencem em 10/1/2027."
+  },
+  {
+   "id": "c4",
+   "t": "c",
+   "s": "A Venezuela, membro fundador da OPEP, detém as maiores reservas provadas de petróleo do mundo, concentradas sobretudo na Faixa do Orinoco.",
+   "ans": "C",
+   "exp": "Certo. A Venezuela foi uma das cinco fundadoras da OPEP (Bagdá, 1960) e tem cerca de 300 bilhões de barris de reservas provadas, a maior parte de petróleo extrapesado na Faixa do Orinoco, à frente da Arábia Saudita.",
+   "ctx": "Venezuela anuncia produção de 1,3 milhão de barris por dia, a maior desde março de 2019, e mira 2 milhões em 2030"
+  },
+  {
+   "id": "f4",
+   "t": "f",
+   "q": "Qual produção de petróleo a Venezuela anunciou em 13/12/2026 e qual é a meta para 2030?",
+   "a": "1,303 milhão de barris por dia (maior nível desde março de 2019, segundo o governo); meta de 2 milhões em 2030.",
+   "exp": "Dado oficial, sem verificação independente. A Venezuela tem as maiores reservas provadas do mundo, na Faixa do Orinoco."
+  }
+ ],
+ "resumo": [
+  {
+   "k": "capa",
+   "b": "G20 de Miami: Brasil trava a energia, Xi corteja a UE, Delcy e o petróleo venezuelano"
+  },
+  {
+   "t": "G20 em Miami (14–15/12)",
+   "b": "Cúpula presidida pelos EUA no Trump National Doral. Agenda americana: desregulamentação, 'abundância energética' e tecnologia. África do Sul não foi convidada.",
+   "l": [
+    "Lula: bilateral com Xi e trilateral com Canadá e México",
+    "Putin não vai; Rússia manda Lavrov",
+    "Sem consenso, sai só chair's statement"
+   ],
+   "n": "Declaração de líderes do G20 exige consenso."
+  },
+  {
+   "t": "Brasil sozinho na energia",
+   "b": "Único país a rejeitar o capítulo de segurança energética: o texto não cita clima, descarbonização nem energia limpa. Brasília defende diversificação e transição.",
+   "l": [
+    "Medo de o texto virar precedente no G20",
+    "Herança do G20 do Rio (2024) e da COP30",
+    "Minerais críticos: soberania do produtor"
+   ]
+  },
+  {
+   "t": "As 4 condições comerciais",
+   "b": "Com apoio da China e de outros BRICS, o Brasil condiciona a assinatura a pontos de comércio multilateral.",
+   "l": [
+    "Tratar da reforma da OMC",
+    "Não enfraquecer a cláusula NMF (art. I do GATT)",
+    "Não aceitar barreiras unilaterais",
+    "Trabalho forçado só pelos critérios OIT/OMC"
+   ]
+  },
+  {
+   "t": "Xi recebe Costa e von der Leyen",
+   "b": "Em 13/12, à margem do G20, primeiro encontro presencial desde julho de 2025. Xi vê a UE como parceira e apoia sua 'autonomia estratégica'.",
+   "l": [
+    "Promete 'equilíbrio dinâmico' no comércio",
+    "'De-risking' não pode cortar a China",
+    "UE pede apoio à paz na Ucrânia"
+   ],
+   "n": "Déficit da UE com a China passa de US$ 1 bi por dia."
+  },
+  {
+   "t": "UE endurece com a China",
+   "b": "Dias antes, Bruxelas lançou pacote para reduzir a dependência chinesa, com tarifas, cotas e preços mínimos sobre produtos estratégicos.",
+   "l": [
+    "Pequim diz que as medidas ferem o comércio",
+    "Trégua EUA–China vence em 10/1",
+    "Terras raras são a moeda de troca"
+   ]
+  },
+  {
+   "t": "Sanções a Delcy adiadas",
+   "b": "Kallas adiou a votação que tiraria Delcy Rodríguez da lista de sanções da UE, a pedido da Espanha, pressionada pelo PP.",
+   "l": [
+    "PESC: sanções exigem unanimidade",
+    "69 sancionados; regime vence em 10/1",
+    "Kallas: 'não é habitual sancionar chefes de Estado'"
+   ]
+  },
+  {
+   "t": "Petróleo venezuelano volta",
+   "b": "Governo anuncia 1,303 milhão de barris/dia em 13/12, maior nível desde março de 2019. Meta: 2 milhões em 2030 e quase 3 milhões em 2036.",
+   "l": [
+    "Dado oficial, sem verificação independente",
+    "Maiores reservas provadas do mundo (Orinoco)",
+    "Acordos com Colômbia: gasoduto e Ecopetrol"
+   ]
+  },
+  {
+   "t": "O fio da semana",
+   "b": "Os EUA usam a presidência do G20 para impor sua agenda; Brasil, China e BRICS defendem regras multilaterais; a UE se equilibra entre Washington e Pequim.",
+   "l": [
+    "Multilateralismo x unilateralismo comercial",
+    "Transição energética x abundância fóssil",
+    "Sanções como instrumento de transição"
+   ]
+  },
+  {
+   "k": "fim",
+   "t": "Pegadinhas que caem",
+   "l": [
+    "G20 não vota: declaração exige consenso",
+    "Conselho Europeu (Costa) ≠ Conselho da UE ≠ Conselho da Europa",
+    "Sanções da PESC: unanimidade, não maioria qualificada",
+    "Venezuela: fundadora da OPEP e maiores reservas provadas",
+    "NMF é o art. I do GATT; tratamento nacional é o art. III"
+   ]
+  }
+ ]
+}
