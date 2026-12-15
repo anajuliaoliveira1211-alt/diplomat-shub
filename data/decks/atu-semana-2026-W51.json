@@ -5,7 +5,7 @@
  "edital": "13",
  "week": "2026-W51",
  "notionUrl": "",
- "updatedAt": "2026-12-14",
+ "updatedAt": "2026-12-15",
  "items": [
   {
    "id": "c1",
@@ -67,97 +67,192 @@
    "q": "Qual produção de petróleo a Venezuela anunciou em 13/12/2026 e qual é a meta para 2030?",
    "a": "1,303 milhão de barris por dia (maior nível desde março de 2019, segundo o governo); meta de 2 milhões em 2030.",
    "exp": "Dado oficial, sem verificação independente. A Venezuela tem as maiores reservas provadas do mundo, na Faixa do Orinoco."
+  },
+  {
+   "id": "c5",
+   "t": "c",
+   "s": "O G20 foi criado em 1999 como foro de ministros de finanças e presidentes de bancos centrais e passou a reunir chefes de Estado e de governo a partir de 2008, em resposta à crise financeira global.",
+   "ans": "C",
+   "exp": "Certo. Criado após as crises asiática e russa (1997–1998), o G20 financeiro ganhou cúpulas de líderes em novembro de 2008, em Washington, depois da quebra do Lehman Brothers.",
+   "ctx": "Petit Journal: primeiro dia do G20 de Miami, Lula contra tarifaços, queda do premiê belga e eleição francesa"
+  },
+  {
+   "id": "f5",
+   "t": "f",
+   "q": "Que desfeitas diplomáticas marcaram a lista de convidados do G20 de Miami (14–15/12/2026)?",
+   "a": "A África do Sul, membro fundador, não foi convidada, assim como Zelensky e os chefes do FMI e do Banco Mundial. Putin discursou por vídeo. Lula criticou o G20 'desequilibrado' sem a África do Sul."
+  },
+  {
+   "id": "c6",
+   "t": "c",
+   "s": "Em Israel, o primeiro-ministro precisa obter a confiança da maioria do Knesset, parlamento unicameral de 120 cadeiras.",
+   "ans": "C",
+   "exp": "Certo. Israel é uma democracia parlamentarista: o governo só toma posse após um voto de confiança no Knesset, que tem 120 deputados eleitos por representação proporcional em lista nacional.",
+   "ctx": "Petit Journal: Vance e o 'fim do globalismo', protestos contra Eisenkot, a conta da guerra na Rússia e explosão na Sérvia"
+  },
+  {
+   "id": "f6",
+   "t": "f",
+   "q": "O que J.D. Vance declarou em 12/12/2026 e qual a diferença entre globalismo e globalização?",
+   "a": "Que 'a era do globalismo acabou'. Globalismo é a crítica ao poder de instituições multilaterais e corporações globais; o que Vance defende de fato é reverter a globalização econômica, com reshoring e tarifas."
+  },
+  {
+   "id": "c7",
+   "t": "c",
+   "s": "Pelas regras da OMC, um acordo bilateral que reduza tarifas entre dois membros só é compatível com a cláusula da nação mais favorecida se cobrir o essencial do comércio entre as partes, como prevê o artigo XXIV do GATT.",
+   "ans": "C",
+   "exp": "Certo. O artigo XXIV do GATT admite zonas de livre comércio e uniões aduaneiras como exceção à nação mais favorecida, desde que eliminem tarifas sobre 'substancialmente todo o comércio'. Reduções parciais e seletivas entre dois países, em tese, violariam o artigo I.",
+   "ctx": "No G20, EUA assinam acordos comerciais com Índia, Vietnã, Indonésia e Argentina; Brasil não está na lista"
+  },
+  {
+   "id": "f7",
+   "t": "f",
+   "q": "Que acordos os EUA assinaram com Índia e Argentina no G20 de Miami?",
+   "a": "Com a Índia, um acordo para reduzir barreiras e levar o comércio a US$ 500 bilhões até 2030. Com a Argentina, um 'acordo de prosperidade tecnológica' sobre minerais críticos, lítio, cobre, petróleo e energia nuclear."
+  },
+  {
+   "id": "c8",
+   "t": "c",
+   "s": "A Assembleia Geral da ONU, em 2022, aprovou resolução que condenava a anexação de regiões ucranianas pela Rússia, e o Brasil votou a favor do texto.",
+   "ans": "C",
+   "exp": "Certo. A resolução ES-11/4 (outubro de 2022), sobre a anexação de Donetsk, Luhansk, Zaporíjia e Kherson, teve 143 votos a favor, entre eles o do Brasil, que, porém, critica sanções unilaterais e o isolamento da Rússia.",
+   "ctx": "Rússia anuncia terceira trégua de fim de ano na Ucrânia, de 24 a 26/12, a pedido de Trump, mas cessar-fogo total segue distante"
+  },
+  {
+   "id": "f8",
+   "t": "f",
+   "q": "Quais são as três tréguas de fim de ano acertadas entre Rússia e Ucrânia em dezembro de 2026?",
+   "a": "24 a 26/12 (Natal ocidental, anunciada em 14/12), 31/12 a 2/1 (Ano Novo) e 6 a 8/1 (Natal ortodoxo), todas a pedido de Trump e condicionadas à reciprocidade ucraniana."
+  },
+  {
+   "id": "c9",
+   "t": "c",
+   "s": "O Conselho de Cooperação do Golfo, criado em 1981, reúne Arábia Saudita, Kuwait, Emirados Árabes Unidos, Catar, Bahrein e Omã, mas não inclui o Iraque nem o Irã.",
+   "ans": "C",
+   "exp": "Certo. O CCG foi fundado em Abu Dhabi, em 1981, em parte como reação à Revolução Iraniana e à guerra Irã–Iraque. Tem seis monarquias árabes do Golfo como membros.",
+   "ctx": "Irã ataca com drones base usada pelos EUA no Kuwait; governo kuwaitiano fala em 'escalada perigosa' e Golfo condena"
+  },
+  {
+   "id": "f9",
+   "t": "f",
+   "q": "Que base o Irã atacou no Kuwait em 14/12/2026 e como o Kuwait reagiu?",
+   "a": "A base aérea Ali Al-Salem, usada pelos EUA. O Kuwait falou em violação flagrante da soberania e 'escalada perigosa'; o CCG, a Arábia Saudita, os Emirados e a Jordânia condenaram."
+  },
+  {
+   "id": "c10",
+   "t": "c",
+   "s": "Medidas sanitárias e fitossanitárias que restrinjam o comércio são disciplinadas, no âmbito da OMC, por acordo específico que exige que elas se baseiem em evidências científicas ou em padrões internacionais.",
+   "ans": "C",
+   "exp": "Certo. O Acordo SPS (Rodada Uruguai, 1994) permite que os países protejam a saúde humana, animal e vegetal, mas exige base científica ou harmonização com padrões como os do Codex Alimentarius e da OMSA, para evitar protecionismo disfarçado.",
+   "ctx": "China habilita mais sete frigoríficos brasileiros de carne bovina, aves e suína; maior destino do agro brasileiro compra 31% das vendas do setor"
+  },
+  {
+   "id": "f10",
+   "t": "f",
+   "q": "Quantos frigoríficos brasileiros a China habilitou em dezembro de 2026 e qual o peso chinês no agro?",
+   "a": "Sete (três de bovinos, três de aves e um de suínos), somando 11 na rodada. A China comprou 31,2% das exportações do agro brasileiro de janeiro a novembro de 2026 (US$ 51,4 bilhões)."
+  },
+  {
+   "id": "c11",
+   "t": "c",
+   "s": "A Convenção sobre os Direitos da Criança, adotada pela ONU em 1989, é o tratado de direitos humanos mais ratificado do mundo, e os Estados Unidos são o único membro da ONU que não a ratificou.",
+   "ans": "C",
+   "exp": "Certo. Todos os membros da ONU, exceto os EUA (que a assinaram em 1995), ratificaram a Convenção. O Brasil a promulgou em 1990 (Decreto 99.710), no mesmo ano do Estatuto da Criança e do Adolescente.",
+   "ctx": "Unicef: América Latina e Caribe têm taxa de homicídios de crianças e jovens três vezes maior que a média mundial; Brasil teve 2.079 mortes em 2025"
+  },
+  {
+   "id": "f11",
+   "t": "f",
+   "q": "O que diz o 'Alerta Infantil' do Unicef de 15/12/2026 sobre a América Latina?",
+   "a": "Que a taxa de homicídios de crianças e jovens na região é mais de três vezes a média mundial. O Brasil teve 2.079 mortes em 2025, e o Equador viu esses homicídios crescerem mais de seis vezes entre 2021 e 2025."
   }
  ],
  "resumo": [
   {
    "k": "capa",
-   "b": "G20 de Miami: Brasil trava a energia, Xi corteja a UE, Delcy e o petróleo venezuelano"
+   "b": "G20 de Miami sob Trump, tréguas na Ucrânia, Irã contra o Kuwait e o agro na China"
   },
   {
    "t": "G20 em Miami (14–15/12)",
-   "b": "Cúpula presidida pelos EUA no Trump National Doral. Agenda americana: desregulamentação, 'abundância energética' e tecnologia. África do Sul não foi convidada.",
+   "b": "Cúpula no Trump National Doral, com agenda americana de tarifas, desregulamentação e IA. África do Sul, Zelensky e chefes do FMI e do Banco Mundial ficaram de fora; Putin falou por vídeo.",
    "l": [
-    "Lula: bilateral com Xi e trilateral com Canadá e México",
-    "Putin não vai; Rússia manda Lavrov",
-    "Sem consenso, sai só chair's statement"
+    "Sem consenso, sai só declaração da presidência",
+    "Brasil travou o trecho de energia",
+    "Encontro Trump–Xi é o centro político"
    ],
    "n": "Declaração de líderes do G20 exige consenso."
   },
   {
-   "t": "Brasil sozinho na energia",
-   "b": "Único país a rejeitar o capítulo de segurança energética: o texto não cita clima, descarbonização nem energia limpa. Brasília defende diversificação e transição.",
+   "t": "O recado de Lula",
+   "b": "Sem citar Trump, Lula disse que nada contraria mais o G20 do que guerras e tarifaços, defendeu a cláusula da nação mais favorecida e alertou para uma bolha da IA.",
    "l": [
-    "Medo de o texto virar precedente no G20",
-    "Herança do G20 do Rio (2024) e da COP30",
-    "Minerais críticos: soberania do produtor"
+    "Defesa do multilateralismo e da OMC",
+    "Crítica à exclusão da África do Sul",
+    "Bilateral com Xi; trilateral com Canadá e México"
    ]
   },
   {
-   "t": "As 4 condições comerciais",
-   "b": "Com apoio da China e de outros BRICS, o Brasil condiciona a assinatura a pontos de comércio multilateral.",
+   "t": "Acordos bilaterais dos EUA",
+   "b": "À margem do G20, Trump assinou acordos com Índia (meta de US$ 500 bi em 2030), Vietnã (tarifa zero para a maioria dos bens americanos), Indonésia e Argentina (minerais críticos).",
    "l": [
-    "Tratar da reforma da OMC",
-    "Não enfraquecer a cláusula NMF (art. I do GATT)",
-    "Não aceitar barreiras unilaterais",
-    "Trabalho forçado só pelos critérios OIT/OMC"
-   ]
-  },
-  {
-   "t": "Xi recebe Costa e von der Leyen",
-   "b": "Em 13/12, à margem do G20, primeiro encontro presencial desde julho de 2025. Xi vê a UE como parceira e apoia sua 'autonomia estratégica'.",
-   "l": [
-    "Promete 'equilíbrio dinâmico' no comércio",
-    "'De-risking' não pode cortar a China",
-    "UE pede apoio à paz na Ucrânia"
+    "Lógica: alívio tarifário por concessões",
+    "Fora da lógica multilateral da OMC",
+    "Argentina se aproxima dos EUA fora do Mercosul"
    ],
-   "n": "Déficit da UE com a China passa de US$ 1 bi por dia."
+   "n": "GATT art. XXIV: só vale se cobrir 'substancialmente todo o comércio'."
   },
   {
-   "t": "UE endurece com a China",
-   "b": "Dias antes, Bruxelas lançou pacote para reduzir a dependência chinesa, com tarifas, cotas e preços mínimos sobre produtos estratégicos.",
+   "t": "Xi corteja a UE",
+   "b": "Em Miami, Xi disse a Costa e von der Leyen que a UE é parceira e prometeu 'equilíbrio dinâmico' no comércio, enquanto Bruxelas endurece a defesa comercial contra o superávit chinês.",
    "l": [
-    "Pequim diz que as medidas ferem o comércio",
-    "Trégua EUA–China vence em 10/1",
-    "Terras raras são a moeda de troca"
+    "Superávit chinês recorde",
+    "UE entre EUA e China"
    ]
   },
   {
-   "t": "Sanções a Delcy adiadas",
-   "b": "Kallas adiou a votação que tiraria Delcy Rodríguez da lista de sanções da UE, a pedido da Espanha, pressionada pelo PP.",
+   "t": "Ucrânia: tréguas, não paz",
+   "b": "A pedido de Trump, a Rússia aceitou pausas de 24 a 26/12, de 31/12 a 2/1 e de 6 a 8/1, sob reciprocidade. Um cessar-fogo amplo segue travado pelas exigências territoriais russas.",
    "l": [
-    "PESC: sanções exigem unanimidade",
-    "69 sancionados; regime vence em 10/1",
-    "Kallas: 'não é habitual sancionar chefes de Estado'"
+    "Mediação dos EUA tem alcance limitado",
+    "Brasil defende saída negociada",
+    "Guerra pesa sobre a economia russa"
    ]
   },
   {
-   "t": "Petróleo venezuelano volta",
-   "b": "Governo anuncia 1,303 milhão de barris/dia em 13/12, maior nível desde março de 2019. Meta: 2 milhões em 2030 e quase 3 milhões em 2036.",
+   "t": "Irã ataca base no Kuwait",
+   "b": "Drones e mísseis da Guarda Revolucionária miraram a base Ali Al-Salem, usada pelos EUA. O Kuwait fala em 'escalada perigosa'; o CCG e os vizinhos condenaram.",
    "l": [
-    "Dado oficial, sem verificação independente",
-    "Maiores reservas provadas do mundo (Orinoco)",
-    "Acordos com Colômbia: gasoduto e Ecopetrol"
+    "Guerra iniciada em fevereiro se espalha pelo Golfo",
+    "Ormuz como alavanca iraniana",
+    "Petróleo e fertilizantes afetam o Brasil"
    ]
   },
   {
-   "t": "O fio da semana",
-   "b": "Os EUA usam a presidência do G20 para impor sua agenda; Brasil, China e BRICS defendem regras multilaterais; a UE se equilibra entre Washington e Pequim.",
+   "t": "Venezuela: sanções e petróleo",
+   "b": "A UE adiou o levantamento das sanções a Delcy Rodríguez após pressão do PP espanhol. Caracas anunciou 1,3 milhão de barris/dia, o maior nível desde 2019, e mira 2 milhões em 2030.",
    "l": [
-    "Multilateralismo x unilateralismo comercial",
-    "Transição energética x abundância fóssil",
-    "Sanções como instrumento de transição"
+    "Regime europeu tem 69 sancionados",
+    "Maiores reservas provadas do mundo"
+   ]
+  },
+  {
+   "t": "Brasil–China e o Unicef",
+   "b": "A China habilitou mais sete frigoríficos brasileiros; o país compra 31% do agro nacional. O Unicef apontou homicídios de crianças três vezes acima da média mundial na América Latina.",
+   "l": [
+    "Diplomacia sanitária: Acordo SPS da OMC",
+    "Brasil: 2.079 crianças e jovens mortos em 2025",
+    "Crime organizado como ameaça regional"
    ]
   },
   {
    "k": "fim",
    "t": "Pegadinhas que caem",
    "l": [
-    "G20 não vota: declaração exige consenso",
-    "Conselho Europeu (Costa) ≠ Conselho da UE ≠ Conselho da Europa",
-    "Sanções da PESC: unanimidade, não maioria qualificada",
-    "Venezuela: fundadora da OPEP e maiores reservas provadas",
-    "NMF é o art. I do GATT; tratamento nacional é o art. III"
+    "G20: cúpulas de líderes só desde 2008; foro criado em 1999",
+    "África do Sul é membro do G20, não convidada",
+    "Acordo bilateral parcial não se encaixa no art. XXIV do GATT",
+    "CCG tem seis monarquias; não inclui Iraque nem Irã",
+    "Só os EUA não ratificaram a Convenção sobre os Direitos da Criança"
    ]
   }
  ]

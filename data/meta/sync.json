@@ -47,10 +47,11 @@
   "geo-globalizacao",
   "geo-conceitos-fundamentais",
   "geo-fontes-energia-brasil",
-  "geo-urbanizacao-metropoles"
+  "geo-urbanizacao-metropoles",
+  "geo-urbanizacao-mundial"
  ],
  "kind": "sync",
- "lastRun": "2026-12-14T05:40:00-03:00",
+ "lastRun": "2026-12-15T05:40:00-03:00",
  "processed": {
   "2f60520afdf5455fadd99c10fd26182f": {
    "deck": "hb-america-portuguesa",
