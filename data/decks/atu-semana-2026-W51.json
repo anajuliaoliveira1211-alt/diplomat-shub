@@ -5,7 +5,7 @@
  "edital": "13",
  "week": "2026-W51",
  "notionUrl": "",
- "updatedAt": "2026-12-15",
+ "updatedAt": "2026-12-16",
  "items": [
   {
    "id": "c1",
@@ -165,62 +165,152 @@
    "t": "f",
    "q": "O que diz o 'Alerta Infantil' do Unicef de 15/12/2026 sobre a América Latina?",
    "a": "Que a taxa de homicídios de crianças e jovens na região é mais de três vezes a média mundial. O Brasil teve 2.079 mortes em 2025, e o Equador viu esses homicídios crescerem mais de seis vezes entre 2021 e 2025."
+  },
+  {
+   "id": "c12",
+   "t": "c",
+   "s": "O Mercosul, como união aduaneira, prevê que seus membros negociem acordos comerciais com terceiros países de forma conjunta, conforme a Decisão CMC nº 32/2000.",
+   "ans": "C",
+   "exp": "Certo. A Decisão 32/2000 reafirmou o compromisso de negociar em conjunto acordos de natureza comercial com terceiros países ou blocos que concedam preferências tarifárias. É essa regra que está em jogo quando Brasil, Argentina ou Uruguai acenam com acordos individuais.",
+   "ctx": "Petit Journal: Lula entre Canadá, México e China, acordos de Trump, Colômbia rompe com Cuba e Nicarágua"
+  },
+  {
+   "id": "f12",
+   "t": "f",
+   "q": "O que discutiram Lula, Carney e Sheinbaum no G20 de Miami?",
+   "a": "Uma estrutura trilateral de cooperação (comércio, minerais críticos, transição climática, segurança alimentar, direitos humanos) e uma cúpula própria em 2027; o Brasil acena com acordos com Canadá e México fora do Mercosul.",
+   "exp": ""
+  },
+  {
+   "id": "c13",
+   "t": "c",
+   "s": "A 'Declaração de Doral' foi adotada por consenso de todos os membros do G20, inclusive o Brasil, embora o Itamaraty tenha criticado a ausência do tema climático.",
+   "ans": "E",
+   "exp": "Errado. O Brasil não assinou o texto e declarou que não o reconhece como declaração de líderes do G20, justamente porque o foro funciona por consenso e o documento suprimiu clima, transição energética e desenvolvimento sustentável.",
+   "ctx": "Brasil não assina a 'Declaração de Doral' e diz que o texto divulgado pela Casa Branca não é a declaração de líderes do G20"
+  },
+  {
+   "id": "f13",
+   "t": "f",
+   "q": "Por que o Brasil não assinou a 'Declaração de Doral'?",
+   "a": "O texto suprimiu clima, transição energética e desenvolvimento sustentável, tentava legitimar as tarifas dos EUA e veio de um G20 que excluiu a África do Sul. O Itamaraty não o reconhece como declaração de líderes.",
+   "exp": ""
+  },
+  {
+   "id": "c14",
+   "t": "c",
+   "s": "A proteção e a repatriação de prisioneiros de guerra são reguladas pela Terceira Convenção de Genebra, de 1949.",
+   "ans": "C",
+   "exp": "Certo. A Terceira Convenção de Genebra (1949) trata do tratamento dos prisioneiros de guerra e prevê sua libertação e repatriação. Rússia e Ucrânia são partes da convenção.",
+   "ctx": "Rússia e Ucrânia fazem a maior troca de prisioneiros da guerra, com mediação dos EUA e dos Emirados"
+  },
+  {
+   "id": "f14",
+   "t": "f",
+   "q": "Como foi a maior troca de prisioneiros da guerra na Ucrânia (15/12)?",
+   "a": "1.000 prisioneiros (500 de cada lado) trocados em Belarus, com mediação dos EUA e dos Emirados; o arranjo total prevê 3.404 libertados.",
+   "exp": ""
+  },
+  {
+   "id": "c15",
+   "t": "c",
+   "s": "O indulto anunciado por Delcy Rodríguez em dezembro de 2026 beneficiou apenas pessoas que estavam presas, excluindo as que cumpriam medidas cautelares.",
+   "ans": "E",
+   "exp": "Errado. Das mais de 1.000 pessoas beneficiadas, pouco mais de 300 estavam presas; as demais respondiam a medidas cautelares ou cumpriam penas alternativas.",
+   "ctx": "Delcy Rodríguez anuncia o 'maior' indulto da Venezuela: mais de mil acusados de violência e crimes políticos"
+  },
+  {
+   "id": "f15",
+   "t": "f",
+   "q": "O que foi o indulto de Delcy Rodríguez de 14/12?",
+   "a": "Decreto que beneficiou mais de 1.000 processados ou condenados por 'violência e desestabilização política', dos quais mais de 300 estavam presos; apresentado como gesto de reconciliação.",
+   "exp": ""
+  },
+  {
+   "id": "c16",
+   "t": "c",
+   "s": "A Turquia foi excluída do programa do caça F-35 em 2019 por ter adquirido o sistema de defesa antiaérea russo S-400.",
+   "ans": "C",
+   "exp": "Certo. A exclusão ocorreu em 2019, no primeiro governo Trump, e em 2020 os EUA impuseram sanções à agência turca de compras de defesa com base na lei CAATSA.",
+   "ctx": "Trump diz que a Turquia poderá comprar F-35 e F-16 após Ancara aceitar abrir mão dos S-400 russos"
+  },
+  {
+   "id": "f16",
+   "t": "f",
+   "q": "Por que a Turquia foi excluída do programa F-35 e o que mudou?",
+   "a": "Pela compra dos S-400 russos (exclusão em 2019, sanções CAATSA em 2020). No G20, Trump disse que Ancara aceitou abrir mão dos S-400 e pode comprar F-35 e F-16.",
+   "exp": ""
+  },
+  {
+   "id": "c17",
+   "t": "c",
+   "s": "A China concentra a maior parte da mineração de terras raras, mas sua posição dominante é ainda mais acentuada no refino desses elementos.",
+   "ans": "C",
+   "exp": "Certo. A China responde por cerca de 60% da mineração e quase 90% do refino global de terras raras, o que explica o peso de seus controles de exportação.",
+   "ctx": "Índia inaugura sua primeira fábrica comercial de ímãs de terras raras para reduzir a dependência da China"
+  },
+  {
+   "id": "f17",
+   "t": "f",
+   "q": "Qual a importância da fábrica indiana de ímãs de terras raras?",
+   "a": "É a primeira em escala comercial (500 t/ano, Hyderabad); a Índia importa todos os ímãs, 90% da China, que domina cerca de 60% da mineração e 90% do refino.",
+   "exp": ""
   }
  ],
  "resumo": [
   {
    "k": "capa",
-   "b": "G20 de Miami sob Trump, tréguas na Ucrânia, Irã contra o Kuwait e o agro na China"
+   "b": "G20 de Miami sob Trump, Brasil fora da Declaração de Doral, Ucrânia e Venezuela"
   },
   {
    "t": "G20 em Miami (14–15/12)",
-   "b": "Cúpula no Trump National Doral, com agenda americana de tarifas, desregulamentação e IA. África do Sul, Zelensky e chefes do FMI e do Banco Mundial ficaram de fora; Putin falou por vídeo.",
+   "b": "Cúpula no Trump National Doral, com agenda de tarifas, desregulamentação e IA. África do Sul, Zelensky e chefes do FMI e do Banco Mundial ficaram de fora; Putin falou por vídeo.",
    "l": [
-    "Sem consenso, sai só declaração da presidência",
-    "Brasil travou o trecho de energia",
-    "Encontro Trump–Xi é o centro político"
+    "Encontro Trump–Xi como centro político",
+    "Turquia volta à fila do F-35",
+    "Lula faltou ao almoço e ao jantar de Trump"
    ],
    "n": "Declaração de líderes do G20 exige consenso."
   },
   {
-   "t": "O recado de Lula",
-   "b": "Sem citar Trump, Lula disse que nada contraria mais o G20 do que guerras e tarifaços, defendeu a cláusula da nação mais favorecida e alertou para uma bolha da IA.",
+   "t": "Brasil fora de Doral",
+   "b": "A Casa Branca publicou a 'Declaração de Doral' sem o Brasil. O Itamaraty não a reconhece como declaração de líderes: o texto cortou clima e energia, legitima tarifas e veio após a exclusão da África do Sul.",
    "l": [
-    "Defesa do multilateralismo e da OMC",
-    "Crítica à exclusão da África do Sul",
-    "Bilateral com Xi; trilateral com Canadá e México"
+    "Clima e transição energética suprimidos",
+    "Crítica às tarifas americanas",
+    "Defesa da África do Sul (BRICS, IBAS)"
+   ]
+  },
+  {
+   "t": "Lula diversifica parcerias",
+   "b": "Sem citar Trump, Lula atacou guerras e tarifaços e defendeu a OMC. Fez bilateral com Xi e articulou com Canadá e México uma cooperação trilateral, com cúpula própria prevista para 2027.",
+   "l": [
+    "Brasil e Canadá abrem negociação comercial",
+    "Recado ao Mercosul e à regra da Dec. 32/2000",
+    "China como contrapeso político"
    ]
   },
   {
    "t": "Acordos bilaterais dos EUA",
-   "b": "À margem do G20, Trump assinou acordos com Índia (meta de US$ 500 bi em 2030), Vietnã (tarifa zero para a maioria dos bens americanos), Indonésia e Argentina (minerais críticos).",
+   "b": "Trump assinou acordos com Índia (tarifa de 17% e meta de US$ 500 bi em 2030), Vietnã, Indonésia e Argentina (minerais críticos e tecnologia): alívio tarifário em troca de compras e abertura.",
    "l": [
-    "Lógica: alívio tarifário por concessões",
     "Fora da lógica multilateral da OMC",
     "Argentina se aproxima dos EUA fora do Mercosul"
    ],
    "n": "GATT art. XXIV: só vale se cobrir 'substancialmente todo o comércio'."
   },
   {
-   "t": "Xi corteja a UE",
-   "b": "Em Miami, Xi disse a Costa e von der Leyen que a UE é parceira e prometeu 'equilíbrio dinâmico' no comércio, enquanto Bruxelas endurece a defesa comercial contra o superávit chinês.",
+   "t": "Ucrânia: tréguas e trocas",
+   "b": "A Rússia aceitou pausas de fim de ano a pedido de Trump, e os dois lados fizeram a maior troca de prisioneiros da guerra (1.000), mediada por EUA e Emirados. Um cessar-fogo amplo segue distante.",
    "l": [
-    "Superávit chinês recorde",
-    "UE entre EUA e China"
-   ]
-  },
-  {
-   "t": "Ucrânia: tréguas, não paz",
-   "b": "A pedido de Trump, a Rússia aceitou pausas de 24 a 26/12, de 31/12 a 2/1 e de 6 a 8/1, sob reciprocidade. Um cessar-fogo amplo segue travado pelas exigências territoriais russas.",
-   "l": [
-    "Mediação dos EUA tem alcance limitado",
-    "Brasil defende saída negociada",
-    "Guerra pesa sobre a economia russa"
+    "Medidas de confiança, não paz",
+    "3ª Convenção de Genebra",
+    "Brasil defende saída negociada"
    ]
   },
   {
    "t": "Irã ataca base no Kuwait",
-   "b": "Drones e mísseis da Guarda Revolucionária miraram a base Ali Al-Salem, usada pelos EUA. O Kuwait fala em 'escalada perigosa'; o CCG e os vizinhos condenaram.",
+   "b": "Drones da Guarda Revolucionária miraram a base Ali Al-Salem, usada pelos EUA. O Kuwait falou em 'escalada perigosa', e o CCG condenou.",
    "l": [
     "Guerra iniciada em fevereiro se espalha pelo Golfo",
     "Ormuz como alavanca iraniana",
@@ -228,31 +318,32 @@
    ]
   },
   {
-   "t": "Venezuela: sanções e petróleo",
-   "b": "A UE adiou o levantamento das sanções a Delcy Rodríguez após pressão do PP espanhol. Caracas anunciou 1,3 milhão de barris/dia, o maior nível desde 2019, e mira 2 milhões em 2030.",
+   "t": "Venezuela e Colômbia",
+   "b": "Delcy Rodríguez indultou mais de 1.000 acusados de crimes políticos, enquanto a UE adia o fim das sanções e Caracas mira 2 milhões de barris/dia. A Colômbia rompeu com Cuba e Nicarágua.",
    "l": [
-    "Regime europeu tem 69 sancionados",
-    "Maiores reservas provadas do mundo"
+    "Presos políticos como condição de normalização",
+    "Guinada da Colômbia rumo aos EUA",
+    "Migração venezuelana e o Brasil"
    ]
   },
   {
-   "t": "Brasil–China e o Unicef",
-   "b": "A China habilitou mais sete frigoríficos brasileiros; o país compra 31% do agro nacional. O Unicef apontou homicídios de crianças três vezes acima da média mundial na América Latina.",
+   "t": "Minerais críticos e agro",
+   "b": "A Índia abriu sua primeira fábrica de ímãs de terras raras para reduzir a dependência da China. A China habilitou mais sete frigoríficos brasileiros; é o destino de 31% das vendas do agro.",
    "l": [
-    "Diplomacia sanitária: Acordo SPS da OMC",
-    "Brasil: 2.079 crianças e jovens mortos em 2025",
-    "Crime organizado como ameaça regional"
+    "China: ~90% do refino de terras raras",
+    "Brasil tem grandes reservas",
+    "Diversificar sem perder a China"
    ]
   },
   {
    "k": "fim",
    "t": "Pegadinhas que caem",
    "l": [
-    "G20: cúpulas de líderes só desde 2008; foro criado em 1999",
-    "África do Sul é membro do G20, não convidada",
-    "Acordo bilateral parcial não se encaixa no art. XXIV do GATT",
-    "CCG tem seis monarquias; não inclui Iraque nem Irã",
-    "Só os EUA não ratificaram a Convenção sobre os Direitos da Criança"
+    "Doral não foi consenso: o Brasil não assinou",
+    "Turquia saiu do F-35 em 2019 por causa dos S-400",
+    "Mercosul negocia em bloco (Dec. CMC 32/2000)",
+    "Troca de prisioneiros não é cessar-fogo",
+    "China domina mais o refino que a mineração de terras raras"
    ]
   }
  ]
