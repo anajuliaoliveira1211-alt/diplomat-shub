@@ -5,7 +5,7 @@
  "edital": "13",
  "week": "2026-W51",
  "notionUrl": "",
- "updatedAt": "2026-12-16",
+ "updatedAt": "2026-12-17",
  "items": [
   {
    "id": "c1",
@@ -255,18 +255,112 @@
    "q": "Qual a importância da fábrica indiana de ímãs de terras raras?",
    "a": "É a primeira em escala comercial (500 t/ano, Hyderabad); a Índia importa todos os ímãs, 90% da China, que domina cerca de 60% da mineração e 90% do refino.",
    "exp": ""
+  },
+  {
+   "id": "c18",
+   "t": "c",
+   "s": "Para ser nomeado secretário-geral da ONU, o candidato precisa de recomendação do Conselho de Segurança, com ao menos 9 votos e nenhum veto dos membros permanentes, antes da decisão da Assembleia Geral.",
+   "ans": "C",
+   "exp": "Certo. Art. 97 da Carta. Em dezembro de 2026, Rebeca Grynspan tinha 11 votos, mas dois vetos, e o processo travou.",
+   "ctx": "Petit Journal: impasse na sucessão de Guterres, Brexit em dúvida, Trump–Xi sobre chips e IA e o Brasil fora da Declaração de Doral"
+  },
+  {
+   "id": "f18",
+   "t": "f",
+   "q": "Por que a sucessão de Guterres travou em dezembro de 2026?",
+   "a": "Nenhum nome passou no Conselho de Segurança: Rebeca Grynspan (Costa Rica) teve 11 votos e dois vetos; Lana Nusseibeh (Emirados) teve 8 votos e veto do Reino Unido, por causa do Sudão.",
+   "exp": "Sem recomendação do Conselho, a Assembleia Geral não pode nomear; pode ser preciso um interino."
+  },
+  {
+   "id": "c19",
+   "t": "c",
+   "s": "No Brasil, a extradição é decidida exclusivamente pelo Poder Executivo, cabendo ao STF apenas homologar a decisão do presidente.",
+   "ans": "E",
+   "trap": 2,
+   "exp": "Errado. A relação é a inversa: o STF julga a legalidade do pedido (art. 102, I, g, da CF) e, se autorizada, o presidente decide sobre a entrega.",
+   "ctx": "Rússia vincula soltura de brasileiros presos à extradição de Sergey Cherkasov, apontado como espião russo"
+  },
+  {
+   "id": "f19",
+   "t": "f",
+   "q": "Qual é o caso Cherkasov e por que ele tensiona Brasil e Rússia?",
+   "a": "Sergey Cherkasov, condenado no Brasil por falsidade ideológica e apontado como espião russo, tem extradição pedida no STF; Moscou vincula a transferência de brasileiros presos na Rússia à entrega dele.",
+   "exp": "Mostra a assistência consular e a cooperação jurídica virando barganha bilateral."
+  },
+  {
+   "id": "c20",
+   "t": "c",
+   "s": "O acordo de livre comércio entre Índia e União Europeia, assinado em dezembro de 2026, entrou em vigor imediatamente, por dispensar ratificação.",
+   "ans": "E",
+   "trap": 5,
+   "exp": "Errado. A assinatura ocorreu em 16/12/2026, mas a entrada em vigor depende de ratificação, inclusive pela Índia.",
+   "ctx": "Índia e União Europeia assinam em Bruxelas acordo de livre comércio que cobre 2 bilhões de pessoas"
+  },
+  {
+   "id": "f20",
+   "t": "f",
+   "q": "Quais os números-chave do acordo Índia–UE?",
+   "a": "Assinado em 16/12/2026 após 19 anos de negociação; mais de 90% das exportações europeias com tarifa reduzida ou zerada, 99,5% das indianas com acesso preferencial; comércio de ~180 bi de euros; diálogo sobre o CBAM.",
+   "exp": "Concorre com o Brasil em café, chá e alimentos, enquanto o UE–Mercosul espera o Parlamento Europeu."
+  },
+  {
+   "id": "c21",
+   "t": "c",
+   "s": "A UNDOF, atingida por fogo israelense em dezembro de 2026, foi criada para monitorar a fronteira entre Israel e o Líbano após a retirada israelense de 2000.",
+   "ans": "E",
+   "trap": 6,
+   "exp": "Errado. Essa é a UNIFIL (Líbano, criada em 1978). A UNDOF é de 1974 e supervisiona a separação de forças entre Israel e Síria no Golã.",
+   "ctx": "Fogo israelense mata quatro capacetes azuis nepaleses da UNDOF nas Colinas de Golã"
+  },
+  {
+   "id": "f21",
+   "t": "f",
+   "q": "O que é a UNDOF?",
+   "a": "Força da ONU de Observação da Separação, criada pela Resolução 350 (1974) após a Guerra do Yom Kippur, para supervisionar a separação de forças entre Israel e Síria no Golã.",
+   "exp": "Em 16/12/2026, fogo israelense matou quatro capacetes azuis nepaleses."
+  },
+  {
+   "id": "c22",
+   "t": "c",
+   "s": "Com a saída de Netanyahu, o novo governo israelense de Gadi Eisenkot congelou a aprovação de novas moradias em assentamentos na Cisjordânia.",
+   "ans": "E",
+   "trap": 5,
+   "exp": "Errado. Em 16/12/2026, o Conselho Superior de Planejamento aprovou 3.104 moradias, com apoio do ministro da Defesa, Avigdor Lieberman.",
+   "ctx": "Governo Eisenkot aprova 3.104 novas casas em assentamentos na Cisjordânia ocupada"
+  },
+  {
+   "id": "f22",
+   "t": "f",
+   "q": "Por que os assentamentos na Cisjordânia são considerados ilegais?",
+   "a": "Porque a 4ª Convenção de Genebra proíbe a potência ocupante de transferir sua população para território ocupado; a Resolução 2334 (2016) do CSNU afirmou que não têm validade legal.",
+   "exp": "Cerca de 500 mil colonos vivem entre 3 milhões de palestinos."
+  },
+  {
+   "id": "c23",
+   "t": "c",
+   "s": "A 'dissuasão avançada' francesa associa parceiros europeus sem armas nucleares à estratégia de dissuasão da França, única potência nuclear da União Europeia.",
+   "ans": "C",
+   "exp": "Certo. Lançada por Macron em 2026, já reúne Alemanha, Polônia, países nórdicos e Benelux, entre outros. O Reino Unido também tem armas nucleares, mas está fora da UE.",
+   "ctx": "Alemanha observa pela primeira vez exercício francês que simula ataque nuclear, dentro da 'dissuasão avançada' de Macron"
+  },
+  {
+   "id": "f23",
+   "t": "f",
+   "q": "O que é a 'dissuasão avançada' francesa?",
+   "a": "Iniciativa de Macron (2026) que aproxima parceiros europeus sem armas nucleares da dissuasão francesa, com exercícios conjuntos; em dez/2026, a Alemanha observou a operação Poker, que simula ataque nuclear aéreo.",
+   "exp": "Resposta à dúvida sobre o guarda-chuva nuclear americano na OTAN."
   }
  ],
  "resumo": [
   {
    "k": "capa",
-   "b": "G20 de Miami sob Trump, Brasil fora da Declaração de Doral, Ucrânia e Venezuela"
+   "b": "G20 de Miami, Brasil fora de Doral, ONU sem sucessor, Ucrânia, Golã e Índia–UE"
   },
   {
    "t": "G20 em Miami (14–15/12)",
-   "b": "Cúpula no Trump National Doral, com agenda de tarifas, desregulamentação e IA. África do Sul, Zelensky e chefes do FMI e do Banco Mundial ficaram de fora; Putin falou por vídeo.",
+   "b": "Cúpula no Trump National Doral, com agenda de tarifas, desregulamentação e IA. África do Sul e Zelensky ficaram de fora. Trump e Xi falaram de chips, Taiwan e 'salvaguardas' para a IA.",
    "l": [
-    "Encontro Trump–Xi como centro político",
+    "Trump–Xi como centro político",
     "Turquia volta à fila do F-35",
     "Lula faltou ao almoço e ao jantar de Trump"
    ],
@@ -274,65 +368,66 @@
   },
   {
    "t": "Brasil fora de Doral",
-   "b": "A Casa Branca publicou a 'Declaração de Doral' sem o Brasil. O Itamaraty não a reconhece como declaração de líderes: o texto cortou clima e energia, legitima tarifas e veio após a exclusão da África do Sul.",
+   "b": "A Casa Branca publicou a 'Declaração de Doral' sem o Brasil, único membro a não assinar. O Itamaraty não a reconhece como declaração de líderes: o texto cortou clima e energia e legitima tarifas.",
    "l": [
     "Clima e transição energética suprimidos",
-    "Crítica às tarifas americanas",
-    "Defesa da África do Sul (BRICS, IBAS)"
+    "Defesa da África do Sul (BRICS, IBAS)",
+    "Debate: firmeza ou isolamento?"
    ]
   },
   {
    "t": "Lula diversifica parcerias",
-   "b": "Sem citar Trump, Lula atacou guerras e tarifaços e defendeu a OMC. Fez bilateral com Xi e articulou com Canadá e México uma cooperação trilateral, com cúpula própria prevista para 2027.",
+   "b": "Sem citar Trump, Lula atacou guerras e tarifaços e defendeu a OMC. Fez bilateral com Xi e articulou com Canadá e México uma cooperação trilateral, com cúpula prevista para 2027.",
    "l": [
     "Brasil e Canadá abrem negociação comercial",
-    "Recado ao Mercosul e à regra da Dec. 32/2000",
-    "China como contrapeso político"
+    "Recado ao Mercosul (Dec. CMC 32/2000)",
+    "Caso Cherkasov tensiona Brasil–Rússia"
    ]
   },
   {
-   "t": "Acordos bilaterais dos EUA",
-   "b": "Trump assinou acordos com Índia (tarifa de 17% e meta de US$ 500 bi em 2030), Vietnã, Indonésia e Argentina (minerais críticos e tecnologia): alívio tarifário em troca de compras e abertura.",
+   "t": "Comércio fora da OMC",
+   "b": "Trump firmou acordos com Índia, Vietnã, Indonésia e Argentina. Índia e UE assinaram em 16/12 seu ALC: mais de 90% das vendas europeias com tarifa cortada e diálogo sobre o CBAM.",
    "l": [
-    "Fora da lógica multilateral da OMC",
-    "Argentina se aproxima dos EUA fora do Mercosul"
+    "Índia compete com o Brasil em café e alimentos",
+    "UE–Mercosul ainda espera o Parlamento Europeu",
+    "China habilita mais frigoríficos brasileiros"
    ],
-   "n": "GATT art. XXIV: só vale se cobrir 'substancialmente todo o comércio'."
+   "n": "GATT art. XXIV: ALC deve cobrir 'substancialmente todo o comércio'."
   },
   {
-   "t": "Ucrânia: tréguas e trocas",
-   "b": "A Rússia aceitou pausas de fim de ano a pedido de Trump, e os dois lados fizeram a maior troca de prisioneiros da guerra (1.000), mediada por EUA e Emirados. Um cessar-fogo amplo segue distante.",
+   "t": "ONU: sucessão e capacetes azuis",
+   "b": "O Conselho de Segurança fez 11 votações informais sem achar sucessor para Guterres: Grynspan e Nusseibeh esbarram em vetos. No Golã, fogo israelense matou quatro capacetes azuis nepaleses da UNDOF.",
    "l": [
-    "Medidas de confiança, não paz",
-    "3ª Convenção de Genebra",
-    "Brasil defende saída negociada"
+    "Art. 97: recomendação do CSNU e nomeação pela AG",
+    "Pode haver secretário-geral interino",
+    "UNDOF (1974) ≠ UNIFIL (1978)"
    ]
   },
   {
-   "t": "Irã ataca base no Kuwait",
-   "b": "Drones da Guarda Revolucionária miraram a base Ali Al-Salem, usada pelos EUA. O Kuwait falou em 'escalada perigosa', e o CCG condenou.",
+   "t": "Ucrânia e segurança europeia",
+   "b": "A Rússia aceitou pausas de fim de ano, e houve a maior troca de prisioneiros da guerra, mediada por EUA e Emirados. A Alemanha observou pela 1ª vez um exercício nuclear francês.",
    "l": [
-    "Guerra iniciada em fevereiro se espalha pelo Golfo",
+    "Troca de prisioneiros não é cessar-fogo",
+    "'Dissuasão avançada' de Macron",
+    "Brasil defende saída negociada e o TNP"
+   ]
+  },
+  {
+   "t": "Oriente Médio",
+   "b": "Drones iranianos atingiram base usada pelos EUA no Kuwait, e o CCG condenou. Em Israel, o governo Eisenkot aprovou 3.104 casas em assentamentos na Cisjordânia, mantendo a linha de Netanyahu.",
+   "l": [
     "Ormuz como alavanca iraniana",
-    "Petróleo e fertilizantes afetam o Brasil"
+    "Res. 2334 (2016): assentamentos sem validade legal",
+    "Brasil defende dois Estados com fronteiras de 1967"
    ]
   },
   {
-   "t": "Venezuela e Colômbia",
-   "b": "Delcy Rodríguez indultou mais de 1.000 acusados de crimes políticos, enquanto a UE adia o fim das sanções e Caracas mira 2 milhões de barris/dia. A Colômbia rompeu com Cuba e Nicarágua.",
+   "t": "Venezuela, Colômbia e minerais",
+   "b": "Delcy Rodríguez indultou mais de 1.000 acusados de crimes políticos. A Colômbia rompeu com Cuba e Nicarágua. A Índia abriu sua 1ª fábrica de ímãs de terras raras para depender menos da China.",
    "l": [
-    "Presos políticos como condição de normalização",
+    "Presos políticos e normalização",
     "Guinada da Colômbia rumo aos EUA",
-    "Migração venezuelana e o Brasil"
-   ]
-  },
-  {
-   "t": "Minerais críticos e agro",
-   "b": "A Índia abriu sua primeira fábrica de ímãs de terras raras para reduzir a dependência da China. A China habilitou mais sete frigoríficos brasileiros; é o destino de 31% das vendas do agro.",
-   "l": [
-    "China: ~90% do refino de terras raras",
-    "Brasil tem grandes reservas",
-    "Diversificar sem perder a China"
+    "China: ~90% do refino de terras raras"
    ]
   },
   {
@@ -340,10 +435,10 @@
    "t": "Pegadinhas que caem",
    "l": [
     "Doral não foi consenso: o Brasil não assinou",
-    "Turquia saiu do F-35 em 2019 por causa dos S-400",
-    "Mercosul negocia em bloco (Dec. CMC 32/2000)",
-    "Troca de prisioneiros não é cessar-fogo",
-    "China domina mais o refino que a mineração de terras raras"
+    "Secretário-geral: AG nomeia por recomendação do CSNU (com veto)",
+    "UNDOF é Israel–Síria (Golã); UNIFIL é Líbano",
+    "Extradição: o STF julga, o presidente entrega",
+    "ALC Índia–UE foi assinado, mas ainda depende de ratificação"
    ]
   }
  ]

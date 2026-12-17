@@ -49,10 +49,11 @@
   "geo-fontes-energia-brasil",
   "geo-urbanizacao-metropoles",
   "geo-urbanizacao-mundial",
-  "geo-migracoes-brasil"
+  "geo-migracoes-brasil",
+  "geo-dit-pos-fordismo"
  ],
  "kind": "sync",
- "lastRun": "2026-12-16T05:40:00-03:00",
+ "lastRun": "2026-12-17T05:40:00-03:00",
  "processed": {
   "2f60520afdf5455fadd99c10fd26182f": {
    "deck": "hb-america-portuguesa",

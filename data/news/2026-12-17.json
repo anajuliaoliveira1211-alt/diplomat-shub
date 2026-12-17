@@ -1,0 +1,146 @@
+{
+ "kind": "news",
+ "date": "2026-12-17",
+ "cards": [
+  {
+   "id": "2026-12-17-pj77108702",
+   "pj_guid": "77108702",
+   "podcast": "Petit Journal · BP 1200 · 28 min",
+   "materia": "Política Internacional",
+   "edital": "13.1; 13.14; 2; 13.8",
+   "titulo": "Petit Journal: impasse na sucessão de Guterres, Brexit em dúvida, Trump–Xi sobre chips e IA e o Brasil fora da Declaração de Doral",
+   "resumo": "Episódio de 16/12 com Tanguy Baghdadi e Daniel Sousa. Os tópicos abaixo resumem, com minhas palavras, o que foi discutido; as leituras e opiniões são dos apresentadores.",
+   "topicos": [
+    {
+     "t": "Sucessão de Guterres travada no Conselho",
+     "b": "O mandato de Guterres (dois quinquênios) acaba em 31/12 e o Conselho de Segurança já fez 11 votações informais sem consenso. O nome precisa de 9 votos e de nenhum veto dos membros permanentes antes de ir à Assembleia Geral."
+    },
+    {
+     "t": "Grynspan e Nusseibeh, ambas vetadas",
+     "b": "A costarriquenha Rebeca Grynspan, secretária-geral da UNCTAD, tem 11 votos, mas dois vetos (supostamente EUA e Rússia). A emiradense Lana Nusseibeh tem 8 votos e o veto do Reino Unido, que cita o apoio dos Emirados a grupos armados no Sudão."
+    },
+    {
+     "t": "Risco de um secretário-geral interino",
+     "b": "O próprio Guterres disse acreditar que o ano terminará sem sucessor, o que exigiria escolher um interino. Seria a primeira vez que uma mulher chegaria ao cargo, mas os vetos cruzados mostram a disputa entre potências dentro da ONU."
+    },
+    {
+     "t": "Reino Unido hesita sobre voltar à UE",
+     "b": "O premiê britânico, que já chamou o Brexit de erro, disse no G20 que não tem mais certeza sobre a volta, por causa da instabilidade política europeia e das eleições francesas de 2027. Descartou abandonar a libra, condição que Macron diz que valeria para uma readesão."
+    },
+    {
+     "t": "Trump e Xi: chips, Taiwan e IA",
+     "b": "Segundo a Xinhua, EUA e China concordaram em cooperar em semicondutores e Trump teria dito não apoiar as ações do líder de Taiwan; a Casa Branca não confirmou. Trump também acenou com 'salvaguardas' para a IA, desde que a China assuma compromisso equivalente."
+    },
+    {
+     "t": "Brasil isolado ao não assinar em Doral",
+     "b": "Para os apresentadores, a recusa brasileira em endossar o texto da presidência americana reforça a imagem de antagonismo de Lula a Trump, mas é arriscada: todos os demais membros, inclusive China, UE e União Africana, acabaram assinando."
+    },
+    {
+     "t": "Kodak volta aos microfilmes",
+     "b": "A empresa retomará a produção de microfilmes em 2027, apostando que governos, universidades e bibliotecas vão combinar arquivo analógico e digital diante do medo de ataques cibernéticos e de quebra de criptografia."
+    }
+   ],
+   "porque": "O episódio junta dois temas clássicos do edital: o processo de escolha do secretário-geral da ONU (recomendação do Conselho, com veto dos P5, e nomeação pela Assembleia Geral) e a rivalidade sino-americana em tecnologia. Também ajuda a avaliar a PEB no G20 de Miami: o custo e o sentido de o Brasil ficar sozinho fora de um documento de cúpula.",
+   "ce": {
+    "s": "Pela Carta da ONU, o secretário-geral é nomeado pela Assembleia Geral mediante recomendação do Conselho de Segurança, o que permite a qualquer membro permanente bloquear um candidato.",
+    "ans": "C",
+    "exp": "Certo. O art. 97 da Carta prevê nomeação pela Assembleia Geral 'mediante a recomendação do Conselho de Segurança'; como a recomendação é decisão não processual, está sujeita ao veto dos cinco permanentes."
+   },
+   "img": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/00abc407024f7578d01ec6636bef5913.jpg",
+   "imgCredit": "Arte: Petit Journal",
+   "url": "https://www.spreaker.com/episode/reino-unido-vai-voltar-pra-ue-bp-1200--77108702",
+   "fonte": "Petit Journal (podcast) · tópicos escritos a partir do episódio",
+   "curso": false
+  },
+  {
+   "id": "2026-12-17-1",
+   "materia": "Política Internacional",
+   "edital": "2; 10.1; 13.13; 13.6",
+   "titulo": "Rússia vincula soltura de brasileiros presos à extradição de Sergey Cherkasov, apontado como espião russo",
+   "resumo": "Reportagem da BBC News Brasil de 16/12 mostra que diplomatas russos vêm ligando, em reuniões reservadas em Brasília há pelo menos cinco meses, a transferência de quatro brasileiros condenados na Rússia por tráfico de drogas (penas de até 12 anos) à entrega de Sergey Cherkasov. Cherkasov foi condenado no Brasil por falsidade ideológica e é apontado como agente da inteligência russa que usava identidade brasileira; seu processo de extradição corre no STF, onde a própria defesa cobra 'reciprocidade do Estado brasileiro'. O Itamaraty diz acompanhar sete brasileiros detidos na Rússia e prestar assistência consular.",
+   "porque": "O caso mostra como a assistência consular e a cooperação jurídica (extradição, transferência de presos) podem virar moeda de barganha entre Estados, e tensiona uma parceria que o Brasil mantém com Moscou no BRICS. Liga PEB, relações Brasil–Rússia, crime transnacional e o papel do STF na extradição, que no Brasil é decidida pelo Judiciário e executada pelo Executivo.",
+   "fonte": "BBC News Brasil",
+   "url": "https://www.bbc.com/portuguese/articles/cwz0kz2132yko",
+   "img": "https://ichef.bbci.co.uk/news/1200/branded_portuguese/87d4/live/57921b40-f7cf-11f1-8195-9b194497d3ab.png",
+   "imgCredit": "Foto: BBC News Brasil",
+   "curso": false,
+   "ce": {
+    "s": "No Brasil, compete ao Supremo Tribunal Federal processar e julgar originariamente a extradição solicitada por Estado estrangeiro.",
+    "ans": "C",
+    "exp": "Certo. É o que prevê o art. 102, I, g, da Constituição. Autorizada a extradição pelo STF, cabe ao presidente da República decidir sobre a entrega."
+   }
+  },
+  {
+   "id": "2026-12-17-2",
+   "materia": "Economia",
+   "edital": "13.8; 10.1; 13.4",
+   "titulo": "Índia e União Europeia assinam em Bruxelas acordo de livre comércio que cobre 2 bilhões de pessoas",
+   "resumo": "Em 16/12, durante visita de Narendra Modi a Bruxelas, Índia e UE assinaram o acordo de livre comércio concluído em janeiro, 19 anos após o início das negociações. A UE estima que mais de 90% de suas exportações para a Índia terão tarifas reduzidas ou eliminadas (economia de até 4 bilhões de euros por ano), e Nova Délhi diz que 99,5% de suas vendas ao bloco terão acesso preferencial; o comércio bilateral é de cerca de 180 bilhões de euros. O texto cria um diálogo sobre o Mecanismo de Ajuste de Carbono na Fronteira (CBAM) e ainda depende de ratificação para entrar em vigor.",
+   "porque": "Num momento de tarifaço americano, UE e Índia diversificam parcerias e reforçam a rede de acordos bilaterais fora da OMC. Para o Brasil, há competição direta: a Índia ganha acesso preferencial ao mercado europeu em produtos como café, chá e alimentos processados, enquanto o acordo UE–Mercosul ainda espera o aval do Parlamento Europeu. A inclusão do CBAM mostra como a agenda climática entra nos acordos comerciais.",
+   "fonte": "The Wire",
+   "url": "https://m.thewire.in/article/trade/india-eu-sign-free-trade-deal",
+   "img": "https://m.thewire.in/sortd-service/imaginary/v22-01/jpg/large/high?url=dGhld2lyZS1pbi1wcm9kLXNvcnRkL21lZGlhZDU4YWIwMTAtZjk5Ny0xMWYxLTgyNTItMTE3ZDNlNmY0NTA4LmpwZw==",
+   "imgCredit": "Foto: The Wire",
+   "curso": false,
+   "ce": {
+    "s": "Acordos de livre comércio entre membros da OMC são compatíveis com a cláusula da nação mais favorecida desde que cubram substancialmente todo o comércio entre as partes, como prevê o artigo XXIV do GATT.",
+    "ans": "C",
+    "exp": "Certo. O art. XXIV do GATT é a exceção que permite zonas de livre comércio e uniões aduaneiras, desde que eliminem tarifas sobre 'substancialmente todo o comércio' entre os membros."
+   }
+  },
+  {
+   "id": "2026-12-17-3",
+   "materia": "Política Internacional",
+   "edital": "13.15; 13.1; 13.10",
+   "titulo": "Fogo israelense mata quatro capacetes azuis nepaleses da UNDOF nas Colinas de Golã",
+   "resumo": "Na madrugada de 16/12, uma posição da Força das Nações Unidas de Observação da Separação (UNDOF), na zona desmilitarizada entre Israel e Síria, foi atingida por disparos das Forças de Defesa de Israel: quatro militares nepaleses morreram e dez ficaram feridos. Israel admitiu o ataque, disse que foi 'não intencional', pediu desculpas ao Nepal e prometeu investigar; a Síria chamou o episódio de violação flagrante do direito internacional. Guterres anunciou as mortes em sua última entrevista coletiva como secretário-geral.",
+   "porque": "A UNDOF existe desde 1974 para supervisionar a separação de forças entre Israel e Síria após a Guerra do Yom Kippur; o ataque mostra a erosão da proteção às missões de paz em zonas de conflito e a fragilidade da segurança de quem contribui com tropas, em geral países do Sul Global. O Brasil, contribuinte tradicional de operações de paz e defensor da segurança dos capacetes azuis, acompanha o tema no Conselho de Segurança e na Assembleia Geral.",
+   "fonte": "ONU News",
+   "url": "https://news.un.org/en/story/2026/12/1169017",
+   "img": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/29-07-2024-Unsplash-Golan-Heights-04.jpg/image770x420cropped.jpg",
+   "imgCredit": "Foto: ONU News (Unsplash/Levi Meir Clancy)",
+   "curso": false,
+   "ce": {
+    "s": "A UNDOF foi criada após a Guerra do Yom Kippur para supervisionar o cessar-fogo e a separação de forças entre Israel e Síria nas Colinas de Golã.",
+    "ans": "C",
+    "exp": "Certo. A UNDOF foi estabelecida pela Resolução 350 (1974) do Conselho de Segurança, após o Acordo de Separação de Forças entre Israel e Síria de maio de 1974."
+   }
+  },
+  {
+   "id": "2026-12-17-4",
+   "materia": "Política Internacional",
+   "edital": "13.6; 13.1; 2",
+   "titulo": "Governo Eisenkot aprova 3.104 novas casas em assentamentos na Cisjordânia ocupada",
+   "resumo": "Em 16/12, o Conselho Superior de Planejamento de Israel, ligado ao Ministério da Defesa, aprovou o avanço de 3.104 moradias em assentamentos na Cisjordânia, segundo a ONG Peace Now. É a primeira grande decisão do tipo do novo governo de Gadi Eisenkot, que prometera conter a violência de colonos; o ministro da Defesa, Avigdor Lieberman, ele próprio colono, defendeu a medida. Cerca de 500 mil colonos vivem na Cisjordânia, onde moram 3 milhões de palestinos.",
+   "porque": "A troca de Netanyahu por Eisenkot não mudou, por ora, a política de expansão dos assentamentos, considerados ilegais pelo direito internacional por serem transferência de população para território ocupado. O tema afeta a viabilidade da solução de dois Estados, que o Brasil defende (reconhece o Estado da Palestina desde 2010) com base nas fronteiras de 1967, e aparece com frequência em resoluções da ONU.",
+   "fonte": "g1",
+   "url": "https://g1.globo.com/mundo/noticia/2026/12/16/israel-aprova-expansao-de-assentamentos-na-cisjordania-considerados-ilegais-pela-comunidade-internacional.ghtml",
+   "img": "https://s2-g1.glbimg.com/g0zr8gPTADP75QCGVmt6aM5Nklg=/4000x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/8/T/z7KiPATTqtd2KDfdG5sw/2025-09-11t103549z-578480156-rc2dk6ay341a-rtrmadp-3-israel-palestinians-netherlands-sanctions-1-.jpg",
+   "imgCredit": "Foto: g1 (Reuters)",
+   "curso": false,
+   "ce": {
+    "s": "A Resolução 2334 (2016) do Conselho de Segurança afirmou que os assentamentos israelenses nos territórios palestinos ocupados desde 1967 não têm validade legal, e foi aprovada com abstenção dos Estados Unidos.",
+    "ans": "C",
+    "exp": "Certo. A 2334 foi aprovada em dezembro de 2016 por 14 votos a 0, com abstenção dos EUA no fim do governo Obama, e qualifica os assentamentos como 'flagrante violação' do direito internacional."
+   }
+  },
+  {
+   "id": "2026-12-17-5",
+   "materia": "Política Internacional",
+   "edital": "13.10; 16; 3",
+   "titulo": "Alemanha observa pela primeira vez exercício francês que simula ataque nuclear, dentro da 'dissuasão avançada' de Macron",
+   "resumo": "Paris e Berlim anunciaram em 16/12 que uma delegação alemã acompanhou como observadora a operação Poker, exercício trimestral das Forças Aéreas Estratégicas francesas que simula um ataque nuclear aéreo, sem armas reais e sobre território francês. A participação faz parte da 'dissuasão avançada', lançada por Macron em 2026 para associar parceiros europeus sem armas nucleares à estratégia francesa. Além da Alemanha, aderiram Dinamarca, Holanda, Reino Unido, Polônia, Bélgica, Grécia, Suécia, Noruega e Finlândia.",
+   "porque": "Diante da dúvida sobre o compromisso americano com a OTAN, a Europa discute uma dissuasão nuclear própria, com a França (única potência nuclear da UE) como pilar. Isso mexe na arquitetura de segurança europeia e no debate sobre o TNP e a extensão de garantias nucleares. O Brasil, que renunciou às armas nucleares na Constituição de 1988 e defende o desarmamento, tende a criticar a revalorização das armas atômicas.",
+   "fonte": "g1 (RFI)",
+   "url": "https://g1.globo.com/mundo/noticia/2026/12/16/alemanha-participa-como-observadora-de-simulacao-de-ataque-nuclear-na-franca.ghtml",
+   "img": "https://s2-g1.glbimg.com/8OMD-3IihTJEQcVXv1zKDm14fpM=/3730x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/g/a/KrlYpQSkqrrbnOhUOYow/2025-09-13t095205z-458240783-rc2wqgav2u3f-rtrmadp-3-ukraine-crisis-nato.jpg",
+   "imgCredit": "Foto: g1",
+   "curso": false,
+   "ce": {
+    "s": "Pelo TNP, a Alemanha pode desenvolver armas nucleares próprias desde que sob salvaguardas da AIEA, por ser membro da OTAN.",
+    "ans": "E",
+    "exp": "Errado. A Alemanha é Estado não nuclearmente armado no TNP e se comprometeu a não fabricar nem adquirir armas nucleares; as salvaguardas da AIEA servem para verificar o uso pacífico, não para autorizar armas. Ser da OTAN não altera isso."
+   }
+  }
+ ]
+}
