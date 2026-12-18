@@ -5,7 +5,7 @@
  "edital": "13",
  "week": "2026-W51",
  "notionUrl": "",
- "updatedAt": "2026-12-17",
+ "updatedAt": "2026-12-18",
  "items": [
   {
    "id": "c1",
@@ -349,12 +349,102 @@
    "q": "O que é a 'dissuasão avançada' francesa?",
    "a": "Iniciativa de Macron (2026) que aproxima parceiros europeus sem armas nucleares da dissuasão francesa, com exercícios conjuntos; em dez/2026, a Alemanha observou a operação Poker, que simula ataque nuclear aéreo.",
    "exp": "Resposta à dúvida sobre o guarda-chuva nuclear americano na OTAN."
+  },
+  {
+   "id": "c24",
+   "t": "c",
+   "s": "Nos EUA, o veto presidencial pode ser derrubado pelo voto de dois terços dos membros de cada Casa do Congresso, como ocorreu em dezembro de 2026 com a lei sobre os arquivos de Jeffrey Epstein.",
+   "ans": "C",
+   "exp": "Correto. O art. I, seção 7, da Constituição americana exige dois terços na Câmara e no Senado. A derrubada (415 a 5 e 98 a 1) transformou o projeto em lei sem a assinatura de Trump.",
+   "ctx": "Petit Journal: Trump derrotado no caso Epstein, Argentina em recessão e Lei das Malvinas, fim dos Lordes e Golfo–Irã"
+  },
+  {
+   "id": "f24",
+   "t": "f",
+   "q": "Qual o quórum para derrubar um veto presidencial nos EUA, e como foi a votação da lei dos arquivos Epstein (dez/2026)?",
+   "a": "Dois terços em cada Casa. A Câmara derrubou o veto de Trump por 415 a 5 e o Senado por 98 a 1.",
+   "exp": "A derrubada transforma o projeto em lei sem nova possibilidade de veto. No Brasil, a derrubada exige maioria absoluta em sessão conjunta (art. 66, §4º, CF)."
+  },
+  {
+   "id": "c25",
+   "t": "c",
+   "s": "O Mecanismo de Exame de Políticas Comerciais da OMC, no qual os membros podem questionar as práticas comerciais do país examinado, aplica-se apenas aos países em desenvolvimento.",
+   "ans": "E",
+   "exp": "Errado. O Trade Policy Review Mechanism, criado no Acordo de Marrakesh (Anexo 3), alcança todos os membros; a frequência varia com o peso no comércio mundial (as maiores economias são examinadas com mais frequência). Os EUA foram examinados em dezembro de 2026.",
+   "ctx": "Na OMC, Brasil acusa os EUA de usar tarifas como arma de pressão política e envia mais de 50 perguntas a Washington"
+  },
+  {
+   "id": "f25",
+   "t": "f",
+   "q": "O que o Brasil fez na revisão de política comercial dos EUA na OMC (16/12/2026)?",
+   "a": "Enviou mais de 50 perguntas e denunciou o uso de tarifas como arma de pressão, sobretudo a ameaça de novas barreiras a aviões e açúcar.",
+   "exp": "O exame é feito pelo Mecanismo de Exame de Políticas Comerciais (TPRM). O Brasil prefere litigar na OMC a fechar acordo bilateral com os EUA."
+  },
+  {
+   "id": "c26",
+   "t": "c",
+   "s": "O acordo comercial recíproco concluído entre EUA e Colômbia em dezembro de 2026 substitui o Acordo de Promoção Comercial que os dois países mantinham desde 2012.",
+   "ans": "E",
+   "exp": "Errado. O novo acordo atualiza e amplia as relações comerciais, com compromissos em comércio digital, aduanas, trabalho e propriedade intelectual, mas não substitui o acordo de 2012, que continua em vigor.",
+   "ctx": "EUA e Colômbia fecham acordo comercial recíproco: flores, roupas e óleo de palma saem da tarifa de 12,5%"
+  },
+  {
+   "id": "f26",
+   "t": "f",
+   "q": "O que muda com o acordo recíproco EUA–Colômbia (16/12/2026)?",
+   "a": "Cerca de US$ 2,1 bi em exportações colombianas (flores, roupas, óleo de palma) deixam a tarifa de 12,5%; a Colômbia abre o agro a produtos americanos.",
+   "exp": "O acordo não substitui o TLC de 2012; ainda será finalizado. É exemplo do bilateralismo tarifário de Trump."
+  },
+  {
+   "id": "c27",
+   "t": "c",
+   "s": "As sanções da União Europeia contra a Rússia são adotadas pelo Conselho da UE por unanimidade, e o Brasil, por princípio, só aplica sanções aprovadas pelo Conselho de Segurança da ONU.",
+   "ans": "C",
+   "exp": "Correto. Medidas restritivas da PESC exigem unanimidade no Conselho da UE, por isso a renovação trienal é tão relevante. O Brasil segue a tradição de aplicar apenas sanções do CSNU, internalizadas por decreto, e não adere a sanções unilaterais.",
+   "ctx": "UE adota o 22º pacote de sanções contra a Rússia e estende as medidas econômicas até 2029"
+  },
+  {
+   "id": "f27",
+   "t": "f",
+   "q": "Qual a principal novidade do 22º pacote de sanções da UE contra a Rússia (17/12/2026)?",
+   "a": "A renovação das sanções econômicas passa a ser trienal (até o fim de 2029), e não mais semestral.",
+   "exp": "Também traz 163 listagens e proíbe vistos a ex-combatentes russos. Sanções da PESC exigem unanimidade no Conselho da UE."
+  },
+  {
+   "id": "c28",
+   "t": "c",
+   "s": "A primeira Estratégia de Segurança Nacional do Japão foi lançada em 2013, no governo de Shinzo Abe, e a revisão de 2022 priorizou a aquisição de capacidade de contra-ataque.",
+   "ans": "C",
+   "exp": "Correto. Abe lançou a primeira estratégia em 2013. A de 2022 (governo Kishida) previu mísseis de longo alcance para revidar ataques e a meta de 2% do PIB em defesa; a de 2026 enfatiza a capacidade de sustentar um conflito prolongado.",
+   "ctx": "Japão lança estratégia de segurança para 'conflito prolongado' e acelera o maior rearmamento desde a Segunda Guerra"
+  },
+  {
+   "id": "f28",
+   "t": "f",
+   "q": "O que a estratégia de segurança do Japão de dez/2026 acrescenta à de 2022?",
+   "a": "Prepara Forças Armadas, indústria e sociedade para um conflito prolongado: produção militar em tempo de guerra, estoques de munição, drones e abrigos.",
+   "exp": "Vem com orçamento recorde de 66,3 tri de ienes em cinco anos (+54%). A de 2022 priorizou a capacidade de contra-ataque."
+  },
+  {
+   "id": "c29",
+   "t": "c",
+   "s": "A nova lei indonésia de dezembro de 2026 aboliu a pena de morte no país, o que beneficia os cerca de 100 estrangeiros que estavam no corredor da morte.",
+   "ans": "E",
+   "exp": "Errado. A pena de morte continua legal: a lei cria um período de prova de dez anos e novas regras de clemência, e a execução ainda pode ocorrer se o condenado cometer novo crime grave nesse prazo.",
+   "ctx": "Indonésia cria período de prova de 10 anos para condenados à morte e pode poupar centenas, incluindo quase 100 estrangeiros"
+  },
+  {
+   "id": "f29",
+   "t": "f",
+   "q": "O que diz a lei indonésia sobre pena de morte aprovada em 17/12/2026?",
+   "a": "Cria período de prova de 10 anos e novas regras de clemência; a execução só ocorre se houver novo crime grave nesse prazo.",
+   "exp": "Não abole a pena. Em 2015, a Indonésia executou os brasileiros Marco Archer e Rodrigo Gularte, o que gerou crise diplomática."
   }
  ],
  "resumo": [
   {
    "k": "capa",
-   "b": "G20 de Miami, Brasil fora de Doral, ONU sem sucessor, Ucrânia, Golã e Índia–UE"
+   "b": "G20 de Miami, Brasil fora de Doral e na OMC, ONU sem sucessor, sanções à Rússia e Japão"
   },
   {
    "t": "G20 em Miami (14–15/12)",
@@ -362,72 +452,72 @@
    "l": [
     "Trump–Xi como centro político",
     "Turquia volta à fila do F-35",
-    "Lula faltou ao almoço e ao jantar de Trump"
+    "Brasil e Canadá abrem negociação comercial"
    ],
-   "n": "Declaração de líderes do G20 exige consenso."
+   "n": "Lula articulou cooperação trilateral com Canadá e México."
   },
   {
-   "t": "Brasil fora de Doral",
-   "b": "A Casa Branca publicou a 'Declaração de Doral' sem o Brasil, único membro a não assinar. O Itamaraty não a reconhece como declaração de líderes: o texto cortou clima e energia e legitima tarifas.",
+   "t": "Brasil fora de Doral e na OMC",
+   "b": "O Brasil foi o único a não assinar a Declaração de Doral, que cortou clima e legitima tarifas. Em 16/12, na revisão da política comercial dos EUA na OMC, enviou mais de 50 perguntas e denunciou tarifas como arma.",
    "l": [
-    "Clima e transição energética suprimidos",
-    "Defesa da África do Sul (BRICS, IBAS)",
-    "Debate: firmeza ou isolamento?"
-   ]
-  },
-  {
-   "t": "Lula diversifica parcerias",
-   "b": "Sem citar Trump, Lula atacou guerras e tarifaços e defendeu a OMC. Fez bilateral com Xi e articulou com Canadá e México uma cooperação trilateral, com cúpula prevista para 2027.",
-   "l": [
-    "Brasil e Canadá abrem negociação comercial",
-    "Recado ao Mercosul (Dec. CMC 32/2000)",
-    "Caso Cherkasov tensiona Brasil–Rússia"
-   ]
+    "Ameaça dos EUA a aviões e açúcar",
+    "Brasil escolhe o litígio na OMC",
+    "TPRM: exame de todos os membros"
+   ],
+   "n": "Multilateralismo como resposta ao tarifaço."
   },
   {
    "t": "Comércio fora da OMC",
-   "b": "Trump firmou acordos com Índia, Vietnã, Indonésia e Argentina. Índia e UE assinaram em 16/12 seu ALC: mais de 90% das vendas europeias com tarifa cortada e diálogo sobre o CBAM.",
+   "b": "Trump fechou acordos com Índia, Vietnã, Indonésia, Argentina e, em 16/12, Colômbia (flores e roupas sem a tarifa de 12,5%). Índia e UE assinaram seu ALC: mais de 90% das vendas europeias com tarifa cortada.",
    "l": [
-    "Índia compete com o Brasil em café e alimentos",
-    "UE–Mercosul ainda espera o Parlamento Europeu",
-    "China habilita mais frigoríficos brasileiros"
-   ],
-   "n": "GATT art. XXIV: ALC deve cobrir 'substancialmente todo o comércio'."
+    "Colômbia abre agro, etanol e lácteos",
+    "Acordo EUA–Colômbia não substitui o TLC de 2012",
+    "Índia compete com o Brasil em alimentos"
+   ]
   },
   {
    "t": "ONU: sucessão e capacetes azuis",
    "b": "O Conselho de Segurança fez 11 votações informais sem achar sucessor para Guterres: Grynspan e Nusseibeh esbarram em vetos. No Golã, fogo israelense matou quatro capacetes azuis nepaleses da UNDOF.",
    "l": [
-    "Art. 97: recomendação do CSNU e nomeação pela AG",
-    "Pode haver secretário-geral interino",
-    "UNDOF (1974) ≠ UNIFIL (1978)"
+    "Art. 97: CSNU recomenda, AG nomeia",
+    "Risco de secretário-geral interino",
+    "UNDOF (Golã) não é UNIFIL (Líbano)"
    ]
   },
   {
-   "t": "Ucrânia e segurança europeia",
-   "b": "A Rússia aceitou pausas de fim de ano, e houve a maior troca de prisioneiros da guerra, mediada por EUA e Emirados. A Alemanha observou pela 1ª vez um exercício nuclear francês.",
+   "t": "Rússia, Ucrânia e Europa",
+   "b": "Houve a maior troca de prisioneiros da guerra e pausas de fim de ano. Em 17/12, a UE adotou o 22º pacote de sanções: 163 listagens, veto a vistos de ex-combatentes e renovação trienal até 2029.",
    "l": [
-    "Troca de prisioneiros não é cessar-fogo",
-    "'Dissuasão avançada' de Macron",
-    "Brasil defende saída negociada e o TNP"
+    "Renovação trienal dribla vetos semestrais",
+    "Alemanha observa exercício nuclear francês",
+    "Caso Cherkasov tensiona Brasil–Rússia"
+   ]
+  },
+  {
+   "t": "Ásia em rearmamento",
+   "b": "O Japão de Takaichi lançou estratégia para conflito prolongado, com orçamento recorde de 66,3 tri de ienes em cinco anos e estudo de submarinos nucleares. A Indonésia criou prova de 10 anos para condenados à morte.",
+   "l": [
+    "Afastamento do art. 9 (pacifismo)",
+    "Temor de invasão de Taiwan",
+    "Archer e Gularte: crise Brasil–Indonésia em 2015"
    ]
   },
   {
    "t": "Oriente Médio",
-   "b": "Drones iranianos atingiram base usada pelos EUA no Kuwait, e o CCG condenou. Em Israel, o governo Eisenkot aprovou 3.104 casas em assentamentos na Cisjordânia, mantendo a linha de Netanyahu.",
+   "b": "Drones iranianos atingiram base usada pelos EUA no Kuwait. Monarquias do Golfo negociam direto com Teerã. Israel aprovou 3.104 casas na Cisjordânia, e o Egito vai treinar a nova polícia de Gaza.",
    "l": [
     "Ormuz como alavanca iraniana",
-    "Res. 2334 (2016): assentamentos sem validade legal",
-    "Brasil defende dois Estados com fronteiras de 1967"
+    "Res. 2334 (2016): assentamentos ilegais",
+    "Board of Peace de Trump em Gaza"
    ]
   },
   {
-   "t": "Venezuela, Colômbia e minerais",
-   "b": "Delcy Rodríguez indultou mais de 1.000 acusados de crimes políticos. A Colômbia rompeu com Cuba e Nicarágua. A Índia abriu sua 1ª fábrica de ímãs de terras raras para depender menos da China.",
+   "t": "Américas",
+   "b": "Delcy Rodríguez indultou mais de mil acusados de crimes políticos, a Colômbia rompeu com Cuba e Nicarágua, e a Argentina entrou em recessão técnica enquanto Milei aprova a 'Lei das Malvinas' na Câmara.",
    "l": [
-    "Presos políticos e normalização",
-    "Guinada da Colômbia rumo aos EUA",
-    "China: ~90% do refino de terras raras"
+    "PIB argentino −1,6% no 3º trimestre",
+    "Lei das Malvinas mira o projeto Sea Lion",
+    "Brasil apoia a soberania argentina nas Malvinas"
    ]
   },
   {
@@ -436,9 +526,9 @@
    "l": [
     "Doral não foi consenso: o Brasil não assinou",
     "Secretário-geral: AG nomeia por recomendação do CSNU (com veto)",
-    "UNDOF é Israel–Síria (Golã); UNIFIL é Líbano",
-    "Extradição: o STF julga, o presidente entrega",
-    "ALC Índia–UE foi assinado, mas ainda depende de ratificação"
+    "Sanções da UE: unanimidade; o Brasil só aplica as do CSNU",
+    "EUA: veto cai com 2/3 de cada Casa; no Brasil, maioria absoluta em sessão conjunta",
+    "Indonésia não aboliu a pena de morte: criou prova de 10 anos"
    ]
   }
  ]
