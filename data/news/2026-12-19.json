@@ -1,0 +1,142 @@
+{
+ "kind": "news",
+ "date": "2026-12-19",
+ "cards": [
+  {
+   "id": "2026-12-19-pj77131951",
+   "pj_guid": "77131951",
+   "podcast": "Petit Journal · Invest 142 · 19 min",
+   "materia": "Economia",
+   "edital": "Economia: economia internacional; 13.9",
+   "titulo": "Petit Journal: o ano que deu errado — guerra com o Irã, juros, ressaca da IA, tarifas e dívida recorde",
+   "resumo": "Episódio de 18/12 com Tanguy Baghdadi e Daniel Sousa. Os tópicos abaixo resumem, com minhas palavras, o que foi discutido; as leituras e opiniões são dos apresentadores.",
+   "topicos": [
+    {
+     "t": "O roteiro previsto para 2026",
+     "b": "No início do ano, o cenário-base era de inflação em queda, cortes de juros pelo Fed (o banco central dos EUA) abrindo espaço para cortes no resto do mundo e a inteligência artificial puxando as bolsas. Quase nada disso se confirmou."
+    },
+    {
+     "t": "A guerra com o Irã mudou tudo",
+     "b": "O ataque dos EUA ao Irã, entre o fim de fevereiro e o início de março, e o fechamento do Estreito de Ormuz fizeram a energia disparar. A inflação voltou a subir, os juros subiram em vez de cair, o dólar se valorizou e os emergentes perderam espaço para cortar juros."
+    },
+    {
+     "t": "Ressaca da inteligência artificial",
+     "b": "Em vez de alta contínua, as ações do setor caíram e cresceu a desconfiança de bolha. Para os apresentadores, investidores já hesitam em pôr mais dinheiro num setor que consome muito capital, e o crédito para a IA deve seguir mais curto em 2027."
+    },
+    {
+     "t": "Tarifas: o comércio se reorganizou",
+     "b": "O tarifaço de Trump afetou menos o comércio do que se temia: a China vendeu menos aos EUA, mas os EUA passaram a comprar mais de Taiwan, Vietnã e outros. O resultado é um comércio menos eficiente e mais caro, que ajuda a explicar a inflação, e uma reindustrialização americana ainda duvidosa."
+    },
+    {
+     "t": "Dívida global em recorde",
+     "b": "Segundo os números citados, a dívida pública e privada chegou a cerca de US$ 372 trilhões no 3º trimestre (perto de 300% do PIB mundial), e os juros pagos subiram para quase 3% do PIB global. Juros altos aceleraram o endividamento além do previsto."
+    },
+    {
+     "t": "Imprevisibilidade e 2027",
+     "b": "O ano começou com a ação dos EUA na Venezuela, em janeiro, e seguiu com a guerra contra o Irã. Os apresentadores lembram que previsões econômicas são só expectativas e citam o risco de uma ação americana contra Cuba como incerteza para 2027."
+    }
+   ],
+   "porque": "É uma revisão do ano pelo lado da economia internacional: choque de oferta de energia, reação dos bancos centrais, valorização do dólar e seus efeitos sobre emergentes, reorganização das cadeias de comércio sob tarifas e endividamento global. O Brasil foi afetado diretamente: o petróleo caro levou o governo a criar e prorrogar o imposto de 12% sobre a exportação de óleo bruto, e juros externos altos limitam a política monetária brasileira.",
+   "ce": {
+    "s": "O Estreito de Ormuz liga o Golfo Pérsico ao Golfo de Omã e, antes da guerra de 2026, por ele passava cerca de um quinto do petróleo consumido no mundo.",
+    "ans": "C",
+    "exp": "Correto. Passavam por Ormuz cerca de 20 milhões de barris por dia, perto de 20% do consumo mundial, além de quase um quinto do GNL comercializado. Por isso o fechamento do estreito provocou o choque de energia de 2026."
+   },
+   "img": "https://d3wo5wojvuv7l.cloudfront.net/t_rss_itunes_square_1400/images.spreaker.com/original/00abc407024f7578d01ec6636bef5913.jpg",
+   "imgCredit": "Arte: Petit Journal",
+   "url": "https://www.spreaker.com/episode/o-ano-que-deu-errado-invest-142--77131951",
+   "fonte": "Petit Journal (podcast) · tópicos escritos a partir do episódio",
+   "curso": false
+  },
+  {
+   "id": "2026-12-19-1",
+   "materia": "Política Internacional",
+   "edital": "13.1; 13.2; 2",
+   "titulo": "Sem acordo sobre o sucessor de Guterres, Conselho de Segurança vai indicar uma secretária-geral interina, fato inédito desde 1961",
+   "resumo": "Em 18/12, diplomatas informaram que o Conselho de Segurança vai indicar um chefe interino para a ONU, porque nenhum dos sete candidatos escapou dos vetos dos cinco membros permanentes em 11 votações desde julho, e o mandato de António Guterres termina em 31/12. A favorita é Catherine Pollard, subsecretária-geral de Gestão. O nome deve ser discutido no Conselho na segunda (21/12) e confirmado pela Assembleia Geral. Segundo o embaixador do Panamá, o interino pode ficar dois meses, prorrogáveis, e é a primeira vez desde 1961 que a ONU fica sem um sucessor imediato.",
+   "porque": "Mostra na prática o art. 97 da Carta: a Assembleia Geral nomeia o secretário-geral, mas só depois da recomendação do Conselho, onde vale o veto. A rivalidade entre EUA, China e Rússia, que já trava a resposta a guerras, agora atinge a própria chefia da organização. O tema conversa com a defesa brasileira da reforma do Conselho de Segurança (G4) e de um processo de escolha mais transparente, num momento em que a ONU também enfrenta crise de orçamento.",
+   "fonte": "The Kyiv Independent (com informações de diplomatas na ONU)",
+   "url": "https://kyivindependent.com/un-security-council-to-appoint-caretaker-after-failing-to-agree-on-new-secretary-general-diplomats-say/",
+   "img": "https://assets.kyivindependent.com/content/images/2026/12/GettyImages-1971230739_20261219-021629_20261219-021643-16x9.jpg",
+   "imgCredit": "Foto: The Kyiv Independent / Getty Images",
+   "ce": {
+    "s": "Pela Carta da ONU, o secretário-geral é nomeado pela Assembleia Geral mediante recomendação do Conselho de Segurança, e essa recomendação está sujeita ao veto dos membros permanentes.",
+    "ans": "C",
+    "exp": "Correto (art. 97 da Carta). Como nenhum candidato escapou dos vetos dos P5 em 2026, o Conselho optou por um interino, que também passa pela Assembleia Geral."
+   },
+   "curso": false
+  },
+  {
+   "id": "2026-12-19-2",
+   "materia": "Política Internacional",
+   "edital": "13.14–13.15; 13.1; 2",
+   "titulo": "Conselho de Segurança aprova saída gradual da UNIFIL do Líbano ao longo de 2027, depois de quase cinco décadas",
+   "resumo": "Em 18/12, o Conselho de Segurança aprovou uma resolução proposta pela França e negociada com os EUA. O mandato da UNIFIL, criada em 1978 após a invasão israelense do sul do Líbano, acaba em 31/12, mas a retirada será faseada e dependerá da situação de segurança ao longo de 2027. Nesse período, os capacetes azuis continuam ajudando o Exército libanês na desminagem ao sul do rio Litani e fazendo a ligação com o Exército israelense. A resolução não define o que vem depois: pede uma decisão sobre o apoio multilateral até o fim de março, enquanto os EUA querem que o mecanismo trilateral EUA–Líbano–Israel seja o canal principal. O premiê libanês Nawaf Salam disse que o texto ficou aquém do esperado, e o Hezbollah o rejeitou.",
+   "porque": "É um caso típico de fim de operação de paz em contexto de guerra (Israel e Hezbollah voltaram a se enfrentar em março) e mostra a pressão dos EUA para reduzir missões da ONU. O Brasil tem laço direto: comandou de 2011 a 2020 a Força-Tarefa Marítima da UNIFIL, a primeira força naval de uma operação de paz da ONU, e abriga a maior comunidade de origem libanesa do mundo. Liga operações de paz, Oriente Médio e a crise do multilateralismo.",
+   "fonte": "RTÉ (com Reuters)",
+   "url": "https://www.rte.ie/news/world/2026/1218/1603450-unifil-lebanon/",
+   "img": "https://www.rte.ie/images/00258bbc-1600.jpg",
+   "imgCredit": "Foto: RTÉ / Getty Images",
+   "ce": {
+    "s": "A UNIFIL foi criada em 1978, depois da invasão israelense do sul do Líbano, e o Brasil comandou sua Força-Tarefa Marítima, primeira força naval de uma operação de paz da ONU.",
+    "ans": "C",
+    "exp": "Correto. A Força-Tarefa Marítima foi criada em 2006, depois da guerra entre Israel e Hezbollah, e a Marinha do Brasil a comandou de 2011 a 2020."
+   },
+   "curso": false
+  },
+  {
+   "id": "2026-12-19-3",
+   "materia": "Economia",
+   "edital": "13.8; 10.1; 13.3",
+   "titulo": "China confirma que vai prorrogar a trégua comercial com os EUA, que venceria em janeiro",
+   "resumo": "Em 17/12, a porta-voz do Ministério do Comércio chinês, Huang Ling, disse que as equipes dos dois países vão prorrogar os arranjos fechados nas consultas de Kuala Lumpur. Foi a primeira confirmação de Pequim depois de Trump anunciar a extensão na semana anterior. A trégua, iniciada em 2025 quando Trump ameaçava tarifas de até 145%, suspende as tarifas mais altas contra a China, que se comprometeu a comprar mais produtos agrícolas americanos. Os problemas de fundo continuam: os EUA querem que a China volte a exportar terras raras normalmente, e a China quer o fim das restrições americanas à venda de chips.",
+   "porque": "A relação EUA–China é o eixo da economia mundial e da disputa tecnológica (chips, terras raras, IA). Para o Brasil, o efeito é direto: compras chinesas de soja e outros produtos agrícolas americanos competem com o agro brasileiro, e a China é o maior parceiro comercial do país. Liga comércio internacional, a crise das regras da OMC e a rivalidade entre grandes potências.",
+   "fonte": "The Philadelphia Inquirer (Associated Press)",
+   "url": "https://www.inquirer.com/news/nation-world/china-extending-trade-truce-united-states-20261217.html",
+   "img": "https://www.inquirer.com/resizer/v2/4YRZHXDARJ2DHKQE6HLITZBKEA.jpg?auth=63a36c8813c2e11732a0453ab3f074d123369644bc4b37bec14176c2c60af143&width=760&height=507&smart=true",
+   "imgCredit": "Foto: The Philadelphia Inquirer / AP",
+   "ce": {
+    "s": "Pela trégua comercial entre EUA e China, Washington suspendeu suas tarifas mais altas sobre produtos chineses e Pequim se comprometeu a comprar mais produtos agrícolas americanos, concorrentes diretos das exportações brasileiras.",
+    "ans": "C",
+    "exp": "Correto. A trégua, prorrogada várias vezes desde 2025, combina suspensão de tarifas com compras agrícolas chinesas, sobretudo soja, em que EUA e Brasil disputam o mercado chinês."
+   },
+   "curso": false
+  },
+  {
+   "id": "2026-12-19-4",
+   "materia": "Política Internacional",
+   "edital": "13.4; 13.9",
+   "titulo": "Fundo de perdas e danos do clima aprova seus primeiros pagamentos: US$ 83,6 milhões para cinco países",
+   "resumo": "Em 17/12, numa reunião do conselho nas Filipinas, o Fundo de Resposta a Perdas e Danos aprovou US$ 83,6 milhões para Armênia, Somália, Jamaica, Costa do Marfim e Vanuatu. O dinheiro vai para reconstruir infraestrutura, recuperar meios de vida e reassentar pessoas deslocadas por desastres climáticos. O fundo foi criado na COP27, em 2022, depois de anos de pressão dos países em desenvolvimento, mas as contribuições demoraram e nada havia sido pago até agora. Organizações da sociedade civil lembram que os pedidos já somam US$ 2,9 bilhões, e que o pacote cobre menos de 3% disso.",
+   "porque": "Perdas e danos é o terceiro pilar do regime do clima, ao lado da mitigação e da adaptação, e expressa o princípio das responsabilidades comuns, porém diferenciadas. O Brasil, que presidiu a COP30 em Belém (2025), defende mais financiamento dos países ricos e se apresenta como ponte entre Norte e Sul. O tamanho do pacote mostra a distância entre compromissos e recursos, tema recorrente de meio ambiente e governança global na prova.",
+   "fonte": "The Korea Times (AFP)",
+   "url": "https://koreatimes.co.kr/world/20261217/climate-loss-and-damage-fund-approves-historic-first-payments",
+   "img": "https://newsimg.koreatimes.co.kr/2026/12/17/e2b0c377-727c-48d2-abbe-422385ec2aed.jpg",
+   "imgCredit": "Foto: The Korea Times / AFP-Yonhap",
+   "ce": {
+    "s": "O Fundo de Resposta a Perdas e Danos foi criado na COP27, em Sharm el-Sheikh, para apoiar países em desenvolvimento particularmente vulneráveis aos efeitos adversos da mudança do clima.",
+    "ans": "C",
+    "exp": "Correto. A criação foi decidida na COP27 (2022) e a operacionalização na COP28 (2023). Os primeiros pagamentos só foram aprovados em dezembro de 2026."
+   },
+   "curso": false
+  },
+  {
+   "id": "2026-12-19-5",
+   "materia": "Política Internacional",
+   "edital": "13.1; 13.10; 13.8",
+   "titulo": "Japão e Taiwan assinam acordo econômico sobre chips e IA, e a China protesta: 'parem de cruzar a linha'",
+   "resumo": "Em 16/12, em Tóquio, Taiwan e Japão assinaram um Acordo-Quadro Econômico para cooperar em semicondutores, inteligência artificial e resiliência das cadeias de suprimento. Como os dois não têm relações diplomáticas formais, quem assinou foram as entidades quase governamentais que cuidam da relação. O comércio bilateral foi de US$ 84,9 bilhões em 2025. Em 17/12, a China apresentou protesto formal, e o porta-voz da chancelaria, Guo Jiakun, cobrou de Tóquio o respeito ao princípio de 'uma só China'. O episódio agrava a crise sino-japonesa aberta no fim de 2025 pelas falas da premiê Sanae Takaichi sobre um ataque chinês a Taiwan, que levou Pequim a retaliar, inclusive com restrições a terras raras.",
+   "porque": "Taiwan está no centro da rivalidade na Ásia e das cadeias de chips. O acordo mostra como parceiros dos EUA aprofundam laços econômicos com Taipé sem reconhecê-la formalmente, e como a China responde com pressão econômica. O Brasil reconhece apenas a República Popular da China (desde 1974) e é afetado pela disputa de terras raras e semicondutores. Liga Ásia, segurança internacional e cadeias produtivas.",
+   "fonte": "The Korea Times (Reuters) e chancelaria chinesa",
+   "url": "https://koreatimes.co.kr/world/20261216/taiwan-japan-sign-economic-pact-covering-semiconductors-ai",
+   "img": "https://newsimg.koreatimes.co.kr/2026/12/16/448fc536-3927-40d1-8259-67908fca5558.jpg",
+   "imgCredit": "Foto: The Korea Times / Reuters-Yonhap",
+   "ce": {
+    "s": "Japão e Taiwan não mantêm relações diplomáticas formais desde 1972, quando Tóquio reconheceu a República Popular da China; por isso o acordo de 2026 foi firmado por entidades quase governamentais.",
+    "ans": "C",
+    "exp": "Correto. Com a normalização sino-japonesa de 1972, Tóquio rompeu com Taipé. A relação passou a correr por escritórios não oficiais, como a Associação Japão–Taiwan."
+   },
+   "curso": false
+  }
+ ]
+}

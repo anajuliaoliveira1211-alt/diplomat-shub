@@ -5,7 +5,7 @@
  "edital": "13",
  "week": "2026-W51",
  "notionUrl": "",
- "updatedAt": "2026-12-18",
+ "updatedAt": "2026-12-19",
  "items": [
   {
    "id": "c1",
@@ -439,12 +439,108 @@
    "q": "O que diz a lei indonésia sobre pena de morte aprovada em 17/12/2026?",
    "a": "Cria período de prova de 10 anos e novas regras de clemência; a execução só ocorre se houver novo crime grave nesse prazo.",
    "exp": "Não abole a pena. Em 2015, a Indonésia executou os brasileiros Marco Archer e Rodrigo Gularte, o que gerou crise diplomática."
+  },
+  {
+   "id": "c30",
+   "t": "c",
+   "s": "A guerra entre EUA e Irã em 2026 levou bancos centrais a cortar juros mais rápido, porque a alta do petróleo reduziu a atividade econômica.",
+   "ans": "E",
+   "exp": "Errado (relação invertida). O choque de energia reacelerou a inflação, e os juros subiram em vez de cair.",
+   "trap": 2,
+   "ctx": "Petit Journal: o ano que deu errado — guerra com o Irã, juros, ressaca da IA, tarifas e dívida recorde"
+  },
+  {
+   "id": "f30",
+   "t": "f",
+   "q": "Qual foi o 'erro de roteiro' de 2026 segundo o Petit Invest 142?",
+   "a": "A guerra dos EUA contra o Irã e o fechamento de Ormuz: inflação e juros subiram em vez de cair.",
+   "exp": "O choque de energia derrubou o cenário-base de juros em queda e alta puxada pela IA."
+  },
+  {
+   "id": "c31",
+   "t": "c",
+   "s": "Pela Carta da ONU, o Conselho de Segurança nomeia o secretário-geral, cabendo à Assembleia Geral apenas homologar a escolha.",
+   "ans": "E",
+   "exp": "Errado. É o contrário: a AG nomeia, mediante recomendação do Conselho (art. 97). O veto dos P5 incide na recomendação.",
+   "trap": 2,
+   "ctx": "Sem acordo sobre o sucessor de Guterres, Conselho de Segurança vai indicar uma secretária-geral interina, fato inédito desde 1961"
+  },
+  {
+   "id": "f31",
+   "t": "f",
+   "q": "Como a ONU vai lidar com o fim do mandato de Guterres sem sucessor?",
+   "a": "O Conselho vai indicar um secretário-geral interino (favorita: Catherine Pollard), confirmado pela Assembleia Geral.",
+   "exp": "Primeira vez desde 1961 sem sucessor imediato. Art. 97: a AG nomeia com recomendação do CSNU."
+  },
+  {
+   "id": "c32",
+   "t": "c",
+   "s": "A resolução de dezembro de 2026 prorrogou o mandato da UNIFIL por mais um ano completo, até o fim de 2027.",
+   "ans": "E",
+   "exp": "Errado. O mandato termina em 31/12/2026; o que se estende por 2027 é a retirada faseada, com funções limitadas.",
+   "trap": 6,
+   "ctx": "Conselho de Segurança aprova saída gradual da UNIFIL do Líbano ao longo de 2027, depois de quase cinco décadas"
+  },
+  {
+   "id": "f32",
+   "t": "f",
+   "q": "O que a resolução do CSNU de 18/12/2026 decidiu sobre a UNIFIL?",
+   "a": "Mandato acaba em 31/12/2026; retirada faseada ao longo de 2027, com funções limitadas (desminagem, ligação).",
+   "exp": "Decisão sobre o apoio multilateral futuro até março de 2027. O Brasil comandou a FTM-UNIFIL de 2011 a 2020."
+  },
+  {
+   "id": "c33",
+   "t": "c",
+   "s": "A trégua comercial EUA–China resolveu as disputas sobre terras raras e chips, que deixaram de ser pontos de atrito entre os dois países.",
+   "ans": "E",
+   "exp": "Errado. A trégua suspende tarifas e prevê compras agrícolas, mas terras raras e restrições a chips continuam sem solução.",
+   "trap": 5,
+   "ctx": "China confirma que vai prorrogar a trégua comercial com os EUA, que venceria em janeiro"
+  },
+  {
+   "id": "f33",
+   "t": "f",
+   "q": "O que prevê a trégua comercial EUA–China confirmada por Pequim em 17/12?",
+   "a": "Prorrogar os arranjos de Kuala Lumpur: tarifas altas suspensas e compras agrícolas chinesas.",
+   "exp": "Seguem em aberto terras raras (pedido dos EUA) e restrições a chips (pedido da China)."
+  },
+  {
+   "id": "c34",
+   "t": "c",
+   "s": "O fundo de perdas e danos aprovou em dezembro de 2026 recursos suficientes para atender a todos os pedidos de países em desenvolvimento já apresentados.",
+   "ans": "E",
+   "exp": "Errado. Os US$ 83,6 milhões cobrem menos de 3% dos US$ 2,9 bilhões pedidos.",
+   "trap": 1,
+   "ctx": "Fundo de perdas e danos do clima aprova seus primeiros pagamentos: US$ 83,6 milhões para cinco países"
+  },
+  {
+   "id": "f34",
+   "t": "f",
+   "q": "Quem recebeu os primeiros pagamentos do fundo de perdas e danos (dez/2026)?",
+   "a": "Armênia, Somália, Jamaica, Costa do Marfim e Vanuatu: US$ 83,6 milhões no total.",
+   "exp": "Fundo criado na COP27 (2022). Pedidos somam US$ 2,9 bi: o pacote cobre menos de 3%."
+  },
+  {
+   "id": "c35",
+   "t": "c",
+   "s": "O acordo econômico entre Japão e Taiwan de 2026 foi assinado pelos governos dos dois países, que mantêm relações diplomáticas plenas.",
+   "ans": "E",
+   "exp": "Errado. Não há relações diplomáticas formais desde 1972; o acordo foi firmado por entidades quase governamentais.",
+   "trap": 4,
+   "ctx": "Japão e Taiwan assinam acordo econômico sobre chips e IA, e a China protesta: 'parem de cruzar a linha'"
+  },
+  {
+   "id": "f35",
+   "t": "f",
+   "q": "Por que a China protestou contra o acordo Japão–Taiwan de 16/12/2026?",
+   "a": "Por ver violação do princípio de 'uma só China' num acordo sobre chips e IA.",
+   "exp": "Assinado por entidades quase governamentais, já que Japão e Taiwan não têm laços formais desde 1972."
   }
  ],
  "resumo": [
   {
    "k": "capa",
-   "b": "G20 de Miami, Brasil fora de Doral e na OMC, ONU sem sucessor, sanções à Rússia e Japão"
+   "b": "G20 de Miami, Brasil fora de Doral, ONU sem secretário-geral, UNIFIL e sanções à Rússia"
   },
   {
    "t": "G20 em Miami (14–15/12)",
@@ -452,7 +548,7 @@
    "l": [
     "Trump–Xi como centro político",
     "Turquia volta à fila do F-35",
-    "Brasil e Canadá abrem negociação comercial"
+    "Brasil, Canadá e México: pacto contra o crime organizado"
    ],
    "n": "Lula articulou cooperação trilateral com Canadá e México."
   },
@@ -468,20 +564,29 @@
   },
   {
    "t": "Comércio fora da OMC",
-   "b": "Trump fechou acordos com Índia, Vietnã, Indonésia, Argentina e, em 16/12, Colômbia (flores e roupas sem a tarifa de 12,5%). Índia e UE assinaram seu ALC: mais de 90% das vendas europeias com tarifa cortada.",
+   "b": "Trump fechou acordos com Índia, Argentina e, em 16/12, Colômbia. Índia e UE assinaram seu ALC. A China confirmou a prorrogação da trégua com os EUA, e Japão e Taiwan firmaram acordo sobre chips e IA.",
    "l": [
-    "Colômbia abre agro, etanol e lácteos",
-    "Acordo EUA–Colômbia não substitui o TLC de 2012",
-    "Índia compete com o Brasil em alimentos"
+    "Trégua EUA–China: tarifas suspensas e soja",
+    "Terras raras e chips seguem sem solução",
+    "China protesta contra o acordo Japão–Taiwan"
    ]
   },
   {
-   "t": "ONU: sucessão e capacetes azuis",
-   "b": "O Conselho de Segurança fez 11 votações informais sem achar sucessor para Guterres: Grynspan e Nusseibeh esbarram em vetos. No Golã, fogo israelense matou quatro capacetes azuis nepaleses da UNDOF.",
+   "t": "ONU sem secretário-geral",
+   "b": "Após 11 votações sem consenso entre os P5, o Conselho de Segurança vai indicar uma interina (favorita: Catherine Pollard) para quando Guterres sair, em 31/12. É a primeira vez desde 1961 sem sucessor imediato.",
    "l": [
     "Art. 97: CSNU recomenda, AG nomeia",
-    "Risco de secretário-geral interino",
-    "UNDOF (Golã) não é UNIFIL (Líbano)"
+    "Veto dos P5 trava a recomendação",
+    "Interino por 2 meses, prorrogáveis"
+   ]
+  },
+  {
+   "t": "Capacetes azuis: UNIFIL e UNDOF",
+   "b": "Em 18/12, o CSNU aprovou a saída faseada da UNIFIL ao longo de 2027; o mandato acaba em 31/12. No Golã, fogo israelense matou quatro capacetes azuis nepaleses da UNDOF, cujo mandato foi renovado.",
+   "l": [
+    "UNIFIL (Líbano) não é UNDOF (Golã)",
+    "Brasil comandou a FTM-UNIFIL (2011–2020)",
+    "Futuro apoio ao Líbano decidido até março"
    ]
   },
   {
@@ -494,29 +599,20 @@
    ]
   },
   {
-   "t": "Ásia em rearmamento",
-   "b": "O Japão de Takaichi lançou estratégia para conflito prolongado, com orçamento recorde de 66,3 tri de ienes em cinco anos e estudo de submarinos nucleares. A Indonésia criou prova de 10 anos para condenados à morte.",
+   "t": "Ásia, Golfo e clima",
+   "b": "O Japão de Takaichi lançou estratégia para conflito prolongado e orçamento militar recorde. Monarquias do Golfo negociam com Teerã. O fundo de perdas e danos aprovou seus primeiros US$ 83,6 milhões.",
    "l": [
     "Afastamento do art. 9 (pacifismo)",
-    "Temor de invasão de Taiwan",
-    "Archer e Gularte: crise Brasil–Indonésia em 2015"
-   ]
-  },
-  {
-   "t": "Oriente Médio",
-   "b": "Drones iranianos atingiram base usada pelos EUA no Kuwait. Monarquias do Golfo negociam direto com Teerã. Israel aprovou 3.104 casas na Cisjordânia, e o Egito vai treinar a nova polícia de Gaza.",
-   "l": [
     "Ormuz como alavanca iraniana",
-    "Res. 2334 (2016): assentamentos ilegais",
-    "Board of Peace de Trump em Gaza"
+    "Perdas e danos: fundo da COP27"
    ]
   },
   {
-   "t": "Américas",
-   "b": "Delcy Rodríguez indultou mais de mil acusados de crimes políticos, a Colômbia rompeu com Cuba e Nicarágua, e a Argentina entrou em recessão técnica enquanto Milei aprova a 'Lei das Malvinas' na Câmara.",
+   "t": "Economia e Américas",
+   "b": "O Petit Invest resumiu 2026: guerra com o Irã, inflação e juros em alta, ressaca da IA e dívida global recorde. A Argentina entrou em recessão técnica, e a Colômbia rompeu com Cuba e Nicarágua.",
    "l": [
+    "Choque de energia inverteu os juros",
     "PIB argentino −1,6% no 3º trimestre",
-    "Lei das Malvinas mira o projeto Sea Lion",
     "Brasil apoia a soberania argentina nas Malvinas"
    ]
   },
@@ -526,9 +622,9 @@
    "l": [
     "Doral não foi consenso: o Brasil não assinou",
     "Secretário-geral: AG nomeia por recomendação do CSNU (com veto)",
+    "UNIFIL: o mandato acaba em 2026; só a retirada vai até 2027",
     "Sanções da UE: unanimidade; o Brasil só aplica as do CSNU",
-    "EUA: veto cai com 2/3 de cada Casa; no Brasil, maioria absoluta em sessão conjunta",
-    "Indonésia não aboliu a pena de morte: criou prova de 10 anos"
+    "Fundo de perdas e danos: criado na COP27, pagou só em 2026"
    ]
   }
  ]
