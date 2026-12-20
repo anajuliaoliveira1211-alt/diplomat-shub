@@ -5,7 +5,7 @@
  "edital": "13",
  "week": "2026-W51",
  "notionUrl": "",
- "updatedAt": "2026-12-19",
+ "updatedAt": "2026-12-20",
  "items": [
   {
    "id": "c1",
@@ -535,12 +535,131 @@
    "q": "Por que a China protestou contra o acordo Japão–Taiwan de 16/12/2026?",
    "a": "Por ver violação do princípio de 'uma só China' num acordo sobre chips e IA.",
    "exp": "Assinado por entidades quase governamentais, já que Japão e Taiwan não têm laços formais desde 1972."
+  },
+  {
+   "id": "c36",
+   "t": "c",
+   "s": "Audo Faleiro é diplomata de carreira e foi escolhido por Lula por indicação direta do chanceler Mauro Vieira, que seguirá como assessor especial.",
+   "ans": "E",
+   "exp": "Errado. Faleiro substituirá Vieira, que deixa o comando do Itamaraty; ele é próximo de Celso Amorim, não indicado por Vieira.",
+   "trap": 4,
+   "ctx": "Lula escolhe Audo Faleiro, braço direito de Celso Amorim, para comandar o Itamaraty a partir de 2027"
+  },
+  {
+   "id": "f36",
+   "t": "f",
+   "q": "Quem Lula escolheu para chefiar o Itamaraty a partir de 2027?",
+   "a": "Audo Faleiro, assessor-chefe adjunto da Assessoria Especial da Presidência.",
+   "exp": "Próximo de Celso Amorim; substituirá Mauro Vieira (informação de 18/12, por fontes)."
+  },
+  {
+   "id": "c37",
+   "t": "c",
+   "s": "O Itamaraty confirmou que o presidente Lula ofereceu ao governo dos EUA acolher no Brasil dirigentes cubanos para evitar uma intervenção militar na ilha.",
+   "ans": "E",
+   "exp": "Errado. O Itamaraty negou: disse que as afirmações do jornal ABC 'carecem de fundamento'.",
+   "trap": 3,
+   "ctx": "EUA apertam o cerco a Cuba com plano militar e oferta de exílio, e Itamaraty nega ter proposto asilo a dirigentes cubanos"
+  },
+  {
+   "id": "f37",
+   "t": "f",
+   "q": "Como o Itamaraty reagiu à reportagem do ABC sobre asilo a dirigentes cubanos?",
+   "a": "Negou: disse que as afirmações 'carecem de fundamento'.",
+   "exp": "O ABC dizia que Lula teria proposto a Rubio acolher Díaz-Canel e Raúl Castro no Brasil."
+  },
+  {
+   "id": "c38",
+   "t": "c",
+   "s": "Os ataques com drones a navios perto do canal de Sulina ocorreram em águas da Bulgária, país que não integra a OTAN.",
+   "ans": "E",
+   "exp": "Errado. O canal de Sulina fica na Romênia, e tanto Romênia quanto Bulgária são membros da OTAN.",
+   "trap": 4,
+   "ctx": "Drones atingem três navios mercantes perto do canal de Sulina, na Romênia, principal rota de exportação de grãos da Ucrânia"
+  },
+  {
+   "id": "f38",
+   "t": "f",
+   "q": "Por que o canal de Sulina é estratégico para a Ucrânia?",
+   "a": "Liga o Danúbio ao Mar Negro e virou a principal rota de exportação de grãos ucranianos.",
+   "exp": "Desde outubro, 18 navios foram atingidos por drones perto das águas da Romênia e da Bulgária."
+  },
+  {
+   "id": "c39",
+   "t": "c",
+   "s": "Na guerra civil do Iêmen, os houthis são apoiados pela Arábia Saudita, que combate as forças do governo internacionalmente reconhecido.",
+   "ans": "E",
+   "exp": "Errado. É o contrário: os houthis são alinhados ao Irã, e a Arábia Saudita lidera a coalizão que apoia o governo reconhecido.",
+   "trap": 2,
+   "ctx": "Houthis dizem ter atacado refinarias e usinas na Arábia Saudita, e guerra no Iêmen se espalha pelo Mar Vermelho"
+  },
+  {
+   "id": "f39",
+   "t": "f",
+   "q": "Que alvos os houthis disseram ter atacado na Arábia Saudita em 18/12/2026?",
+   "a": "Refinaria de Riad, usinas em Jazan e a planta de gás de Hawiyah.",
+   "exp": "Riad confirmou ataques a instalações elétricas em Jazan; não há confirmação independente das refinarias."
+  },
+  {
+   "id": "c40",
+   "t": "c",
+   "s": "O naufrágio de Lampedusa em 18/12/2026 ocorreu na rota do Mediterrâneo Oriental, entre a Turquia e a Grécia.",
+   "ans": "E",
+   "exp": "Errado. O bote saiu de Zuwara, na Líbia, rumo à Itália: é a rota do Mediterrâneo Central.",
+   "trap": 6,
+   "ctx": "Naufrágio perto de Lampedusa mata ao menos 15 migrantes, sete deles crianças, no Dia Internacional dos Migrantes"
+  },
+  {
+   "id": "f40",
+   "t": "f",
+   "q": "Qual rota migratória liga a Líbia a Lampedusa e por que ela chama atenção?",
+   "a": "O Mediterrâneo Central, uma das rotas mais letais do mundo.",
+   "exp": "Em 18/12 (Dia Internacional dos Migrantes), ao menos 15 morreram, sete deles crianças."
+  },
+  {
+   "id": "m1",
+   "t": "m",
+   "q": "Qual fato da semana de 14 a 20/12/2026 ilustra o art. 97 da Carta da ONU (Edital 13.1)?",
+   "opts": [
+    "A indicação de uma secretária-geral interina porque o Conselho de Segurança não chegou a uma recomendação",
+    "A saída faseada da UNIFIL do Líbano ao longo de 2027",
+    "O 22º pacote de sanções da União Europeia contra a Rússia",
+    "Os primeiros pagamentos do fundo de perdas e danos"
+   ],
+   "ans": 0,
+   "exp": "O art. 97 prevê que a Assembleia Geral nomeia o secretário-geral mediante recomendação do Conselho de Segurança, onde vale o veto dos P5."
+  },
+  {
+   "id": "m2",
+   "t": "m",
+   "q": "Qual das notícias da semana se relaciona mais diretamente com a defesa brasileira do multilateralismo comercial (Edital 13.8)?",
+   "opts": [
+    "As mais de 50 perguntas que o Brasil enviou aos EUA na revisão de política comercial da OMC",
+    "A estratégia japonesa para um conflito prolongado",
+    "Os ataques dos houthis à infraestrutura de energia saudita",
+    "O naufrágio de migrantes perto de Lampedusa"
+   ],
+   "ans": 0,
+   "exp": "No exame de política comercial (TPRM) dos EUA, o Brasil levou à OMC a crítica às tarifas usadas como arma de pressão política."
+  },
+  {
+   "id": "m3",
+   "t": "m",
+   "q": "Que par de notícias da semana mostra a guerra afetando rotas de comércio de commodities (Edital 13.8 e 16)?",
+   "opts": [
+    "Drones contra navios perto do canal de Sulina e ataques houthis a refinarias sauditas",
+    "Troca de chanceler no Brasil e indicação de secretária-geral interina na ONU",
+    "Acordo Japão–Taiwan e recessão técnica na Argentina",
+    "Fundo de perdas e danos e Declaração de Doral"
+   ],
+   "ans": 0,
+   "exp": "O Danúbio escoa grãos ucranianos, e o Golfo e o Mar Vermelho concentram petróleo e fretes: ataques ali mexem com preços mundiais."
   }
  ],
  "resumo": [
   {
    "k": "capa",
-   "b": "G20 de Miami, Brasil fora de Doral, ONU sem secretário-geral, UNIFIL e sanções à Rússia"
+   "b": "G20 de Miami, Brasil fora de Doral, ONU sem chefe, novo chanceler e cerco a Cuba"
   },
   {
    "t": "G20 em Miami (14–15/12)",
@@ -590,31 +709,33 @@
    ]
   },
   {
-   "t": "Rússia, Ucrânia e Europa",
-   "b": "Houve a maior troca de prisioneiros da guerra e pausas de fim de ano. Em 17/12, a UE adotou o 22º pacote de sanções: 163 listagens, veto a vistos de ex-combatentes e renovação trienal até 2029.",
+   "t": "Rússia, Ucrânia e Mar Negro",
+   "b": "Maior troca de prisioneiros da guerra e pausas de fim de ano. A UE adotou o 22º pacote de sanções, renovável até 2029. Em 18/12, drones atingiram três navios perto do canal de Sulina, na Romênia.",
    "l": [
-    "Renovação trienal dribla vetos semestrais",
-    "Alemanha observa exercício nuclear francês",
+    "Sulina: principal saída de grãos ucranianos",
+    "18 navios atingidos desde outubro",
     "Caso Cherkasov tensiona Brasil–Rússia"
+   ],
+   "n": "Romênia e Bulgária são da OTAN."
+  },
+  {
+   "t": "Golfo, Ásia, clima e migrações",
+   "b": "Houthis atacaram energia saudita, e Riad bombardeou Sanaa. O Japão lançou estratégia para conflito prolongado. O fundo de perdas e danos pagou US$ 83,6 mi. Em Lampedusa, 15 migrantes morreram em 18/12.",
+   "l": [
+    "Iêmen: guerra por procuração Arábia Saudita x Irã",
+    "Japão se afasta do pacifismo do art. 9",
+    "Mediterrâneo Central: rota mais letal"
    ]
   },
   {
-   "t": "Ásia, Golfo e clima",
-   "b": "O Japão de Takaichi lançou estratégia para conflito prolongado e orçamento militar recorde. Monarquias do Golfo negociam com Teerã. O fundo de perdas e danos aprovou seus primeiros US$ 83,6 milhões.",
+   "t": "Brasil e Américas",
+   "b": "Lula escolheu Audo Faleiro, próximo de Amorim, para suceder Mauro Vieira em 2027. Os EUA ampliam a pressão sobre Cuba, e o Itamaraty negou ter oferecido asilo a dirigentes cubanos. A Argentina entrou em recessão.",
    "l": [
-    "Afastamento do art. 9 (pacifismo)",
-    "Ormuz como alavanca iraniana",
-    "Perdas e danos: fundo da COP27"
-   ]
-  },
-  {
-   "t": "Economia e Américas",
-   "b": "O Petit Invest resumiu 2026: guerra com o Irã, inflação e juros em alta, ressaca da IA e dívida global recorde. A Argentina entrou em recessão técnica, e a Colômbia rompeu com Cuba e Nicarágua.",
-   "l": [
-    "Choque de energia inverteu os juros",
-    "PIB argentino −1,6% no 3º trimestre",
-    "Brasil apoia a soberania argentina nas Malvinas"
-   ]
+    "Faleiro: continuidade da linha Amorim",
+    "Cuba: plano militar e oferta de exílio",
+    "PIB argentino −1,6% no 3º trimestre"
+   ],
+   "n": "Não intervenção e asilo: princípios da PEB em teste."
   },
   {
    "k": "fim",
@@ -623,8 +744,8 @@
     "Doral não foi consenso: o Brasil não assinou",
     "Secretário-geral: AG nomeia por recomendação do CSNU (com veto)",
     "UNIFIL: o mandato acaba em 2026; só a retirada vai até 2027",
-    "Sanções da UE: unanimidade; o Brasil só aplica as do CSNU",
-    "Fundo de perdas e danos: criado na COP27, pagou só em 2026"
+    "Houthis são aliados do Irã, não da Arábia Saudita",
+    "Itamaraty negou a oferta de asilo a dirigentes cubanos"
    ]
   }
  ]

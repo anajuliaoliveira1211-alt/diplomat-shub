@@ -1,0 +1,94 @@
+{
+ "kind": "news",
+ "date": "2026-12-20",
+ "cards": [
+  {
+   "id": "2026-12-20-1",
+   "materia": "Política Internacional",
+   "edital": "2; 13.1",
+   "titulo": "Lula escolhe Audo Faleiro, braço direito de Celso Amorim, para comandar o Itamaraty a partir de 2027",
+   "resumo": "Em 18/12, Brasil de Fato e Reuters informaram, com base em fontes, que Lula escolheu o diplomata Audo Faleiro para substituir Mauro Vieira no Ministério das Relações Exteriores no quarto mandato, que começa em 2027. Faleiro é assessor-chefe adjunto da Assessoria Especial da Presidência, próximo de Celso Amorim, ajudou a preparar o discurso de Lula no G20 de Miami e coordenou a transição do Itamaraty em 2022. Diplomata desde 1996, serviu em Caracas, Quito, Paris e Genebra e foi exonerado da chefia da Divisão de Europa Ocidental em 2019, na gestão Ernesto Araújo. O anúncio formal ainda não tinha sido feito.",
+   "porque": "A troca de chanceler indica para onde vai a PEB em 2027: um nome do núcleo do Planalto, ligado a Amorim, sinaliza continuidade da linha 'ativa e altiva' (multilateralismo, Sul Global, autonomia frente às grandes potências) e mais coordenação direta com a Presidência. Isso pesa num momento de tarifaço dos EUA, impasse no Mercosul e disputa por espaço na reforma da ONU. Para o CACD, vale lembrar a relação entre a diplomacia presidencial e o Itamaraty e quem foram os chanceleres de cada período.",
+   "fonte": "Brasil de Fato (com Reuters)",
+   "url": "https://www.brasildefato.com.br/2026/12/18/lula-escolhe-audo-faleiro-braco-direito-de-celso-amorim-para-comandar-o-itamaraty/",
+   "img": "https://www.brasildefato.com.br/wp-content/uploads/2026/12/audo-faleiro-be5d86ef.webp",
+   "imgCredit": "Foto: Brasil de Fato",
+   "curso": false,
+   "ce": {
+    "s": "Segundo as informações divulgadas em 18/12/2026, Audo Faleiro substituirá Mauro Vieira no comando do Itamaraty a partir de 2027.",
+    "ans": "C",
+    "exp": "Certo. A escolha foi noticiada por Brasil de Fato e Reuters, com base em fontes; o anúncio oficial ainda estava pendente."
+   }
+  },
+  {
+   "id": "2026-12-20-2",
+   "materia": "Política Internacional",
+   "edital": "6; 14; 2",
+   "titulo": "EUA apertam o cerco a Cuba com plano militar e oferta de exílio, e Itamaraty nega ter proposto asilo a dirigentes cubanos",
+   "resumo": "Reportagens da imprensa americana dizem que planos de uma operação militar contra a cúpula do governo cubano aguardam o aval de Trump e de Marco Rubio, possivelmente antes de o novo Congresso, de maioria democrata, tomar posse em janeiro. Segundo o New York Times, Washington também ofereceu exílio na Turquia a três a seis dirigentes, entre eles Díaz-Canel e Raúl Castro; Havana chamou a oferta de 'fábula' e diz que se prepara para se defender. O jornal espanhol ABC afirmou que Lula teria proposto a Rubio acolher esses dirigentes no Brasil, e o Itamaraty respondeu que a informação 'carece de fundamento'. Desde a captura de Maduro, em janeiro, Cuba perdeu seu principal aliado e fornecedor de petróleo e enfrenta sanções mais duras.",
+   "porque": "O caso põe em teste princípios caros à PEB: não intervenção, solução pacífica de controvérsias e a tradição latino-americana de asilo diplomático. Depois da Venezuela, uma ação militar em Cuba reforçaria uma leitura atualizada da Doutrina Monroe e afetaria o equilíbrio do sistema interamericano (OEA, CELAC). Ao negar a oferta, o Brasil evita aparecer como parte de uma negociação de mudança de regime. O tema liga a História (Revolução Cubana, crise dos mísseis) às relações Brasil–EUA de hoje.",
+   "fonte": "O Povo / DW (18/12), com nota do Itamaraty à imprensa",
+   "url": "https://www.opovo.com.br/noticias/mundo/2026/12/18/trump-esta-prestes-a-promover-uma-mudanca-de-regime-em-cuba.html",
+   "curso": false,
+   "ce": {
+    "s": "O Itamaraty confirmou que o presidente Lula ofereceu ao governo dos EUA acolher no Brasil dirigentes cubanos para evitar uma intervenção militar na ilha.",
+    "ans": "E",
+    "exp": "Errado. O Itamaraty negou: disse que as afirmações do jornal ABC 'carecem de fundamento'."
+   }
+  },
+  {
+   "id": "2026-12-20-3",
+   "materia": "Política Internacional",
+   "edital": "13.1; 13.8; 16",
+   "titulo": "Drones atingem três navios mercantes perto do canal de Sulina, na Romênia, principal rota de exportação de grãos da Ucrânia",
+   "resumo": "Em 18/12, três navios que saíram de portos turcos rumo a portos do Danúbio (dois na Ucrânia e um na Romênia) foram atingidos por drones aéreos perto do canal de Sulina, no Mar Negro; o capitão do petroleiro ORIS SOFI seguia desaparecido. A Romênia, membro da OTAN, acionou seis caças para monitorar drones que entraram em seu espaço aéreo. Segundo a Reuters, já são 18 navios atingidos desde outubro perto das águas da Romênia e da Bulgária. A Rússia nega atacar os vizinhos da Ucrânia.",
+   "porque": "A guerra Rússia–Ucrânia se estende ao comércio marítimo e ao território de membros da OTAN, o que aumenta o risco de escalada (art. 5 do Tratado do Atlântico Norte) e encarece fretes e seguros. Pelo Danúbio sai boa parte dos grãos e do óleo vegetal ucranianos, que pesam no preço mundial de alimentos e concorrem com o agro brasileiro. Lembra também a importância da liberdade de navegação e da Convenção de Montreux, que regula os estreitos turcos.",
+   "fonte": "Reuters (via The Star)",
+   "url": "https://www.thestar.com.my/news/world/2026/12/19/three-black-sea-ships-struck-by-drones-romania-says",
+   "img": "https://apicms.thestar.com.my/uploads/images/2026/12/19/4269783.jpg",
+   "imgCredit": "Foto: The Star",
+   "curso": false,
+   "ce": {
+    "s": "Os navios atingidos por drones em 18/12/2026 seguiam para portos do Danúbio, rota que se tornou a principal saída das exportações ucranianas depois dos ataques russos aos portos do país.",
+    "ans": "C",
+    "exp": "Certo. O canal de Sulina liga o Danúbio ao Mar Negro e virou a principal rota de exportação da Ucrânia."
+   }
+  },
+  {
+   "id": "2026-12-20-4",
+   "materia": "Política Internacional",
+   "edital": "13.1; 16; 13.8",
+   "titulo": "Houthis dizem ter atacado refinarias e usinas na Arábia Saudita, e guerra no Iêmen se espalha pelo Mar Vermelho",
+   "resumo": "Em 18/12, os houthis, grupo iemenita alinhado ao Irã, reivindicaram cinco operações contra a infraestrutura de energia saudita, incluindo a refinaria de Riad, usinas em Jazan e a planta de gás de Hawiyah, como retaliação a bombardeios sauditas. Riad confirmou ataques a duas instalações elétricas em Jazan em três dias e disse ter interceptado dois mísseis e dois drones; não há confirmação independente dos ataques às refinarias. No dia 19, ataques aéreos sauditas mataram sete pessoas em Sanaa, e os combates entre houthis e forças do governo reconhecido do Iêmen se intensificam em Taiz e Al-Jawf.",
+   "porque": "A guerra civil do Iêmen é uma guerra por procuração entre Arábia Saudita e Irã, e a retomada dos ataques ameaça o petróleo do Golfo e o tráfego pelo Mar Vermelho e pelo estreito de Bab el-Mandeb, num ano já marcado pela guerra com o Irã e pela pressão em Ormuz. Isso afeta o preço do petróleo e dos fretes, com reflexo na inflação brasileira. Mostra também os limites da reaproximação saudita-iraniana mediada pela China em 2023.",
+   "fonte": "Geo News (com AFP e Reuters)",
+   "url": "https://www.geo.tv/latest/695644-houthis-claim-fresh-saudi-energy-strikes-as-fighting-spreads-along-red-sea-coast",
+   "img": "https://www.geo.tv/assets/uploads/updates/2026-12-19/695644_031130_updates.jpg",
+   "imgCredit": "Foto: Geo News",
+   "curso": false,
+   "ce": {
+    "s": "Na guerra civil do Iêmen, os houthis são apoiados pela Arábia Saudita, que combate as forças do governo internacionalmente reconhecido.",
+    "ans": "E",
+    "exp": "Errado. É o contrário: os houthis são alinhados ao Irã, e a Arábia Saudita lidera a coalizão que apoia o governo reconhecido."
+   }
+  },
+  {
+   "id": "2026-12-20-5",
+   "materia": "Geografia",
+   "edital": "Geografia 2.2; 13.6",
+   "titulo": "Naufrágio perto de Lampedusa mata ao menos 15 migrantes, sete deles crianças, no Dia Internacional dos Migrantes",
+   "resumo": "Em 18/12, um bote com 49 pessoas que saiu de Zuwara, na Líbia, bateu em rochas perto de Lampedusa, na Itália: ao menos 15 morreram (oito mulheres e sete crianças), 32 foram resgatados e dois seguiam desaparecidos, segundo a guarda costeira italiana. Os sobreviventes disseram vir da Etiópia, Gana, Nigéria, Sudão e Somália. A tragédia ocorreu no Dia Internacional dos Migrantes, criado pela ONU, e a Save the Children falou em contradição entre os princípios proclamados e os direitos negados. A rota do Mediterrâneo Central, da Líbia à Itália, é uma das mais letais do mundo.",
+   "porque": "Mostra as causas das migrações forçadas (conflitos no Sudão e no Chifre da África, pobreza, clima) e a política europeia de controle de fronteiras, com acordos com Líbia e Tunísia e o Pacto de Migração e Asilo da UE. Toca o direito internacional dos refugiados (Convenção de 1951, princípio de non-refoulement) e o Pacto Global para Migração de 2018. O Brasil defende o enfoque de direitos humanos (Lei de Migração de 2017) e aderiu de novo ao Pacto Global em 2023.",
+   "fonte": "Al Jazeera (com AFP)",
+   "url": "https://www.aljazeera.com/news/2026/12/18/shipwreck-off-italys-lampedusa-kills-at-least-15-migrants",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-10-05T084509Z_636054018_RC2DWNAQDIJO_RTRMADP_3_EUROPE-MIGRATION-NGO-1797600232.jpg?resize=1200%2C675",
+   "imgCredit": "Foto: Al Jazeera",
+   "curso": false,
+   "ce": {
+    "s": "O princípio de non-refoulement, previsto na Convenção de 1951 sobre o Estatuto dos Refugiados, proíbe devolver um refugiado a território onde sua vida ou liberdade estejam ameaçadas.",
+    "ans": "C",
+    "exp": "Certo. É o art. 33 da Convenção de 1951, base da proteção internacional dos refugiados."
+   }
+  }
+ ]
+}

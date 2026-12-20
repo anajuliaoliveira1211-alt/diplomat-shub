@@ -52,10 +52,11 @@
   "geo-migracoes-brasil",
   "geo-dit-pos-fordismo",
   "geo-demografia-brasil",
-  "pi-narcotrafico-cibercrime"
+  "pi-narcotrafico-cibercrime",
+  "geo-demografia-mundial"
  ],
  "kind": "sync",
- "lastRun": "2026-12-19T05:40:00-03:00",
+ "lastRun": "2026-12-20T05:40:00-03:00",
  "processed": {
   "2f60520afdf5455fadd99c10fd26182f": {
    "deck": "hb-america-portuguesa",
