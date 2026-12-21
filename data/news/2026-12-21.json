@@ -1,0 +1,94 @@
+{
+ "kind": "news",
+ "date": "2026-12-21",
+ "cards": [
+  {
+   "id": "2026-12-21-1",
+   "materia": "Política Internacional",
+   "edital": "13.8; 13.10; Geografia 3.3",
+   "titulo": "Rubio admite que os EUA não estão perto de encerrar a guerra com o Irã, e minas e ataques em Ormuz mantêm o Brent perto de US$ 90",
+   "resumo": "Em entrevista à Fox News exibida no sábado (19/12), o secretário de Estado Marco Rubio respondeu \"não\" quando perguntado se os EUA estavam mais perto de resolver a guerra com o Irã, e repetiu que só o petróleo iraniano deixou de sair do Oriente Médio. No domingo (20/12), a Guarda Revolucionária disse que dois petroleiros que usavam rotas \"não autorizadas\" bateram em minas no Estreito de Ormuz; na segunda (21/12), a agência britânica UKMTO relatou ataques a um graneleiro e a um petroleiro. Segundo a UKMTO, foram pouco mais de 100 travessias escoltadas pelos EUA em 72 horas, contra uma média histórica de cerca de 138 navios por dia. O Brent subiu 0,64% na segunda, para US$ 90,60 o barril.",
+   "porque": "Ormuz é o principal gargalo (chokepoint) do petróleo mundial: por ali passa cerca de um quinto do petróleo consumido no planeta, e o Irã usa a ameaça ao estreito como arma contra o bloqueio americano. O que muda: a guerra deixou de ter horizonte de fim, e o mercado passa a embutir um prêmio de risco duradouro. O Brasil é afetado de dois lados: como exportador de petróleo, ganha com o preço alto; como importador de diesel e de fertilizantes do Golfo, sofre com inflação e custo do agro. No edital, liga segurança energética (Geografia 3.3), comércio e cadeias de suprimento (PI 13.8) e a posição do Brasil, que defende cessar-fogo e critica o uso da força fora da Carta da ONU.",
+   "fonte": "CNBC",
+   "url": "https://www.cnbc.com/2026/12/21/us-iran-war-trump-hormuz-rubio.html",
+   "curso": false,
+   "ce": {
+    "s": "O Estreito de Ormuz liga o Golfo Pérsico ao Golfo de Omã e, por ele, ao Mar Arábico e ao Oceano Índico.",
+    "ans": "C",
+    "exp": "Certo. Ormuz fica entre o Irã e a península de Musandam (Omã) e é a única saída marítima do Golfo Pérsico, por isso é um gargalo estratégico do petróleo."
+   }
+  },
+  {
+   "id": "2026-12-21-2",
+   "materia": "Política Internacional",
+   "edital": "13.8; 6; 10.1",
+   "titulo": "Senado dos EUA aprova por consentimento unânime pacote que limita a exportação de chips de IA para a China",
+   "resumo": "Na madrugada de domingo (20/12), o Senado americano aprovou por consentimento unânime o Export Controls Modernization Act of 2026 (S.6088), que reúne versões do AI Overwatch Act, do Chip Security Act e do MATCH Act. Segundo a imprensa americana, um dos dispositivos limita os embarques de chips avançados para China e Macau a 50% do volume vendido a clientes dos EUA, e outro exige rastrear o destino dos chips no exterior. As medidas estavam no projeto anual de defesa, que fracassou pela primeira vez em mais de seis décadas, e ganharam urgência depois da polêmica com o CEO da Nvidia, Jensen Huang, ouvido no Comitê Bancário do Senado. O texto vai à Câmara, e a Casa Branca não disse se Trump vai sancioná-lo.",
+   "porque": "Mostra a tecnologia como frente central da rivalidade EUA–China: o Congresso usa controles de exportação, instrumento de segurança nacional, para frear a IA chinesa, mesmo com a trégua comercial entre os dois países prorrogada. O que muda: as regras deixam de depender só de decisões do Executivo e passam a ter base em lei, o que dificulta trocá-las em negociações. Para o Brasil, que quer atrair data centers e depende de chips importados, regras de rastreio e cotas podem pesar sobre terceiros países; e o tema conversa com a defesa brasileira, na OMC, de regras multilaterais contra medidas unilaterais. Edital: comércio e cadeias globais (PI 13.8), EUA (6) e China (10.1).",
+   "fonte": "The Spokesman-Review (Bloomberg)",
+   "url": "https://www.spokesman.com/stories/2026/dec/20/ai-chip-export-controls-pass-us-senate-in-measure-/",
+   "img": "https://thumb.spokesman.com/F9sgDi7haPz1uAoozBh_mTrJXGg=/2400x1260/smart/media.spokesman.com/photos/2026/12/20/6b28581cf1f77.hires.jpg",
+   "imgCredit": "Foto: The Spokesman-Review",
+   "curso": false,
+   "ce": {
+    "s": "Restrições à exportação adotadas por razões de segurança nacional podem ser defendidas na OMC com base na exceção de segurança do artigo XXI do GATT.",
+    "ans": "C",
+    "exp": "Certo. O artigo XXI permite medidas que um membro considere necessárias à proteção de seus interesses essenciais de segurança. Desde o caso Rússia – Trânsito (2019), os painéis entendem que podem examinar se a invocação foi de boa-fé."
+   }
+  },
+  {
+   "id": "2026-12-21-3",
+   "materia": "Política Internacional",
+   "edital": "13.15; 13.12; 11",
+   "titulo": "Hezbollah leva dezenas de milhares às ruas de Beirute contra o desarmamento, e Macron chega ao Líbano em meio à crise",
+   "resumo": "No domingo (20/12), apoiadores do Hezbollah lotaram a Praça Riad al-Solh, perto da sede do governo, no maior protesto antigoverno em semanas: cerca de 75 mil pessoas, segundo a Al Jazeera. Em discurso transmitido, o líder Naim Qassem rejeitou o plano do Estado para desarmar o grupo e pediu a expulsão do embaixador dos EUA; o presidente Joseph Aoun respondeu que não recebe ordens estrangeiras, e o premiê Nawaf Salam manteve a decisão de desarmar as milícias. Um tiroteio no bairro de Kola, na dispersão, deixou um morto e 23 feridos. Emmanuel Macron era esperado nesta segunda (21/12) para conversar com Aoun e Salam e visitar as tropas francesas da UNIFIL, dias depois de o Conselho de Segurança aprovar a retirada gradual da missão.",
+   "porque": "O centro da crise é o monopólio estatal da força: o governo libanês tenta desarmar um ator não estatal que tem milícia, partido e base social, enquanto a UNIFIL se prepara para sair do sul do país ao longo de 2027, o que abre risco de vácuo de segurança na fronteira com Israel. A França, antiga potência mandatária, tenta manter influência. O Brasil tem ligação direta: abriga a maior comunidade de origem libanesa do mundo e comandou a Força-Tarefa Marítima da UNIFIL de 2011 a 2020, sua principal participação naval em operações de paz. Edital: operações de paz (13.15), terrorismo e atores não estatais (13.12) e Oriente Médio.",
+   "fonte": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/20/hezbollah-rallies-near-government-hq-as-lebanon-power-struggle-intensifies",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-20T130326Z_1549350119_RC2OBPAZ1V2U_RTRMADP_3_LEBANON-SECURITY-HEZBOLLAH-1797772048.jpg?resize=1920%2C1440",
+   "imgCredit": "Foto: Al Jazeera",
+   "curso": false,
+   "ce": {
+    "s": "Depois da Primeira Guerra Mundial, o Líbano ficou sob mandato francês da Liga das Nações e tornou-se independente em 1943.",
+    "ans": "C",
+    "exp": "Certo. A França recebeu os mandatos da Síria e do Líbano (Conferência de San Remo, 1920); a independência libanesa foi proclamada em 1943, com a retirada final das tropas francesas em 1946."
+   }
+  },
+  {
+   "id": "2026-12-21-4",
+   "materia": "Política Internacional",
+   "edital": "13.15; 13.6; 11",
+   "titulo": "Israel dá três meses ao Conselho da Paz para desarmar o Hamas e ameaça agir 'por todos os meios'",
+   "resumo": "Em reunião em Jerusalém noticiada em 20/12, o ministro da Defesa de Israel, Avigdor Liberman, disse a Nickolay Mladenov e Tony Blair, do Conselho da Paz (Board of Peace) criado pelo plano de 20 pontos de Trump para Gaza, que, se o Hamas não for desarmado em três meses, Israel o fará \"por todos os meios\". Liberman reafirmou o compromisso com o plano, mas condicionou a reconstrução de Gaza ao desarmamento. Mladenov não endossou o prazo e pediu que o processo tenha \"uma chance real\"; a imprensa israelense lembrou que o prazo é bem mais curto que os 18 meses atribuídos ao premiê Gadi Eisenkot. O Hamas acusou os mediadores de priorizar o desarmamento e ignorar mortes, falta de ajuda humanitária e passagens fechadas.",
+   "porque": "O desarmamento do Hamas é o nó da segunda fase do cessar-fogo: sem ele, Israel não aceita retirar tropas nem liberar a reconstrução; com ele imposto à força, a trégua pode cair. O Conselho da Paz é uma estrutura nova de administração transitória, endossada pelo Conselho de Segurança, e o episódio testa se ela tem autoridade real ou depende da vontade israelense e americana. O Brasil reconhece o Estado da Palestina desde 2010, defende a solução de dois Estados e tem criticado a ofensiva em Gaza; a volta da guerra afetaria a agenda humanitária que o país apoia na ONU. Edital: ONU e operações de paz (13.15), direitos humanos (13.6) e Oriente Médio.",
+   "fonte": "The Jerusalem Post",
+   "url": "https://www.jpost.com/israel-news/article-918819",
+   "img": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/751613",
+   "imgCredit": "Foto: The Jerusalem Post",
+   "curso": false,
+   "ce": {
+    "s": "A Resolução 2803 (2025) do Conselho de Segurança endossou o plano de paz para Gaza e o Conselho da Paz como administração de transição, autorizando também uma força internacional de estabilização.",
+    "ans": "C",
+    "exp": "Certo. Aprovada em novembro de 2025, com abstenções de Rússia e China, a resolução acolheu o plano abrangente e autorizou o Conselho da Paz e uma Força Internacional de Estabilização temporária."
+   }
+  },
+  {
+   "id": "2026-12-21-5",
+   "materia": "Política Internacional",
+   "edital": "10.1; 13.10",
+   "titulo": "Índia e Paquistão convocam diplomatas um do outro depois de morte a tiros na fronteira do Punjab",
+   "resumo": "Em 20/12, a Índia convocou um diplomata sênior da Alta Comissão do Paquistão, e o Paquistão convocou o vice-alto-comissário indiano, por causa de um paquistanês morto pela Força de Segurança de Fronteira indiana (BSF) no Punjab. Nova Délhi diz que era um intruso armado que avançou cerca de 180 metros em território indiano, de madrugada e sob neblina, perto de Mamdot (distrito de Ferozepur), e abriu fogo; Islamabad diz que era um agricultor desarmado que não cruzou a linha, perto de Kasur. As relações estão tensas desde o atentado que matou 26 turistas na Caxemira indiana, em abril de 2025, e a guerra de quatro dias que veio em seguida.",
+   "porque": "Um incidente pequeno ganha peso porque envolve duas potências nucleares fora do TNP, sem canais de diálogo funcionando desde 2025, quando a Índia também suspendeu o Tratado das Águas do Indo. O que muda: cada versão oficial alimenta pressões internas e aumenta o risco de escalada. O Brasil é parceiro da Índia no BRICS, no IBAS e no G4 e mantém relações com o Paquistão; a posição brasileira tem sido pedir contenção e diálogo, coerente com sua defesa do desarmamento nuclear. Edital: Índia e Ásia (10.1) e desarmamento e não proliferação (13.10).",
+   "fonte": "Latin Times (com Reuters)",
+   "url": "https://www.latintimes.com/india-pakistan-diplomats-punjab-border-shooting-603146",
+   "img": "https://d.latintimes.com/en/full/596695/border-security-force-bsf-security-personnel-stands-guard.jpg",
+   "imgCredit": "Foto: Latin Times",
+   "curso": false,
+   "ce": {
+    "s": "Por serem membros da Commonwealth, Índia e Paquistão trocam altos-comissários, e não embaixadores, como chefes de suas missões diplomáticas.",
+    "ans": "C",
+    "exp": "Certo. Entre membros da Commonwealth, o chefe de missão tem o título de alto-comissário e a missão se chama alta comissão; o status é equivalente ao de embaixador."
+   }
+  }
+ ]
+}

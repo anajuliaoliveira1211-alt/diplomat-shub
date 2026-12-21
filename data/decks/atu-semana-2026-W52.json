@@ -1,0 +1,173 @@
+{
+ "kind": "deck",
+ "materia": "Atualidades",
+ "assunto": "Semana de 21 a 27/dez",
+ "edital": "13",
+ "week": "2026-W52",
+ "notionUrl": "",
+ "updatedAt": "2026-12-21",
+ "items": [
+  {
+   "id": "c1",
+   "t": "c",
+   "s": "O Estreito de Ormuz liga o Golfo Pérsico ao Golfo de Omã e, por ele, ao Mar Arábico e ao Oceano Índico.",
+   "ans": "C",
+   "exp": "Certo. Ormuz fica entre o Irã e a península de Musandam (Omã) e é a única saída marítima do Golfo Pérsico, por isso é um gargalo estratégico do petróleo.",
+   "ctx": "Rubio admite que os EUA não estão perto de encerrar a guerra com o Irã, e minas e ataques em Ormuz mantêm o Brent perto de US$ 90"
+  },
+  {
+   "id": "f1",
+   "t": "f",
+   "q": "Por que o Estreito de Ormuz é considerado um gargalo do petróleo mundial?",
+   "a": "Porque é a única saída marítima do Golfo Pérsico e por ele passa cerca de um quinto do petróleo consumido no mundo.",
+   "exp": "Em 20–21/12, minas e ataques a navios em Ormuz mantiveram o Brent perto de US$ 90; Rubio disse que os EUA não estão perto de encerrar a guerra com o Irã."
+  },
+  {
+   "id": "c2",
+   "t": "c",
+   "s": "Restrições à exportação adotadas por razões de segurança nacional podem ser defendidas na OMC com base na exceção de segurança do artigo XXI do GATT.",
+   "ans": "C",
+   "exp": "Certo. O artigo XXI permite medidas que um membro considere necessárias à proteção de seus interesses essenciais de segurança. Desde o caso Rússia – Trânsito (2019), os painéis entendem que podem examinar se a invocação foi de boa-fé.",
+   "ctx": "Senado dos EUA aprova por consentimento unânime pacote que limita a exportação de chips de IA para a China"
+  },
+  {
+   "id": "f2",
+   "t": "f",
+   "q": "O que é o Export Controls Modernization Act aprovado pelo Senado dos EUA em 20/12?",
+   "a": "Um pacote que limita e rastreia a exportação de chips avançados de IA, com cota para China e Macau, reunindo o AI Overwatch Act, o Chip Security Act e o MATCH Act.",
+   "exp": "Aprovado por consentimento unânime, vai à Câmara. Mostra a tecnologia como frente da rivalidade EUA–China, agora com base em lei."
+  },
+  {
+   "id": "c3",
+   "t": "c",
+   "s": "Depois da Primeira Guerra Mundial, o Líbano ficou sob mandato francês da Liga das Nações e tornou-se independente em 1943.",
+   "ans": "C",
+   "exp": "Certo. A França recebeu os mandatos da Síria e do Líbano (Conferência de San Remo, 1920); a independência libanesa foi proclamada em 1943, com a retirada final das tropas francesas em 1946.",
+   "ctx": "Hezbollah leva dezenas de milhares às ruas de Beirute contra o desarmamento, e Macron chega ao Líbano em meio à crise"
+  },
+  {
+   "id": "f3",
+   "t": "f",
+   "q": "Qual é o centro da crise política no Líbano em dezembro de 2026?",
+   "a": "O plano do governo (Aoun e Salam) para desarmar o Hezbollah, que reagiu com um grande protesto em Beirute em 20/12.",
+   "exp": "A disputa coincide com a decisão do Conselho de Segurança de retirar gradualmente a UNIFIL em 2027, o que cria risco de vácuo de segurança no sul."
+  },
+  {
+   "id": "c4",
+   "t": "c",
+   "s": "A Resolução 2803 (2025) do Conselho de Segurança endossou o plano de paz para Gaza e o Conselho da Paz como administração de transição, autorizando também uma força internacional de estabilização.",
+   "ans": "C",
+   "exp": "Certo. Aprovada em novembro de 2025, com abstenções de Rússia e China, a resolução acolheu o plano abrangente e autorizou o Conselho da Paz e uma Força Internacional de Estabilização temporária.",
+   "ctx": "Israel dá três meses ao Conselho da Paz para desarmar o Hamas e ameaça agir 'por todos os meios'"
+  },
+  {
+   "id": "f4",
+   "t": "f",
+   "q": "Que prazo Israel deu ao Conselho da Paz para desarmar o Hamas?",
+   "a": "Três meses, segundo o ministro da Defesa Avigdor Liberman, que ameaçou agir 'por todos os meios' se o prazo não for cumprido.",
+   "exp": "Mladenov não endossou o prazo. A reconstrução de Gaza foi condicionada ao desarmamento."
+  },
+  {
+   "id": "c5",
+   "t": "c",
+   "s": "Por serem membros da Commonwealth, Índia e Paquistão trocam altos-comissários, e não embaixadores, como chefes de suas missões diplomáticas.",
+   "ans": "C",
+   "exp": "Certo. Entre membros da Commonwealth, o chefe de missão tem o título de alto-comissário e a missão se chama alta comissão; o status é equivalente ao de embaixador.",
+   "ctx": "Índia e Paquistão convocam diplomatas um do outro depois de morte a tiros na fronteira do Punjab"
+  },
+  {
+   "id": "f5",
+   "t": "f",
+   "q": "Por que Índia e Paquistão convocaram diplomatas em 20/12?",
+   "a": "Por causa de um paquistanês morto pela BSF indiana na fronteira do Punjab: a Índia fala em intruso armado; o Paquistão, em agricultor desarmado.",
+   "exp": "Relações tensas desde o atentado na Caxemira e a guerra de quatro dias de 2025; ambos têm armas nucleares e estão fora do TNP."
+  }
+ ],
+ "resumo": [
+  {
+   "k": "capa",
+   "b": "Guerra com o Irã sem fim à vista, chips de IA, Líbano, Gaza e Índia–Paquistão"
+  },
+  {
+   "t": "Irã e Ormuz (19–21/12)",
+   "b": "Rubio disse que os EUA não estão perto de encerrar a guerra. Minas e ataques atingiram navios em Ormuz, e o Brent ficou perto de US$ 90.",
+   "l": [
+    "Ormuz: única saída do Golfo Pérsico",
+    "~1/5 do petróleo mundial passa ali",
+    "Travessias escoltadas abaixo da média"
+   ],
+   "n": "Brasil: ganha como exportador de petróleo, perde com diesel e fertilizantes."
+  },
+  {
+   "t": "Chips de IA: Senado dos EUA",
+   "b": "Em 20/12, o Senado aprovou por consentimento unânime um pacote que limita e rastreia a exportação de chips avançados, com cota para China e Macau.",
+   "l": [
+    "Reúne AI Overwatch, Chip Security e MATCH Act",
+    "Vai à Câmara",
+    "Controle de exportação ganha base em lei"
+   ]
+  },
+  {
+   "t": "Segurança nacional e OMC",
+   "b": "Restrições por segurança nacional costumam ser defendidas pelo art. XXI do GATT. Desde Rússia – Trânsito (2019), painéis examinam a boa-fé da invocação.",
+   "l": [
+    "Exceção de segurança: art. XXI",
+    "Brasil defende regras multilaterais"
+   ]
+  },
+  {
+   "t": "Líbano: desarmar o Hezbollah",
+   "b": "Em 20/12, um grande protesto do Hezbollah em Beirute rejeitou o plano de desarmamento. Aoun e Salam mantiveram a decisão; um tiroteio deixou um morto.",
+   "l": [
+    "Qassem pediu a expulsão do embaixador dos EUA",
+    "Macron visita o país em 21/12",
+    "UNIFIL sai ao longo de 2027"
+   ],
+   "n": "Brasil comandou a Força-Tarefa Marítima da UNIFIL (2011–2020)."
+  },
+  {
+   "t": "Gaza: prazo para o Hamas",
+   "b": "Liberman deu três meses ao Conselho da Paz para desarmar o Hamas e condicionou a reconstrução ao desarmamento. Mladenov não endossou o prazo.",
+   "l": [
+    "Conselho da Paz: Res. 2803 (2025)",
+    "Desarmamento trava a 2ª fase do cessar-fogo"
+   ]
+  },
+  {
+   "t": "Índia × Paquistão",
+   "b": "Em 20/12, os dois países convocaram diplomatas um do outro depois de uma morte na fronteira do Punjab, com versões opostas sobre a vítima.",
+   "l": [
+    "Potências nucleares fora do TNP",
+    "Commonwealth: altos-comissários",
+    "Tensão desde a guerra de 2025"
+   ]
+  },
+  {
+   "t": "O fio da semana",
+   "b": "Os temas mostram a força militar e econômica sendo usada no lugar de regras: bloqueio e minas em Ormuz, controle de exportações e prazos unilaterais em Gaza.",
+   "l": [
+    "Energia e chips como armas",
+    "Missões da ONU perdendo espaço",
+    "Atores não estatais no centro"
+   ]
+  },
+  {
+   "t": "Onde o Brasil entra",
+   "b": "Preço do petróleo e dos fertilizantes, defesa de regras multilaterais na OMC, laços com o Líbano e parceria com a Índia no BRICS, IBAS e G4.",
+   "l": [
+    "PEB: cessar-fogo e Carta da ONU",
+    "Dois Estados para Israel e Palestina"
+   ]
+  },
+  {
+   "k": "fim",
+   "t": "Pegadinhas que caem",
+   "l": [
+    "Índia e Paquistão não são partes do TNP",
+    "Commonwealth troca altos-comissários, não embaixadores",
+    "Líbano: mandato francês, independência em 1943",
+    "Art. XXI do GATT é a exceção de segurança, não o XX"
+   ]
+  }
+ ]
+}
