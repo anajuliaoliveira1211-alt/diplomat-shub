@@ -5,7 +5,7 @@
  "edital": "13",
  "week": "2026-W52",
  "notionUrl": "",
- "updatedAt": "2026-12-21",
+ "updatedAt": "2026-12-22",
  "items": [
   {
    "id": "c1",
@@ -81,92 +81,190 @@
    "q": "Por que Índia e Paquistão convocaram diplomatas em 20/12?",
    "a": "Por causa de um paquistanês morto pela BSF indiana na fronteira do Punjab: a Índia fala em intruso armado; o Paquistão, em agricultor desarmado.",
    "exp": "Relações tensas desde o atentado na Caxemira e a guerra de quatro dias de 2025; ambos têm armas nucleares e estão fora do TNP."
+  },
+  {
+   "id": "c6",
+   "t": "c",
+   "s": "Pela Convenção das Nações Unidas sobre o Direito do Mar, o Estado costeiro pode suspender a passagem em trânsito em estreitos usados para a navegação internacional quando alegar razões de segurança.",
+   "ans": "E",
+   "exp": "Errado. O art. 44 da Convenção de Montego Bay diz que a passagem em trânsito não será suspensa. A suspensão temporária por segurança existe para a passagem inocente no mar territorial (art. 25), não para esses estreitos. O Irã assinou a Convenção, mas não a ratificou.",
+   "trap": 6,
+   "ctx": "Petit Journal: retrospectiva de 2026 — Venezuela e Irã, petróleo caro, inteligência artificial, Trump–Xi–Putin e Europa enfraquecida"
+  },
+  {
+   "id": "f6",
+   "t": "f",
+   "q": "O Estado costeiro pode suspender a passagem em trânsito em um estreito internacional?",
+   "a": "Não. Pelo art. 44 da Convenção de Montego Bay, a passagem em trânsito não pode ser suspensa; a suspensão temporária vale para a passagem inocente no mar territorial.",
+   "exp": "Na retrospectiva de 2026, o Petit Journal lembrou que o Irã passou a tratar Ormuz como área sob seu controle, e não como rota internacional."
+  },
+  {
+   "id": "c7",
+   "t": "c",
+   "s": "No Brasil, tanto a nomeação do ministro das Relações Exteriores quanto a escolha dos chefes de missão diplomática de caráter permanente dependem de aprovação prévia do Senado Federal.",
+   "ans": "E",
+   "exp": "Errado. O presidente nomeia e exonera livremente os ministros de Estado (CF, art. 84, I). A aprovação prévia do Senado, em voto secreto após arguição em sessão secreta, vale para os chefes de missão diplomática permanente (art. 52, IV).",
+   "trap": 4,
+   "ctx": "Itamaraty confirma Vanessa Dolce de Faria como secretária-geral e abre a transição para a gestão Audo Faleiro"
+  },
+  {
+   "id": "f7",
+   "t": "f",
+   "q": "Quem será a secretária-geral do Itamaraty a partir de 2027?",
+   "a": "A embaixadora Vanessa Dolce de Faria, alta representante para temas de gênero desde 2023, na equipe do chanceler Audo Faleiro.",
+   "exp": "Confirmada em 21/12, sucede Maria Laura da Rocha no segundo posto da hierarquia do ministério."
+  },
+  {
+   "id": "c8",
+   "t": "c",
+   "s": "O artigo 5 do Tratado do Atlântico Norte obriga todos os membros a empregar força armada, de forma automática, em caso de ataque armado contra um deles.",
+   "ans": "E",
+   "exp": "Errado. O ataque a um é considerado ataque a todos, mas cada membro adota a ação que julgar necessária, 'inclusive o emprego de força armada'. O artigo foi invocado uma única vez, após o 11 de Setembro de 2001.",
+   "trap": 5,
+   "ctx": "Kushner condiciona garantia de segurança dos EUA à Ucrânia a um acordo entre Europa e Rússia sobre a ordem de segurança do continente"
+  },
+  {
+   "id": "f8",
+   "t": "f",
+   "q": "A que Kushner condicionou uma garantia de segurança dos EUA à Ucrânia?",
+   "a": "A um acordo prévio entre Europa e Rússia sobre um novo arranjo de segurança para o continente.",
+   "exp": "Declaração ao Politico em 21/12. Lituânia e Suécia recusam tratar do tema enquanto a guerra continuar."
+  },
+  {
+   "id": "c9",
+   "t": "c",
+   "s": "Após a morte de Dag Hammarskjöld, em 1961, o birmanês U Thant foi nomeado secretário-geral interino da ONU e, mais tarde, efetivado no cargo.",
+   "ans": "C",
+   "exp": "Certo. Hammarskjöld morreu em acidente aéreo durante missão ligada à crise do Congo. A União Soviética defendia trocar o cargo por uma chefia tripla (troika); a saída foi nomear U Thant interinamente em 1961 e efetivá-lo em 1962.",
+   "ctx": "Conselho de Segurança indica a guianense Catherine Pollard como secretária-geral interina da ONU por dois meses"
+  },
+  {
+   "id": "f9",
+   "t": "f",
+   "q": "O que a Resolução 2846 (2026) do Conselho de Segurança recomendou?",
+   "a": "Que a Assembleia Geral nomeie Catherine Pollard, da Guiana, secretária-geral interina da ONU de 1º/1 a 28/2/2027.",
+   "exp": "Ela não poderá ser candidata ao cargo efetivo. Foram 11 votações sem acordo entre os cinco membros permanentes."
+  },
+  {
+   "id": "c10",
+   "t": "c",
+   "s": "Assim como Índia, Paquistão e Israel, a Coreia do Norte nunca aderiu ao Tratado de Não Proliferação de Armas Nucleares (TNP).",
+   "ans": "E",
+   "exp": "Errado. A Coreia do Norte aderiu ao TNP em 1985 e anunciou a retirada em 2003, antes do primeiro teste nuclear, em 2006. Índia, Paquistão e Israel, sim, nunca aderiram.",
+   "trap": 6,
+   "ctx": "Kim Jong Un encerra plenária do partido com novas 'medidas decisivas' para ampliar as forças nucleares da Coreia do Norte"
+  },
+  {
+   "id": "f10",
+   "t": "f",
+   "q": "Qual é a situação da Coreia do Norte em relação ao TNP?",
+   "a": "Aderiu em 1985, anunciou a retirada em 2003 e fez seis testes nucleares entre 2006 e 2017.",
+   "exp": "Em 21/12/2026, Kim anunciou novas medidas para reforçar as forças nucleares, sem detalhá-las."
+  },
+  {
+   "id": "c11",
+   "t": "c",
+   "s": "A Brigada de Intervenção da MONUSCO, criada pelo Conselho de Segurança em 2013, recebeu mandato para realizar operações ofensivas contra grupos armados no leste da República Democrática do Congo.",
+   "ans": "C",
+   "exp": "Certo. A Resolução 2098 (2013) criou a brigada para neutralizar grupos armados, em caráter excepcional e sem criar precedente para os princípios das operações de paz. O general brasileiro Santos Cruz comandava a força da missão.",
+   "ctx": "Rebeldes ligados ao M23 e liderados por Kabila avançam sobre Sange e ameaçam Uvira, no leste da RD Congo"
+  },
+  {
+   "id": "f11",
+   "t": "f",
+   "q": "O que é a FRN, que avança no leste da RD Congo?",
+   "a": "A Frente para a Refundação da Nação, movimento criado em outubro de 2026 sob Joseph Kabila, que inclui o M23.",
+   "exp": "Em 20/12, foi relatada a tomada de Sange, a 35 km de Uvira; o governo provincial nega."
   }
  ],
  "resumo": [
   {
    "k": "capa",
-   "b": "Guerra com o Irã sem fim à vista, chips de IA, Líbano, Gaza e Índia–Paquistão"
+   "b": "ONU com chefe interina, garantias à Ucrânia, Coreia do Norte, Congo e guerra com o Irã"
   },
   {
-   "t": "Irã e Ormuz (19–21/12)",
+   "t": "ONU: Pollard, a interina",
+   "b": "Em 21/12, o Conselho de Segurança recomendou Catherine Pollard, da Guiana, para chefiar a ONU de 1º/1 a 28/2/2027. A Assembleia Geral ainda precisa confirmar.",
+   "l": [
+    "Resolução 2846, por aclamação",
+    "11 votações fracassadas desde julho",
+    "Não pode concorrer ao cargo efetivo"
+   ],
+   "n": "Precedente: U Thant, interino em 1961."
+  },
+  {
+   "t": "Ucrânia: a condição dos EUA",
+   "b": "Kushner disse que Washington só decide sobre uma garantia a Kiev depois de um arranjo de segurança entre Europa e Rússia.",
+   "l": [
+    "Modelo em debate: parecido com o art. 5",
+    "Lituânia e Suécia recusam discutir agora",
+    "Rússia quer recuo da OTAN no Leste"
+   ]
+  },
+  {
+   "t": "Irã e Ormuz",
    "b": "Rubio disse que os EUA não estão perto de encerrar a guerra. Minas e ataques atingiram navios em Ormuz, e o Brent ficou perto de US$ 90.",
    "l": [
     "Ormuz: única saída do Golfo Pérsico",
-    "~1/5 do petróleo mundial passa ali",
-    "Travessias escoltadas abaixo da média"
+    "Trânsito em estreitos não se suspende",
+    "Arábia Saudita tem oleoduto ao Mar Vermelho"
    ],
-   "n": "Brasil: ganha como exportador de petróleo, perde com diesel e fertilizantes."
+   "n": "Brasil: ganha com petróleo, perde com diesel e fertilizantes."
   },
   {
-   "t": "Chips de IA: Senado dos EUA",
-   "b": "Em 20/12, o Senado aprovou por consentimento unânime um pacote que limita e rastreia a exportação de chips avançados, com cota para China e Macau.",
+   "t": "Líbano e Gaza",
+   "b": "O Hezbollah foi às ruas contra o desarmamento, e Israel deu três meses ao Conselho da Paz para desarmar o Hamas.",
    "l": [
-    "Reúne AI Overwatch, Chip Security e MATCH Act",
-    "Vai à Câmara",
-    "Controle de exportação ganha base em lei"
-   ]
-  },
-  {
-   "t": "Segurança nacional e OMC",
-   "b": "Restrições por segurança nacional costumam ser defendidas pelo art. XXI do GATT. Desde Rússia – Trânsito (2019), painéis examinam a boa-fé da invocação.",
-   "l": [
-    "Exceção de segurança: art. XXI",
-    "Brasil defende regras multilaterais"
-   ]
-  },
-  {
-   "t": "Líbano: desarmar o Hezbollah",
-   "b": "Em 20/12, um grande protesto do Hezbollah em Beirute rejeitou o plano de desarmamento. Aoun e Salam mantiveram a decisão; um tiroteio deixou um morto.",
-   "l": [
-    "Qassem pediu a expulsão do embaixador dos EUA",
-    "Macron visita o país em 21/12",
-    "UNIFIL sai ao longo de 2027"
-   ],
-   "n": "Brasil comandou a Força-Tarefa Marítima da UNIFIL (2011–2020)."
-  },
-  {
-   "t": "Gaza: prazo para o Hamas",
-   "b": "Liberman deu três meses ao Conselho da Paz para desarmar o Hamas e condicionou a reconstrução ao desarmamento. Mladenov não endossou o prazo.",
-   "l": [
+    "UNIFIL sai ao longo de 2027",
     "Conselho da Paz: Res. 2803 (2025)",
-    "Desarmamento trava a 2ª fase do cessar-fogo"
+    "Reconstrução condicionada ao desarmamento"
    ]
   },
   {
-   "t": "Índia × Paquistão",
-   "b": "Em 20/12, os dois países convocaram diplomatas um do outro depois de uma morte na fronteira do Punjab, com versões opostas sobre a vítima.",
+   "t": "Ásia nuclear",
+   "b": "Kim anunciou novas medidas para ampliar o arsenal norte-coreano, e Índia e Paquistão trocaram protestos após morte na fronteira do Punjab.",
    "l": [
-    "Potências nucleares fora do TNP",
-    "Commonwealth: altos-comissários",
-    "Tensão desde a guerra de 2025"
+    "Coreia do Norte: no TNP de 1985 a 2003",
+    "Índia, Paquistão e Israel: nunca aderiram",
+    "Commonwealth: altos-comissários"
    ]
   },
   {
-   "t": "O fio da semana",
-   "b": "Os temas mostram a força militar e econômica sendo usada no lugar de regras: bloqueio e minas em Ormuz, controle de exportações e prazos unilaterais em Gaza.",
+   "t": "Leste do Congo",
+   "b": "A FRN, liderada por Kabila e que inclui o M23, avançou sobre Sange e ameaça Uvira. O governo provincial nega a perda da cidade.",
    "l": [
-    "Energia e chips como armas",
-    "Missões da ONU perdendo espaço",
-    "Atores não estatais no centro"
+    "156 mil deslocados desde 20/11",
+    "Kinshasa acusa Ruanda, que nega",
+    "MONUSCO renovada por mais um ano"
+   ],
+   "n": "Santos Cruz, do Brasil, comandou a força da MONUSCO."
+  },
+  {
+   "t": "Chips, IA e segurança nacional",
+   "b": "O Senado dos EUA aprovou limites à exportação de chips de IA para a China. O texto vai à Câmara e dá base em lei ao controle.",
+   "l": [
+    "Art. XXI do GATT: exceção de segurança",
+    "Rússia – Trânsito (2019): exame de boa-fé"
    ]
   },
   {
-   "t": "Onde o Brasil entra",
-   "b": "Preço do petróleo e dos fertilizantes, defesa de regras multilaterais na OMC, laços com o Líbano e parceria com a Índia no BRICS, IBAS e G4.",
+   "t": "Itamaraty em transição",
+   "b": "Vanessa Dolce de Faria será secretária-geral na gestão de Audo Faleiro, que assume em 2027 com tarifas dos EUA e crise no Mercosul na mesa.",
    "l": [
-    "PEB: cessar-fogo e Carta da ONU",
-    "Dois Estados para Israel e Palestina"
+    "Secretaria-Geral: 2º posto da casa",
+    "Ministro: livre nomeação (art. 84, I)",
+    "Embaixador: Senado aprova (art. 52, IV)"
    ]
   },
   {
    "k": "fim",
    "t": "Pegadinhas que caem",
    "l": [
-    "Índia e Paquistão não são partes do TNP",
-    "Commonwealth troca altos-comissários, não embaixadores",
-    "Líbano: mandato francês, independência em 1943",
-    "Art. XXI do GATT é a exceção de segurança, não o XX"
+    "O art. 5 da OTAN não impõe uso automático da força",
+    "A Coreia do Norte já foi parte do TNP",
+    "O veto dos P5 alcança a escolha do secretário-geral",
+    "Ministro de Estado não passa pelo Senado",
+    "Passagem em trânsito não é passagem inocente"
    ]
   }
  ]
