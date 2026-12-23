@@ -5,7 +5,7 @@
  "edital": "13",
  "week": "2026-W52",
  "notionUrl": "",
- "updatedAt": "2026-12-22",
+ "updatedAt": "2026-12-23",
  "items": [
   {
    "id": "c1",
@@ -175,16 +175,110 @@
    "q": "O que é a FRN, que avança no leste da RD Congo?",
    "a": "A Frente para a Refundação da Nação, movimento criado em outubro de 2026 sob Joseph Kabila, que inclui o M23.",
    "exp": "Em 20/12, foi relatada a tomada de Sange, a 35 km de Uvira; o governo provincial nega."
+  },
+  {
+   "id": "c12",
+   "t": "c",
+   "s": "Pela Convenção de Viena sobre Relações Diplomáticas, o Estado acreditado pode declarar o chefe de missão persona non grata a qualquer momento, sem justificar a decisão, inclusive antes de ele chegar ao seu território.",
+   "ans": "C",
+   "exp": "Certo. É o que prevê o art. 9º da Convenção de 1961. O Estado acreditante deve então retirar a pessoa ou encerrar suas funções. Não confunda com o agrément (art. 4º), que é o consentimento dado antes da nomeação.",
+   "ctx": "Brasil concede agrément a Daniel Perez, EUA restauram o visto da embaixadora Viotti e o impasse de quatro meses termina"
+  },
+  {
+   "id": "f12",
+   "t": "f",
+   "q": "O que Brasil e EUA acertaram em 22/12 sobre seus embaixadores?",
+   "a": "O Brasil concede o agrément a Daniel Perez, e os EUA restauram o visto diplomático da embaixadora Maria Luiza Viotti.",
+   "exp": "O visto havia sido revogado em agosto. Com a chegada de Perez, serão retomadas conversas sobre comércio, crime transnacional e vistos de outras autoridades. As tarifas não entraram no acordo."
+  },
+  {
+   "id": "c13",
+   "t": "c",
+   "s": "O rompimento das relações diplomáticas entre dois Estados acarreta, ipso facto, o rompimento de suas relações consulares.",
+   "ans": "E",
+   "exp": "Errado. O art. 2º, §3º, da Convenção de Viena sobre Relações Consulares (1963) diz o contrário: a ruptura das relações diplomáticas não acarreta, ipso facto, a das consulares. No caso Brasil–Argentina nem houve ruptura: a relação foi rebaixada, com a saída dos embaixadores.",
+   "ctx": "Argentina confirma que Lula convidou a vice Victoria Villarruel para a posse, e não Milei; relação segue sem embaixadores"
+  },
+  {
+   "id": "f13",
+   "t": "f",
+   "q": "Retirar o embaixador equivale a romper relações diplomáticas?",
+   "a": "Não. A missão continua aberta, chefiada por um encarregado de negócios; o que cai é o nível da representação.",
+   "exp": "É a situação de Brasil e Argentina desde agosto de 2026. Mesmo em caso de ruptura, as relações consulares não cessam automaticamente (Convenção de 1963, art. 2º)."
+  },
+  {
+   "id": "c14",
+   "t": "c",
+   "s": "O Acordo SPS da OMC proíbe que um membro adote medidas sanitárias mais rigorosas do que os padrões internacionais, ainda que apresente justificativa científica.",
+   "ans": "E",
+   "exp": "Errado. O art. 3.3 do Acordo sobre Medidas Sanitárias e Fitossanitárias admite proteção mais alta que a dos padrões internacionais se houver justificativa científica ou se ela resultar de avaliação de risco. O que se veda é a medida sem base científica ou usada como restrição disfarçada ao comércio.",
+   "ctx": "Senado leva à Casa Civil pedido para usar a Lei de Reciprocidade contra a UE, que mantém suspensa a compra de frango e mel do Brasil"
+  },
+  {
+   "id": "f14",
+   "t": "f",
+   "q": "O que permite a Lei de Reciprocidade Econômica (Lei 15.122/2025)?",
+   "a": "Que o Brasil adote contramedidas quando atos unilaterais de outros países ou blocos prejudicarem sua competitividade internacional.",
+   "exp": "Em 21/12/2026, 12 senadores pediram seu uso contra a UE, que mantém suspensas desde setembro as compras de carne de aves e mel. O governo diz preferir a via diplomática."
+  },
+  {
+   "id": "c15",
+   "t": "c",
+   "s": "Em 2017, o Panamá deixou de reconhecer Taiwan e estabeleceu relações diplomáticas com a República Popular da China.",
+   "ans": "C",
+   "exp": "Certo. O movimento foi seguido por outros países da região, como República Dominicana e El Salvador (2018), Nicarágua (2021) e Honduras (2023). O princípio de 'uma só China' impede relações diplomáticas simultâneas com Pequim e Taipé.",
+   "ctx": "EUA revogam vistos de políticos e empresários do Caribe e da América Central por laços com o PC chinês, e Pequim denuncia 'intimidação'"
+  },
+  {
+   "id": "f15",
+   "t": "f",
+   "q": "Que instrumento os EUA usaram em 21/12 contra a influência chinesa no Caribe e na América Central?",
+   "a": "Revogação e restrição de vistos de nove políticos e empresários de Belize, Jamaica, Panamá e Trinidad e Tobago.",
+   "exp": "Washington os acusa de agir em favor do Partido Comunista Chinês. Pequim diz que a segurança nacional é pretexto para interromper sua cooperação com a região."
+  },
+  {
+   "id": "c16",
+   "t": "c",
+   "s": "O Brasil, que já negociou como devedor no Clube de Paris, tornou-se membro pleno desse grupo de credores oficiais em 2016.",
+   "ans": "C",
+   "exp": "Certo. O Brasil aderiu ao Clube de Paris em novembro de 2016, no mesmo ano que a Coreia do Sul. O Clube é um grupo informal de credores oficiais, sem personalidade jurídica; a China não é membro pleno, e daí a importância do Marco Comum do G20.",
+   "ctx": "FMI aprova US$ 2 bilhões para o Senegal, perdoa a devolução ligada à dívida oculta e abre caminho à reestruturação"
+  },
+  {
+   "id": "f16",
+   "t": "f",
+   "q": "O que é o Marco Comum do G20 para o tratamento da dívida?",
+   "a": "Mecanismo criado em 2020 para que credores do Clube de Paris e credores bilaterais novos, como a China, reestruturem juntos a dívida de países de baixa renda.",
+   "exp": "O Senegal pediu tratamento por ele. Em 18/12, 20 credores liderados por China e França deram garantias, e em 21/12 o FMI aprovou cerca de US$ 2 bilhões."
   }
  ],
  "resumo": [
   {
    "k": "capa",
-   "b": "ONU com chefe interina, garantias à Ucrânia, Coreia do Norte, Congo e guerra com o Irã"
+   "b": "Brasil–EUA destravam embaixadas, ONU com interina, Ucrânia, Irã, FMI no Senegal e mais"
+  },
+  {
+   "t": "Brasil–EUA: fim do impasse",
+   "b": "Em 22/12, o Brasil aceitou Daniel Perez como embaixador dos EUA, e Washington vai restaurar o visto da embaixadora Viotti, revogado em agosto.",
+   "l": [
+    "Agrément: art. 4º da Convenção de 1961",
+    "Recusa não precisa ser justificada",
+    "Tarifas continuam: painel na OMC"
+   ],
+   "n": "Posse em 5/1; Faleiro assume o Itamaraty em 2027."
+  },
+  {
+   "t": "Argentina e Mercosul–UE",
+   "b": "Lula convidou a vice Villarruel, e não Milei, para a posse. No Senado, 12 senadores pedem usar a Lei de Reciprocidade contra o veto da UE a frango e mel.",
+   "l": [
+    "Brasil–Argentina: sem embaixadores desde agosto",
+    "Lei 15.122/2025: contramedidas comerciais",
+    "SPS: medida sanitária exige base científica"
+   ]
   },
   {
    "t": "ONU: Pollard, a interina",
-   "b": "Em 21/12, o Conselho de Segurança recomendou Catherine Pollard, da Guiana, para chefiar a ONU de 1º/1 a 28/2/2027. A Assembleia Geral ainda precisa confirmar.",
+   "b": "Em 21/12, o Conselho de Segurança recomendou Catherine Pollard, da Guiana, para chefiar a ONU de 1º/1 a 28/2/2027. A decisão final cabe à Assembleia Geral.",
    "l": [
     "Resolução 2846, por aclamação",
     "11 votações fracassadas desde julho",
@@ -193,8 +287,8 @@
    "n": "Precedente: U Thant, interino em 1961."
   },
   {
-   "t": "Ucrânia: a condição dos EUA",
-   "b": "Kushner disse que Washington só decide sobre uma garantia a Kiev depois de um arranjo de segurança entre Europa e Rússia.",
+   "t": "Ucrânia: trégua curta, garantia incerta",
+   "b": "Kushner condicionou a garantia dos EUA a um acordo de segurança entre Europa e Rússia. A 1ª de três tréguas de 48 horas começa em 24/12, após ataques a Kiev.",
    "l": [
     "Modelo em debate: parecido com o art. 5",
     "Lituânia e Suécia recusam discutir agora",
@@ -202,69 +296,53 @@
    ]
   },
   {
-   "t": "Irã e Ormuz",
-   "b": "Rubio disse que os EUA não estão perto de encerrar a guerra. Minas e ataques atingiram navios em Ormuz, e o Brent ficou perto de US$ 90.",
+   "t": "Irã, Líbano e Gaza",
+   "b": "Rubio disse que a guerra com o Irã não está perto do fim, e Ormuz mantém o petróleo caro. Hezbollah e Hamas resistem ao desarmamento.",
    "l": [
-    "Ormuz: única saída do Golfo Pérsico",
+    "Ormuz: única saída marítima do Golfo Pérsico",
     "Trânsito em estreitos não se suspende",
-    "Arábia Saudita tem oleoduto ao Mar Vermelho"
-   ],
-   "n": "Brasil: ganha com petróleo, perde com diesel e fertilizantes."
-  },
-  {
-   "t": "Líbano e Gaza",
-   "b": "O Hezbollah foi às ruas contra o desarmamento, e Israel deu três meses ao Conselho da Paz para desarmar o Hamas.",
-   "l": [
-    "UNIFIL sai ao longo de 2027",
     "Conselho da Paz: Res. 2803 (2025)",
-    "Reconstrução condicionada ao desarmamento"
+    "UNIFIL sai ao longo de 2027"
    ]
   },
   {
-   "t": "Ásia nuclear",
-   "b": "Kim anunciou novas medidas para ampliar o arsenal norte-coreano, e Índia e Paquistão trocaram protestos após morte na fronteira do Punjab.",
+   "t": "EUA x China: chips e vistos",
+   "b": "O Congresso dos EUA aprovou limites à venda de chips de IA à China. Washington também cassou vistos de nove pessoas do Caribe e da América Central.",
+   "l": [
+    "Art. XXI do GATT: exceção de segurança",
+    "Rússia – Trânsito (2019): exame de boa-fé",
+    "Panamá reconheceu Pequim em 2017"
+   ]
+  },
+  {
+   "t": "FMI e a dívida do Senegal",
+   "b": "O FMI aprovou cerca de US$ 2 bilhões em 21/12, depois de revelada uma dívida oculta e de garantias de 20 países credores.",
+   "l": [
+    "Marco Comum do G20 (2020)",
+    "China e França lideram os credores",
+    "Brasil no Clube de Paris desde 2016"
+   ],
+   "n": "Sem dívida sustentável, o FMI não empresta."
+  },
+  {
+   "t": "Ásia nuclear e leste do Congo",
+   "b": "Kim anunciou medidas para ampliar o arsenal; Índia e Paquistão trocaram protestos. No Congo, a FRN, que inclui o M23, avançou e ameaça Uvira.",
    "l": [
     "Coreia do Norte: no TNP de 1985 a 2003",
     "Índia, Paquistão e Israel: nunca aderiram",
-    "Commonwealth: altos-comissários"
-   ]
-  },
-  {
-   "t": "Leste do Congo",
-   "b": "A FRN, liderada por Kabila e que inclui o M23, avançou sobre Sange e ameaça Uvira. O governo provincial nega a perda da cidade.",
-   "l": [
-    "156 mil deslocados desde 20/11",
     "Kinshasa acusa Ruanda, que nega",
     "MONUSCO renovada por mais um ano"
-   ],
-   "n": "Santos Cruz, do Brasil, comandou a força da MONUSCO."
-  },
-  {
-   "t": "Chips, IA e segurança nacional",
-   "b": "O Senado dos EUA aprovou limites à exportação de chips de IA para a China. O texto vai à Câmara e dá base em lei ao controle.",
-   "l": [
-    "Art. XXI do GATT: exceção de segurança",
-    "Rússia – Trânsito (2019): exame de boa-fé"
-   ]
-  },
-  {
-   "t": "Itamaraty em transição",
-   "b": "Vanessa Dolce de Faria será secretária-geral na gestão de Audo Faleiro, que assume em 2027 com tarifas dos EUA e crise no Mercosul na mesa.",
-   "l": [
-    "Secretaria-Geral: 2º posto da casa",
-    "Ministro: livre nomeação (art. 84, I)",
-    "Embaixador: Senado aprova (art. 52, IV)"
    ]
   },
   {
    "k": "fim",
    "t": "Pegadinhas que caem",
    "l": [
+    "Romper relações diplomáticas não rompe as consulares",
+    "O SPS admite proteção mais alta, se houver base científica",
     "O art. 5 da OTAN não impõe uso automático da força",
     "A Coreia do Norte já foi parte do TNP",
-    "O veto dos P5 alcança a escolha do secretário-geral",
-    "Ministro de Estado não passa pelo Senado",
-    "Passagem em trânsito não é passagem inocente"
+    "Ministro não passa pelo Senado; chefe de missão, sim"
    ]
   }
  ]

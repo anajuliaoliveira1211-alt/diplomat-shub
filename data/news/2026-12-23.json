@@ -1,0 +1,96 @@
+{
+ "kind": "news",
+ "date": "2026-12-23",
+ "cards": [
+  {
+   "id": "2026-12-23-1",
+   "materia": "Política Internacional",
+   "edital": "6; 2; 13.13",
+   "titulo": "Brasil concede agrément a Daniel Perez, EUA restauram o visto da embaixadora Viotti e o impasse de quatro meses termina",
+   "resumo": "Em telefonema na terça (22/12), Mauro Vieira informou a Marco Rubio que o Brasil dará o agrément a Daniel Perez, indicado por Trump em junho para a embaixada em Brasília. Em troca, Washington vai restaurar o visto diplomático da embaixadora do Brasil, Maria Luiza Viotti. Os EUA haviam revogado o visto em agosto, alegando demora brasileira em aceitar Perez; o Brasil viu motivação ideológica e tentativa de interferência na eleição. Segundo o Itamaraty, com a chegada de Perez começam tratativas sobre os vistos de outras autoridades brasileiras e recomeçam as negociações sobre comércio e crime organizado transnacional.",
+   "porque": "O acordo normaliza o canal entre os dois governos dias antes da posse de Lula e da chegada de Audo Faleiro ao Itamaraty, mas não resolve o conteúdo da disputa: as tarifas seguem em vigor e são contestadas pelo Brasil na OMC. No edital, liga relações Brasil–EUA (PI 6) e PEB (2) ao direito diplomático. O agrément é o consentimento prévio do Estado que recebe o chefe de missão (Convenção de Viena de 1961, art. 4º), e a recusa não precisa ser justificada. O caso mostra reciprocidade em ação: cada lado usou a acreditação do outro como instrumento de pressão.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-aceita-embaixador-dos-eua-e-paises-fecham-acordo",
+   "img": "https://imagens.ebc.com.br/QaIwF0LC9wzQCAJsbSIz1F9oVv4=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/07/30/52135407906_56bdd43e2d_o.jpg?itok=B3rOceP5",
+   "imgCredit": "Foto: Agência Brasil",
+   "curso": false,
+   "ce": {
+    "s": "Pela Convenção de Viena sobre Relações Diplomáticas, o Estado acreditado pode declarar o chefe de missão persona non grata a qualquer momento, sem justificar a decisão, inclusive antes de ele chegar ao seu território.",
+    "ans": "C",
+    "exp": "Certo. É o que prevê o art. 9º da Convenção de 1961. O Estado acreditante deve então retirar a pessoa ou encerrar suas funções. Não confunda com o agrément (art. 4º), que é o consentimento dado antes da nomeação."
+   }
+  },
+  {
+   "id": "2026-12-23-2",
+   "materia": "Política Internacional",
+   "edital": "4; 5; 2",
+   "titulo": "Argentina confirma que Lula convidou a vice Victoria Villarruel para a posse, e não Milei; relação segue sem embaixadores",
+   "resumo": "O porta-voz do governo argentino, Adrián Ravier, confirmou na terça (22/12) que a vice-presidente Victoria Villarruel foi convidada para a posse de Lula, em 5 de janeiro, e que Javier Milei não recebeu convite. Ele atribuiu a escolha às diferenças entre os dois chefes de Estado e disse não saber se ela irá. Villarruel é rompida com Milei, o que dá ao gesto peso também na política interna argentina. A relação foi rebaixada em agosto, quando o Brasil retirou seu embaixador de Buenos Aires e dispensou o argentino em Brasília, após ataques de Milei a Lula durante a campanha eleitoral brasileira.",
+   "porque": "O convite preserva o vínculo com o Estado argentino e marca distância do presidente: é um recado político dado pelo protocolo. O que muda: a crise bilateral entra no novo mandato sem sinal de recomposição e soma-se ao desacordo no Mercosul, em que a Argentina quer liberdade para negociar sozinha. O Datafolha de 16 e 17/12 mostra o custo percebido: 49% acham que o Brasil é o mais prejudicado. No edital, conecta Argentina (PI 4), integração regional (5) e PEB (2). Contraste com a aproximação construída desde os anos 1980 por Sarney e Alfonsín, base da ABACC e do Mercosul.",
+   "fonte": "Gazeta do Povo (com EFE); pesquisa Datafolha/Folha",
+   "url": "https://www.gazetadopovo.com.br/mundo/villarruel-e-convidada-para-posse-de-lula-e-milei-fica-de-fora-divida-externa-argentina-bate-recorde/",
+   "img": "https://media.gazetadopovo.com.br/2026/12/22170045/01MAFMGPTA9Z9V6BQC3S51WPHY.jpg",
+   "imgCredit": "Foto: Gazeta do Povo",
+   "curso": false,
+   "ce": {
+    "s": "O rompimento das relações diplomáticas entre dois Estados acarreta, ipso facto, o rompimento de suas relações consulares.",
+    "ans": "E",
+    "exp": "Errado. O art. 2º, §3º, da Convenção de Viena sobre Relações Consulares (1963) diz o contrário: a ruptura das relações diplomáticas não acarreta, ipso facto, a das consulares. No caso Brasil–Argentina nem houve ruptura: a relação foi rebaixada, com a saída dos embaixadores."
+   }
+  },
+  {
+   "id": "2026-12-23-3",
+   "materia": "Política Internacional",
+   "edital": "13.8; 5; 2",
+   "titulo": "Senado leva à Casa Civil pedido para usar a Lei de Reciprocidade contra a UE, que mantém suspensa a compra de frango e mel do Brasil",
+   "resumo": "Davi Alcolumbre informou na segunda (21/12) que encaminhou à ministra da Casa Civil, Miriam Belchior, um ofício de Tereza Cristina e outros 11 senadores pedindo contramedidas à União Europeia. As exportações brasileiras de carne de aves e mel estão suspensas desde 3 de setembro, por exigências sobre o uso de antimicrobianos na criação animal. Em 9 de dezembro, os países da UE não alcançaram a maioria necessária para liberar a volta, apesar de uma auditoria europeia favorável aos controles brasileiros. O tema deve voltar à pauta em janeiro. O governo diz que estuda aplicar a lei, mas prefere a via diplomática.",
+   "porque": "O caso testa o acordo provisório de comércio Mercosul–UE em seu primeiro ano: a tarifa cai, mas a barreira sanitária pode anular o ganho. Os senadores pedem dois caminhos, a Lei de Reciprocidade Econômica (Lei 15.122/2025) e o mecanismo de reequilíbrio do próprio acordo. O que pode mudar: de queixa diplomática, a disputa passaria a contramedida comercial, com risco de escalada. No edital, liga comércio e OMC (13.8), integração (5) e PEB (2). Em Direito e Economia, serve para distinguir medida sanitária legítima, baseada em ciência, de protecionismo disfarçado.",
+   "fonte": "Metrópoles; Rádio Senado",
+   "url": "https://www.metropoles.com/brasil/alcolumbre-cobra-reacao-de-lula-a-restricoes-da-ue-a-carne-brasileira",
+   "img": "https://i.metroimg.com/Qfffz9RxqKpGnNRqdmZXafsSpp6CAA8Q0Cks5qdtP3I/rs:fill:1200:800:1/g:no/q:85/f:webp/plain/https://images.metroimg.com/2026/03/lula-e-alcolumbre.jpeg",
+   "imgCredit": "Foto: Metrópoles",
+   "curso": false,
+   "ce": {
+    "s": "O Acordo SPS da OMC proíbe que um membro adote medidas sanitárias mais rigorosas do que os padrões internacionais, ainda que apresente justificativa científica.",
+    "ans": "E",
+    "exp": "Errado. O art. 3.3 do Acordo sobre Medidas Sanitárias e Fitossanitárias admite proteção mais alta que a dos padrões internacionais se houver justificativa científica ou se ela resultar de avaliação de risco. O que se veda é a medida sem base científica ou usada como restrição disfarçada ao comércio."
+   }
+  },
+  {
+   "id": "2026-12-23-4",
+   "materia": "Política Internacional",
+   "edital": "10.1; 6; 13.8",
+   "titulo": "EUA revogam vistos de políticos e empresários do Caribe e da América Central por laços com o PC chinês, e Pequim denuncia 'intimidação'",
+   "resumo": "Marco Rubio anunciou na segunda (21/12) restrições de visto contra nove pessoas de Belize, Jamaica, Panamá e Trinidad e Tobago, acusadas de agir em favor do Partido Comunista Chinês contra a segurança dos EUA. Entre elas estão um ex-ministro panamenho de Energia e um ex-ministro trinitário da Segurança, Fitzgerald Hinds, que nega ter recebido suborno e cobra explicações. Na terça (22/12), a chancelaria chinesa disse que as acusações são infundadas. Pediu que Washington pare de usar a segurança nacional como pretexto para atrapalhar a cooperação da China com a América Latina e o Caribe.",
+   "porque": "A medida atinge elites de países parceiros dos EUA e eleva o custo pessoal de se aproximar de Pequim. Faz parte da disputa por influência no entorno americano, onde pesam portos, energia, telecomunicações e o Canal do Panamá. O que muda: o visto vira instrumento de sanção individual, mais barato que tarifa e sem passar por organismo multilateral. O Brasil não está na lista, mas conhece a ferramenta: teve autoridades com vistos cassados e tem na China seu maior parceiro comercial. No edital, conecta China (10.1) e EUA (6); em História, a Doutrina Monroe e o Corolário Roosevelt.",
+   "fonte": "g1 (com AFP e Reuters)",
+   "url": "https://g1.globo.com/mundo/noticia/2026/12/22/china-adverte-os-eua-para-que-parem-de-prejudicar-seus-lacos-com-a-america-latina.ghtml",
+   "img": "https://s2-g1.glbimg.com/OaRGphVTcVXfeXPWaqieD5dyeLI=/6500x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/G/V/HJxcawTGWfdVp4hIwj5Q/2026-12-01t183652z-726773235-rc25zoa0ik5l-rtrmadp-3-usa-trump.jpg",
+   "imgCredit": "Foto: g1",
+   "curso": false,
+   "ce": {
+    "s": "Em 2017, o Panamá deixou de reconhecer Taiwan e estabeleceu relações diplomáticas com a República Popular da China.",
+    "ans": "C",
+    "exp": "Certo. O movimento foi seguido por outros países da região, como República Dominicana e El Salvador (2018), Nicarágua (2021) e Honduras (2023). O princípio de 'uma só China' impede relações diplomáticas simultâneas com Pequim e Taipé."
+   }
+  },
+  {
+   "id": "2026-12-23-5",
+   "materia": "Economia",
+   "edital": "13.9; 13.2; Economia: sistema financeiro internacional",
+   "titulo": "FMI aprova US$ 2 bilhões para o Senegal, perdoa a devolução ligada à dívida oculta e abre caminho à reestruturação",
+   "resumo": "A Diretoria Executiva do FMI aprovou na segunda (21/12) um programa de três anos e cerca de US$ 2 bilhões para o Senegal, com US$ 365,6 milhões liberados de imediato. O apoio estava congelado desde 2024, quando o governo de Bassirou Diomaye Faye revelou empréstimos omitidos na gestão anterior: a dívida de 2023, antes declarada em 71,5% do PIB, passava de 100%. O Fundo considerou a omissão deliberada, mas dispensou o país de devolver antes do prazo cerca de US$ 882 milhões recebidos com base em dados errados. A aprovação veio depois que 20 países credores, liderados por China e França, se comprometeram em 18/12 a renegociar a dívida.",
+   "porque": "O caso reúne o que a prova cobra sobre dívida soberana: o FMI só empresta se houver caminho para a dívida voltar a ser sustentável, por isso exige garantias dos credores antes de liberar o dinheiro. A negociação usa o Marco Comum do G20 (2020), que põe à mesma mesa o Clube de Paris e credores novos, como a China. FMI e Banco Mundial estimam a necessidade de alívio em US$ 6,55 bilhões entre 2026 e 2029. O que muda: a rodada seguinte será com credores privados. O Brasil participa do debate como membro do G20 e do Clube de Paris e defensor da reforma do FMI. Edital: PI 13.9 e 13.2, e Economia.",
+   "fonte": "Al Jazeera; Reuters",
+   "url": "https://www.aljazeera.com/economy/2026/12/23/imf-approves-2bn-loan-for-senegal-as-olympic-workers-await-pay",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/10/2018-05-10T201735Z_1742953727_RC1198B7E170_RTRMADP_3_ARGENTINA-IMF-1792651017.jpg?resize=1920%2C1440",
+   "imgCredit": "Foto: Al Jazeera",
+   "curso": false,
+   "ce": {
+    "s": "O Brasil, que já negociou como devedor no Clube de Paris, tornou-se membro pleno desse grupo de credores oficiais em 2016.",
+    "ans": "C",
+    "exp": "Certo. O Brasil aderiu ao Clube de Paris em novembro de 2016, no mesmo ano que a Coreia do Sul. O Clube é um grupo informal de credores oficiais, sem personalidade jurídica; a China não é membro pleno, e daí a importância do Marco Comum do G20."
+   }
+  }
+ ]
+}
