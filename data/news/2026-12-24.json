@@ -1,0 +1,96 @@
+{
+ "kind": "news",
+ "date": "2026-12-24",
+ "cards": [
+  {
+   "id": "2026-12-24-1",
+   "materia": "Política Internacional",
+   "edital": "2; 6; 13.1; 14",
+   "titulo": "Brasil repudia declarações dos EUA sobre uso da força contra Cuba e culpa a paralisia do Conselho de Segurança pela escalada",
+   "resumo": "Em nota de quarta (23/12), o Itamaraty manifestou 'seu repúdio às recentes declarações de autoridades estadunidenses alusivas ao uso da força contra Cuba'. O texto critica também os exercícios marítimos e anfíbios dos EUA no Caribe, confirmados pelo Comando Sul na véspera, inclusive perto da base de Guantánamo. Trump havia dito que algo 'muito dramático' ocorrerá na ilha em até dois anos, e Rubio chamou de 'inevitável' a mudança política em Cuba. Para o Brasil, as manobras somam-se ao cerco energético e ao bloqueio econômico, que considera ilegais, e ameaçam a paz na América Latina e no Caribe.",
+   "porque": "A nota aplica dois princípios que regem as relações internacionais do Brasil: não intervenção e autodeterminação dos povos (CF, art. 4º). Saiu um dia depois do acordo sobre os embaixadores, o que mostra que normalizar o canal com Washington não elimina a divergência. O que muda é o tom: o país liga a crise cubana à paralisia do Conselho de Segurança, argumento central de sua defesa da reforma da ONU. A nota é diplomática e não anuncia medida concreta. No edital, conecta PEB (2), EUA (6), ONU (13.1), sistema interamericano (14) e, em História, a tradição de intervenções dos EUA no Caribe, da Emenda Platt (1901) à crise dos mísseis (1962).",
+   "fonte": "Gazeta do Povo (com EFE)",
+   "url": "https://www.gazetadopovo.com.br/mundo/itamaraty-repudia-ameacas-dos-eua-de-uso-da-forca-contra-cuba/",
+   "img": "https://media.gazetadopovo.com.br/2026/12/23204538/01MAJKSHGFTA1PSYSTDCKJEYSN.jpg",
+   "imgCredit": "Foto: Gazeta do Povo",
+   "curso": false,
+   "ce": {
+    "s": "A Carta da ONU proíbe o uso da força nas relações internacionais, mas não alcança a simples ameaça de empregá-la.",
+    "ans": "E",
+    "exp": "Errado. O art. 2º, §4º, manda os membros evitarem tanto a ameaça quanto o uso da força contra a integridade territorial ou a independência política de qualquer Estado. As exceções são a legítima defesa (art. 51) e a ação autorizada pelo Conselho de Segurança (Capítulo VII)."
+   }
+  },
+  {
+   "id": "2026-12-24-2",
+   "materia": "Política Internacional",
+   "edital": "13.8; 10.1; 6",
+   "titulo": "EUA e China prorrogam a trégua comercial por seis meses, até 10 de julho de 2027, em meio à disputa sobre chips",
+   "resumo": "Washington anunciou na quarta (23/12), e Pequim confirmou na quinta, a prorrogação da trégua comercial até 10 de julho de 2027. Ela venceria em 10 de janeiro, e a cúpula do G20 na Flórida havia terminado sem acordo de extensão. A pausa mantém congeladas as tarifas mais altas dos EUA; em troca, a China adia controles sobre terras raras e amplia compras agrícolas americanas. O entendimento nasceu do encontro entre Trump e Xi na Coreia do Sul, em outubro de 2025, e já tinha sido renovado em setembro.",
+   "porque": "A trégua adia o conflito, mas não o resolve. Trump ainda precisa decidir se veta a lei do Congresso que restringe a venda de chips avançados, e Pequim ameaça responder com novos limites a terras raras. É um exemplo de comércio administrado: as duas maiores economias negociam prazos e cotas de compra entre si, fora da OMC. O Brasil é afetado, porque a compra de produtos agrícolas dos EUA pela China concorre com a soja brasileira, enquanto a tensão valoriza as reservas brasileiras de terras raras. No edital, liga comércio internacional e cadeias de suprimento (PI 13.8), China (10.1) e EUA (6).",
+   "fonte": "Al Jazeera; Bloomberg/The Columbian",
+   "url": "https://www.aljazeera.com/economy/2026/12/24/us-and-china-extend-trade-truce-by-6-months-trump-administration-says",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-09-23T220223Z_133756511_RC29PNACKYK4_RTRMADP_3_USA-CHINA-1798070894.jpg?resize=1920%2C1440",
+   "imgCredit": "Foto: Al Jazeera",
+   "curso": false,
+   "ce": {
+    "s": "No GATT, a cláusula da nação mais favorecida, prevista no artigo III, obriga cada membro a dar ao produto importado o mesmo tratamento dado ao similar nacional.",
+    "ans": "E",
+    "exp": "Errado. A definição é a do tratamento nacional, este sim no artigo III. A nação mais favorecida está no artigo I e obriga a estender a todos os membros qualquer vantagem concedida a um país, salvo exceções como as uniões aduaneiras e áreas de livre comércio (art. XXIV)."
+   }
+  },
+  {
+   "id": "2026-12-24-3",
+   "materia": "Política Internacional",
+   "edital": "13; 11; 13.11",
+   "titulo": "Rússia e Ucrânia iniciam trégua de Natal de 48 horas mediada pelos EUA, depois de um dia de ataques que matou ao menos 20",
+   "resumo": "A primeira de três tréguas de 48 horas mediadas pelos EUA começou na noite de quarta (23/12, 18h01 em Brasília). As próximas estão previstas para o Ano-Novo e o Natal ortodoxo, em janeiro. O acerto saiu de telefonemas separados de Trump a Zelensky e a Putin em 11/12. Horas antes, ataques russos mataram ao menos 20 pessoas na Ucrânia e atingiram a sede da Cruz Vermelha em Kiev; Moscou diz ter derrubado mais de 850 drones ucranianos. Os dois lados prometem responder a violações.",
+   "porque": "A pausa testa a capacidade de cada lado de cumprir um compromisso, mas não muda o quadro político: as negociações lideradas pelos EUA não avançaram rumo à paz permanente, e Putin endureceu as exigências territoriais. Vale distinguir trégua (suspensão curta e pontual), armistício (cessação geral das hostilidades) e tratado de paz (fim jurídico da guerra). O ataque à Cruz Vermelha traz o Direito Internacional Humanitário, que protege civis e instalações humanitárias. O Brasil sente a guerra no preço de fertilizantes, trigo e petróleo e defende uma saída negociada com as duas partes. No edital, liga Rússia, segurança europeia e crimes de guerra (13.11).",
+   "fonte": "Al Jazeera; AFP/O Tempo",
+   "url": "https://www.aljazeera.com/news/2026/12/24/russia-ukraine-begin-christmas-ceasefire-after-a-day-of-deadly-strikes",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-23T143737Z_1791635741_RC2MDPAXSRQD_RTRMADP_3_UKRAINE-CRISIS-ATTACK-KYIV-1798090145_b6431b-1798090175.jpg?resize=1200%2C630&quality=80",
+   "imgCredit": "Foto: Al Jazeera",
+   "curso": false,
+   "ce": {
+    "s": "No Memorando de Budapeste, de 1994, os cinco membros permanentes do Conselho de Segurança assinaram com a Ucrânia garantias ligadas à entrega de suas armas nucleares soviéticas.",
+    "ans": "E",
+    "exp": "Errado. Além da Ucrânia, assinaram o memorando apenas Rússia, Estados Unidos e Reino Unido. França e China deram garantias em declarações separadas. Em troca, a Ucrânia aderiu ao TNP como Estado não nuclear."
+   }
+  },
+  {
+   "id": "2026-12-24-4",
+   "materia": "Geografia",
+   "edital": "PI 13.4; Geografia (meio ambiente e integração regional)",
+   "titulo": "Paraguai declara catástrofe climática por 120 dias; cheia do rio Paraguai ameaça recorde e para as obras da Ponte Bioceânica",
+   "resumo": "O presidente Pedro Alliana declarou na quarta (23/12) catástrofe climática em todo o país por 120 dias e autorizou o uso das Forças Armadas em resgates e retiradas. O El Niño mais intenso já registrado provoca as chuvas; um balanço de 14/12 já apontava 121 mil afetados. Em Assunção, o rio Paraguai está em 8,82 m e pode chegar a 9,5 m, acima do recorde de 1983 (9,01 m). A ponte San Ignacio de Loyola, na fronteira com a Argentina, foi interditada. Em Mato Grosso do Sul, cerca de 40 municípios declararam emergência.",
+   "porque": "O rio Paraguai é um eixo da Bacia do Prata e da hidrovia Paraguai–Paraná, saída de um país sem litoral: a cheia é um problema regional. O Brasil é atingido diretamente. Em Porto Murtinho, a água parou as obras da Ponte Bioceânica, peça do corredor rodoviário que ligará o Centro-Oeste ao Pacífico por Paraguai, Argentina e Chile, com retomada prevista para 2027. Segundo a OMM, o El Niño está perto do pico, mas seus efeitos vão atravessar 2027. No edital, liga meio ambiente (PI 13.4), integração física sul-americana e logística, em Geografia. El Niño é um fenômeno natural; o aquecimento global pode agravar seus impactos.",
+   "fonte": "Agência Brasil; Campo Grande News; A Crítica; ONU News (OMM)",
+   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/paraguai-declara-catastrofe-climatica-em-todo-o-pais",
+   "img": "https://imagens.ebc.com.br/FyQuV2G7kIwXEGVDVpgKNd7UFS0=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/23/2026-12-23t142316z_1_lynxmpembm12y_rtroptp_4_paraguay-weather.jpg?itok=VJg03akc",
+   "imgCredit": "Foto: Agência Brasil",
+   "curso": false,
+   "ce": {
+    "s": "O Tratado da Bacia do Prata, assinado em Brasília em 1969, tem como partes Argentina, Bolívia, Brasil, Paraguai e Uruguai.",
+    "ans": "C",
+    "exp": "Certo. São os cinco países da bacia. O tratado busca o desenvolvimento harmônico e a integração física da região. Não confunda com o Tratado de Cooperação Amazônica (1978), de oito países."
+   }
+  },
+  {
+   "id": "2026-12-24-5",
+   "materia": "Política Internacional",
+   "edital": "13.8; 9; Geografia 3.2",
+   "titulo": "Líderes de Mali, Burkina Faso e Níger fazem a 3ª cúpula da Confederação do Sahel, ainda dependentes dos portos da CEDEAO",
+   "resumo": "Os chefes militares Ibrahim Traoré, Assimi Goïta e Abdourahamane Tiani reuniram-se em Uagadugu, na terceira cúpula da Confederação dos Estados do Sahel (AES), marcada para 23/12. Os três países deixaram a CEDEAO em janeiro de 2025 e criaram instituições próprias: parlamento de 45 membros, passaporte e banco de investimento com capital anunciado de 500 bilhões de francos CFA. Mas nenhum deles tem litoral, e todos dependem dos portos de Gana, Togo, Costa do Marfim e Senegal. A CEDEAO já não trata a volta deles como prioridade: quer manter a melhor relação possível, com nova rodada de negociações no início de 2027.",
+   "porque": "O caso mostra que a integração pode retroceder na política e sobreviver na economia: os países continuam na união monetária UEMOA e a circulação de pessoas segue, mas com regras provisórias. A ruptura veio depois dos golpes militares e das sanções da CEDEAO, e acompanha a perda de influência da França no Sahel. Para o Brasil, o tema conta pela política africana e pela zona de paz e cooperação do Atlântico Sul (ZOPACAS), que inclui países costeiros da região. No edital, liga África, blocos econômicos (Geografia 3.2) e a descolonização, em História. Compare com o debate no Mercosul sobre negociar em bloco ou por conta própria.",
+   "fonte": "Al Jazeera; Benin Web TV",
+   "url": "https://www.aljazeera.com/news/2026/12/24/can-west-africa-stay-economically-united-after-the-sahel-split",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2025/12/AP25357451476873-1766555210.jpg?resize=1200%2C675",
+   "imgCredit": "Foto: Al Jazeera",
+   "curso": false,
+   "ce": {
+    "s": "Ao deixarem a CEDEAO, em 2025, Burkina Faso, Mali e Níger saíram também da União Econômica e Monetária do Oeste Africano (UEMOA) e abandonaram o franco CFA.",
+    "ans": "E",
+    "exp": "Errado. Os três deixaram a CEDEAO, mas seguem na UEMOA e usam o franco CFA, moeda com paridade fixa em relação ao euro. São organizações diferentes: a UEMOA tem oito membros e união monetária; a CEDEAO, criada pelo Tratado de Lagos (1975), é mais ampla."
+   }
+  }
+ ]
+}

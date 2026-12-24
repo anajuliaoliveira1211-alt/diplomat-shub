@@ -5,7 +5,7 @@
  "edital": "13",
  "week": "2026-W52",
  "notionUrl": "",
- "updatedAt": "2026-12-23",
+ "updatedAt": "2026-12-24",
  "items": [
   {
    "id": "c1",
@@ -250,25 +250,104 @@
    "q": "O que é o Marco Comum do G20 para o tratamento da dívida?",
    "a": "Mecanismo criado em 2020 para que credores do Clube de Paris e credores bilaterais novos, como a China, reestruturem juntos a dívida de países de baixa renda.",
    "exp": "O Senegal pediu tratamento por ele. Em 18/12, 20 credores liderados por China e França deram garantias, e em 21/12 o FMI aprovou cerca de US$ 2 bilhões."
+  },
+  {
+   "id": "c17",
+   "t": "c",
+   "s": "A Carta da ONU proíbe o uso da força nas relações internacionais, mas não alcança a simples ameaça de empregá-la.",
+   "ans": "E",
+   "exp": "Errado. O art. 2º, §4º, manda os membros evitarem tanto a ameaça quanto o uso da força contra a integridade territorial ou a independência política de qualquer Estado. As exceções são a legítima defesa (art. 51) e a ação autorizada pelo Conselho de Segurança (Capítulo VII).",
+   "trap": 4,
+   "ctx": "Brasil repudia declarações dos EUA sobre uso da força contra Cuba e culpa a paralisia do Conselho de Segurança pela escalada"
+  },
+  {
+   "id": "f17",
+   "t": "f",
+   "q": "Que princípios constitucionais o Itamaraty invocou ao repudiar as ameaças dos EUA a Cuba?",
+   "a": "Não intervenção e autodeterminação dos povos, ambos no art. 4º da Constituição.",
+   "exp": "Na nota de 23/12, o Brasil também ligou a escalada à paralisia do Conselho de Segurança e ao enfraquecimento das instituições multilaterais."
+  },
+  {
+   "id": "c18",
+   "t": "c",
+   "s": "No GATT, a cláusula da nação mais favorecida, prevista no artigo III, obriga cada membro a dar ao produto importado o mesmo tratamento dado ao similar nacional.",
+   "ans": "E",
+   "exp": "Errado. A definição é a do tratamento nacional, este sim no artigo III. A nação mais favorecida está no artigo I e obriga a estender a todos os membros qualquer vantagem concedida a um país, salvo exceções como as uniões aduaneiras e áreas de livre comércio (art. XXIV).",
+   "trap": 6,
+   "ctx": "EUA e China prorrogam a trégua comercial por seis meses, até 10 de julho de 2027, em meio à disputa sobre chips"
+  },
+  {
+   "id": "f18",
+   "t": "f",
+   "q": "Até quando foi prorrogada a trégua comercial EUA–China e o que ela prevê?",
+   "a": "Até 10 de julho de 2027. Os EUA mantêm congeladas as tarifas mais altas, e a China adia controles sobre terras raras e compra mais produtos agrícolas.",
+   "exp": "Anunciada em 23/12/2026. A trégua nasceu do encontro Trump–Xi na Coreia do Sul, em outubro de 2025, e venceria em 10 de janeiro."
+  },
+  {
+   "id": "c19",
+   "t": "c",
+   "s": "No Memorando de Budapeste, de 1994, os cinco membros permanentes do Conselho de Segurança assinaram com a Ucrânia garantias ligadas à entrega de suas armas nucleares soviéticas.",
+   "ans": "E",
+   "exp": "Errado. Além da Ucrânia, assinaram o memorando apenas Rússia, Estados Unidos e Reino Unido. França e China deram garantias em declarações separadas. Em troca, a Ucrânia aderiu ao TNP como Estado não nuclear.",
+   "trap": 4,
+   "ctx": "Rússia e Ucrânia iniciam trégua de Natal de 48 horas mediada pelos EUA, depois de um dia de ataques que matou ao menos 20"
+  },
+  {
+   "id": "f19",
+   "t": "f",
+   "q": "Qual é a diferença entre trégua, armistício e tratado de paz?",
+   "a": "A trégua suspende os combates por prazo curto; o armistício cessa as hostilidades de forma geral; o tratado de paz encerra juridicamente a guerra.",
+   "exp": "Em 23/12/2026 começou a primeira de três tréguas de 48 horas entre Rússia e Ucrânia. Na Coreia, há armistício desde 1953, mas nunca houve tratado de paz."
+  },
+  {
+   "id": "c20",
+   "t": "c",
+   "s": "O Tratado da Bacia do Prata, assinado em Brasília em 1969, tem como partes Argentina, Bolívia, Brasil, Paraguai e Uruguai.",
+   "ans": "C",
+   "exp": "Certo. São os cinco países da bacia. O tratado busca o desenvolvimento harmônico e a integração física da região. Não confunda com o Tratado de Cooperação Amazônica (1978), de oito países.",
+   "ctx": "Paraguai declara catástrofe climática por 120 dias; cheia do rio Paraguai ameaça recorde e para as obras da Ponte Bioceânica"
+  },
+  {
+   "id": "f20",
+   "t": "f",
+   "q": "Por que a cheia do rio Paraguai de dezembro de 2026 atinge a integração sul-americana?",
+   "a": "Porque interditou a ponte San Ignacio de Loyola (Paraguai–Argentina) e parou, em Porto Murtinho, as obras da Ponte Bioceânica, do corredor que ligará o Centro-Oeste ao Pacífico.",
+   "exp": "O Paraguai declarou catástrofe climática por 120 dias em 23/12, sob o El Niño mais intenso já registrado."
+  },
+  {
+   "id": "c21",
+   "t": "c",
+   "s": "Ao deixarem a CEDEAO, em 2025, Burkina Faso, Mali e Níger saíram também da União Econômica e Monetária do Oeste Africano (UEMOA) e abandonaram o franco CFA.",
+   "ans": "E",
+   "exp": "Errado. Os três deixaram a CEDEAO, mas seguem na UEMOA e usam o franco CFA, moeda com paridade fixa em relação ao euro. São organizações diferentes: a UEMOA tem oito membros e união monetária; a CEDEAO, criada pelo Tratado de Lagos (1975), é mais ampla.",
+   "trap": 5,
+   "ctx": "Líderes de Mali, Burkina Faso e Níger fazem a 3ª cúpula da Confederação do Sahel, ainda dependentes dos portos da CEDEAO"
+  },
+  {
+   "id": "f21",
+   "t": "f",
+   "q": "O que é a Confederação dos Estados do Sahel (AES)?",
+   "a": "O agrupamento de Mali, Burkina Faso e Níger, governados por militares, que deixaram a CEDEAO em janeiro de 2025.",
+   "exp": "Fez a terceira cúpula em Uagadugu, em dezembro de 2026. Os três países não têm litoral e dependem dos portos dos vizinhos."
   }
  ],
  "resumo": [
   {
    "k": "capa",
-   "b": "Brasil–EUA destravam embaixadas, ONU com interina, Ucrânia, Irã, FMI no Senegal e mais"
+   "b": "Brasil critica EUA por Cuba, trégua de Natal na Ucrânia, ONU com interina e mais"
   },
   {
-   "t": "Brasil–EUA: fim do impasse",
-   "b": "Em 22/12, o Brasil aceitou Daniel Perez como embaixador dos EUA, e Washington vai restaurar o visto da embaixadora Viotti, revogado em agosto.",
+   "t": "Brasil–EUA: embaixadas e Cuba",
+   "b": "Em 22/12, Brasil e EUA destravaram a troca de embaixadores. No dia seguinte, o Itamaraty repudiou as falas de Washington sobre usar a força contra Cuba.",
    "l": [
     "Agrément: art. 4º da Convenção de 1961",
-    "Recusa não precisa ser justificada",
-    "Tarifas continuam: painel na OMC"
+    "CF, art. 4º: não intervenção",
+    "Carta da ONU veda ameaça e uso da força"
    ],
-   "n": "Posse em 5/1; Faleiro assume o Itamaraty em 2027."
+   "n": "As tarifas seguem em vigor, com painel na OMC."
   },
   {
-   "t": "Argentina e Mercosul–UE",
+   "t": "Argentina, UE e Mercosul",
    "b": "Lula convidou a vice Villarruel, e não Milei, para a posse. No Senado, 12 senadores pedem usar a Lei de Reciprocidade contra o veto da UE a frango e mel.",
    "l": [
     "Brasil–Argentina: sem embaixadores desde agosto",
@@ -277,72 +356,70 @@
    ]
   },
   {
-   "t": "ONU: Pollard, a interina",
-   "b": "Em 21/12, o Conselho de Segurança recomendou Catherine Pollard, da Guiana, para chefiar a ONU de 1º/1 a 28/2/2027. A decisão final cabe à Assembleia Geral.",
+   "t": "Paraguai sob o El Niño",
+   "b": "Em 23/12, o Paraguai declarou catástrofe climática por 120 dias. A cheia parou as obras da Ponte Bioceânica e atingiu Mato Grosso do Sul.",
    "l": [
-    "Resolução 2846, por aclamação",
+    "Rio Paraguai pode passar o recorde de 1983",
+    "Tratado da Bacia do Prata: 1969, 5 países",
+    "OMM: efeitos do El Niño vão por 2027"
+   ]
+  },
+  {
+   "t": "ONU: Pollard, a interina",
+   "b": "Em 23/12, a Assembleia Geral nomeou Catherine Pollard, da Guiana, para chefiar a ONU de 1º/1 a 28/2/2027. É a primeira mulher no posto.",
+   "l": [
+    "Conselho recomenda, Assembleia nomeia",
     "11 votações fracassadas desde julho",
     "Não pode concorrer ao cargo efetivo"
    ],
    "n": "Precedente: U Thant, interino em 1961."
   },
   {
-   "t": "Ucrânia: trégua curta, garantia incerta",
-   "b": "Kushner condicionou a garantia dos EUA a um acordo de segurança entre Europa e Rússia. A 1ª de três tréguas de 48 horas começa em 24/12, após ataques a Kiev.",
+   "t": "Ucrânia: trégua de Natal",
+   "b": "A 1ª de três tréguas de 48 horas começou em 23/12, após ataques que mataram ao menos 20. Não há avanço para uma paz permanente.",
    "l": [
-    "Modelo em debate: parecido com o art. 5",
-    "Lituânia e Suécia recusam discutir agora",
-    "Rússia quer recuo da OTAN no Leste"
+    "Kushner: garantia depende de pacto europeu",
+    "Trégua não é armistício nem tratado de paz",
+    "Budapeste (1994): EUA, Reino Unido e Rússia"
    ]
   },
   {
-   "t": "Irã, Líbano e Gaza",
-   "b": "Rubio disse que a guerra com o Irã não está perto do fim, e Ormuz mantém o petróleo caro. Hezbollah e Hamas resistem ao desarmamento.",
+   "t": "Irã, Líbano, Gaza e Ásia nuclear",
+   "b": "A guerra com o Irã mantém o petróleo caro. Hezbollah e Hamas resistem ao desarmamento. Kim promete ampliar o arsenal; Índia e Paquistão trocam protestos.",
    "l": [
-    "Ormuz: única saída marítima do Golfo Pérsico",
     "Trânsito em estreitos não se suspende",
     "Conselho da Paz: Res. 2803 (2025)",
-    "UNIFIL sai ao longo de 2027"
-   ]
-  },
-  {
-   "t": "EUA x China: chips e vistos",
-   "b": "O Congresso dos EUA aprovou limites à venda de chips de IA à China. Washington também cassou vistos de nove pessoas do Caribe e da América Central.",
-   "l": [
-    "Art. XXI do GATT: exceção de segurança",
-    "Rússia – Trânsito (2019): exame de boa-fé",
-    "Panamá reconheceu Pequim em 2017"
-   ]
-  },
-  {
-   "t": "FMI e a dívida do Senegal",
-   "b": "O FMI aprovou cerca de US$ 2 bilhões em 21/12, depois de revelada uma dívida oculta e de garantias de 20 países credores.",
-   "l": [
-    "Marco Comum do G20 (2020)",
-    "China e França lideram os credores",
-    "Brasil no Clube de Paris desde 2016"
-   ],
-   "n": "Sem dívida sustentável, o FMI não empresta."
-  },
-  {
-   "t": "Ásia nuclear e leste do Congo",
-   "b": "Kim anunciou medidas para ampliar o arsenal; Índia e Paquistão trocaram protestos. No Congo, a FRN, que inclui o M23, avançou e ameaça Uvira.",
-   "l": [
     "Coreia do Norte: no TNP de 1985 a 2003",
-    "Índia, Paquistão e Israel: nunca aderiram",
-    "Kinshasa acusa Ruanda, que nega",
-    "MONUSCO renovada por mais um ano"
+    "Índia, Paquistão e Israel: nunca aderiram"
+   ]
+  },
+  {
+   "t": "EUA x China: trégua e chips",
+   "b": "A trégua comercial foi prorrogada até 10/7/2027. Mas o Congresso dos EUA limitou chips de IA, e Washington cassou vistos por laços com Pequim.",
+   "l": [
+    "China adia controles sobre terras raras",
+    "Art. XXI do GATT: exceção de segurança",
+    "NMF: art. I; tratamento nacional: art. III"
+   ]
+  },
+  {
+   "t": "África: Sahel, Senegal e Congo",
+   "b": "A Confederação do Sahel fez sua 3ª cúpula, fora da CEDEAO. O FMI aprovou US$ 2 bilhões para o Senegal. No Congo, a FRN, com o M23, ameaça Uvira.",
+   "l": [
+    "Mali, Burkina e Níger seguem na UEMOA",
+    "Marco Comum do G20 (2020) para dívidas",
+    "Brasil no Clube de Paris desde 2016"
    ]
   },
   {
    "k": "fim",
    "t": "Pegadinhas que caem",
    "l": [
+    "A Carta da ONU proíbe também a ameaça de força",
+    "Sair da CEDEAO não é sair do franco CFA",
+    "França e China não assinaram Budapeste",
     "Romper relações diplomáticas não rompe as consulares",
-    "O SPS admite proteção mais alta, se houver base científica",
-    "O art. 5 da OTAN não impõe uso automático da força",
-    "A Coreia do Norte já foi parte do TNP",
-    "Ministro não passa pelo Senado; chefe de missão, sim"
+    "A Coreia do Norte já foi parte do TNP"
    ]
   }
  ]
