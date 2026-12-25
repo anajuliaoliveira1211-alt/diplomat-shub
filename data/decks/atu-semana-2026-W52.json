@@ -5,7 +5,7 @@
  "edital": "13",
  "week": "2026-W52",
  "notionUrl": "",
- "updatedAt": "2026-12-24",
+ "updatedAt": "2026-12-25",
  "items": [
   {
    "id": "c1",
@@ -329,50 +329,129 @@
    "q": "O que é a Confederação dos Estados do Sahel (AES)?",
    "a": "O agrupamento de Mali, Burkina Faso e Níger, governados por militares, que deixaram a CEDEAO em janeiro de 2025.",
    "exp": "Fez a terceira cúpula em Uagadugu, em dezembro de 2026. Os três países não têm litoral e dependem dos portos dos vizinhos."
+  },
+  {
+   "id": "c22",
+   "t": "c",
+   "s": "O Acordo TRIPS, da OMC, dá a todos os produtos agrícolas e alimentícios a mesma proteção reforçada que concede às indicações geográficas de vinhos e destilados.",
+   "ans": "E",
+   "exp": "Errado. O art. 22 traz a proteção geral das indicações geográficas, contra o uso que engane o público ou configure concorrência desleal. A proteção reforçada do art. 23, que vale mesmo sem engano ao consumidor, alcança só vinhos e destilados.",
+   "trap": 1,
+   "ctx": "Nova lei agrícola dos EUA quer exportar 'parmesão' e 'brie' americanos e abre disputa com a Europa sobre indicações geográficas"
+  },
+  {
+   "id": "f22",
+   "t": "f",
+   "q": "O que é uma indicação geográfica e por que ela opõe UE e EUA?",
+   "a": "É o nome de um lugar que identifica um produto por sua origem e reputação. A UE protege nomes como parmesão e feta; os EUA os consideram genéricos.",
+   "exp": "A lei agrícola americana sancionada em 23/12/2026 busca liberar esses nomes em mercados externos. No TRIPS, veja os arts. 22 e 23."
+  },
+  {
+   "id": "c23",
+   "t": "c",
+   "s": "Pela Resolução 2065 (1965), a Assembleia Geral da ONU reconheceu a soberania argentina sobre as Ilhas Malvinas.",
+   "ans": "E",
+   "exp": "Errado. A resolução reconheceu a existência de uma disputa de soberania entre Argentina e Reino Unido e convidou os dois a negociar, levando em conta os interesses da população das ilhas. Não atribuiu a soberania a nenhum deles.",
+   "trap": 5,
+   "ctx": "Milei diz que o alinhamento com Trump levará a Argentina a recuperar as Malvinas; Londres insiste na autodeterminação dos ilhéus"
+  },
+  {
+   "id": "f23",
+   "t": "f",
+   "q": "Quais princípios Argentina e Reino Unido invocam na disputa das Malvinas?",
+   "a": "A Argentina invoca a integridade territorial; o Reino Unido, a autodeterminação dos habitantes.",
+   "exp": "Os britânicos ocupam as ilhas desde 1833. O Brasil apoia o pleito argentino e defende solução negociada."
+  },
+  {
+   "id": "c24",
+   "t": "c",
+   "s": "A Comunidade do Caribe (CARICOM), criada pelo Tratado de Chaguaramas, em 1973, tem Cuba entre seus membros plenos.",
+   "ans": "E",
+   "exp": "Errado. O tratado e a data estão certos (Chaguaramas fica em Trinidad e Tobago), mas Cuba não é membro da CARICOM. Ela participa de outros foros, como a CELAC e a Associação dos Estados do Caribe.",
+   "trap": 4,
+   "ctx": "Trump promete decidir 'nas próximas semanas' sobre ação militar em Cuba; Trinidad e Tobago rebaixa laços com Havana e China cobra fim das ameaças"
+  },
+  {
+   "id": "f24",
+   "t": "f",
+   "q": "Rebaixar relações diplomáticas é o mesmo que rompê-las?",
+   "a": "Não. No rebaixamento, a representação cai de nível, mas a relação continua.",
+   "exp": "Em 24/12/2026, Trinidad e Tobago rebaixou os laços com Cuba e manteve as relações consulares."
+  },
+  {
+   "id": "c25",
+   "t": "c",
+   "s": "O Tratado de Cooperação e Segurança Mútua de 1960 obriga o Japão a defender os Estados Unidos em caso de ataque ao território continental americano.",
+   "ans": "E",
+   "exp": "Errado. O art. V trata de ataques armados nos territórios sob administração do Japão. A relação é assimétrica: os EUA se comprometem com a defesa do Japão, que em troca cede bases (art. VI).",
+   "trap": 5,
+   "ctx": "Japão pagará recorde de US$ 10,25 bilhões em cinco anos para manter as tropas dos EUA e aumenta em 50% o orçamento de defesa"
+  },
+  {
+   "id": "f25",
+   "t": "f",
+   "q": "O que é o 'apoio da nação anfitriã' pago pelo Japão?",
+   "a": "É a contribuição japonesa para o custo das tropas dos EUA no país: serviços, manutenção e salários de funcionários locais.",
+   "exp": "Para 2027–2031, o valor será recorde: 1,66 trilhão de ienes, alta de 51%."
+  },
+  {
+   "id": "c26",
+   "t": "c",
+   "s": "Em 2011, como membro não permanente do Conselho de Segurança, o Brasil votou contra a Resolução 1973, que autorizou o uso da força para proteger civis na Líbia.",
+   "ans": "E",
+   "exp": "Errado. O Brasil se absteve, assim como Alemanha, China, Índia e Rússia. A resolução passou com 10 votos a favor e nenhum contra. A abstenção de um membro permanente não equivale a veto.",
+   "trap": 4,
+   "ctx": "Líbia faz 75 anos de independência dividida: EUA dizem ter plano quase pronto para unir os exércitos, mas o leste entrega o comando ao filho de Haftar"
+  },
+  {
+   "id": "f26",
+   "t": "f",
+   "q": "O que propõe a 'responsabilidade ao proteger', lançada pelo Brasil em 2011?",
+   "a": "Que o uso da força para proteger civis seja o último recurso, proporcional e fiscalizado pelo Conselho de Segurança.",
+   "exp": "Foi a resposta brasileira à forma como a OTAN aplicou a Resolução 1973 na Líbia. Complementa a 'responsabilidade de proteger' (R2P), de 2005."
   }
  ],
  "resumo": [
   {
    "k": "capa",
-   "b": "Brasil critica EUA por Cuba, trégua de Natal na Ucrânia, ONU com interina e mais"
+   "b": "Cuba sob ameaça, tréguas na Ucrânia e no comércio, ONU interina, Malvinas e Líbia"
   },
   {
-   "t": "Brasil–EUA: embaixadas e Cuba",
-   "b": "Em 22/12, Brasil e EUA destravaram a troca de embaixadores. No dia seguinte, o Itamaraty repudiou as falas de Washington sobre usar a força contra Cuba.",
+   "t": "Cuba: a crise se espalha",
+   "b": "Trump promete decidir em semanas sobre ação militar. O Brasil repudiou a ameaça, a China cobrou o fim do cerco, e Trinidad rebaixou laços com Havana.",
    "l": [
-    "Agrément: art. 4º da Convenção de 1961",
     "CF, art. 4º: não intervenção",
-    "Carta da ONU veda ameaça e uso da força"
+    "Carta da ONU veda ameaça e uso da força",
+    "CARICOM: Cuba não é membro"
    ],
-   "n": "As tarifas seguem em vigor, com painel na OMC."
+   "n": "Brasil e EUA destravaram os embaixadores em 22/12."
   },
   {
-   "t": "Argentina, UE e Mercosul",
-   "b": "Lula convidou a vice Villarruel, e não Milei, para a posse. No Senado, 12 senadores pedem usar a Lei de Reciprocidade contra o veto da UE a frango e mel.",
+   "t": "Argentina e Malvinas",
+   "b": "Milei aposta no alinhamento com Trump para recuperar as ilhas. Lula convidou a vice Villarruel, e não Milei, para a posse.",
    "l": [
-    "Brasil–Argentina: sem embaixadores desde agosto",
-    "Lei 15.122/2025: contramedidas comerciais",
-    "SPS: medida sanitária exige base científica"
+    "Res. 2065 (1965): há disputa, negociem",
+    "Londres: autodeterminação, voto de 2013",
+    "Brasil apoia o pleito argentino"
    ]
   },
   {
-   "t": "Paraguai sob o El Niño",
-   "b": "Em 23/12, o Paraguai declarou catástrofe climática por 120 dias. A cheia parou as obras da Ponte Bioceânica e atingiu Mato Grosso do Sul.",
+   "t": "Comércio: UE, EUA e nomes de queijo",
+   "b": "Lei dos EUA quer liberar 'brie' e 'parmesão' americanos lá fora. No Senado, pedem a Lei de Reciprocidade contra o veto da UE a frango e mel.",
    "l": [
-    "Rio Paraguai pode passar o recorde de 1983",
-    "Tratado da Bacia do Prata: 1969, 5 países",
-    "OMM: efeitos do El Niño vão por 2027"
+    "TRIPS: art. 22 geral, art. 23 vinhos",
+    "Mercosul–UE protege nomes dos dois lados",
+    "Lei 15.122/2025: contramedidas"
    ]
   },
   {
-   "t": "ONU: Pollard, a interina",
-   "b": "Em 23/12, a Assembleia Geral nomeou Catherine Pollard, da Guiana, para chefiar a ONU de 1º/1 a 28/2/2027. É a primeira mulher no posto.",
+   "t": "ONU interina e El Niño no Prata",
+   "b": "Catherine Pollard, da Guiana, chefia a ONU de 1º/1 a 28/2/2027. No Paraguai, a cheia levou à catástrofe climática e parou a Ponte Bioceânica.",
    "l": [
     "Conselho recomenda, Assembleia nomeia",
-    "11 votações fracassadas desde julho",
-    "Não pode concorrer ao cargo efetivo"
-   ],
-   "n": "Precedente: U Thant, interino em 1961."
+    "Pollard: 1ª mulher no posto",
+    "Tratado da Bacia do Prata: 1969, 5 países"
+   ]
   },
   {
    "t": "Ucrânia: trégua de Natal",
@@ -384,22 +463,21 @@
    ]
   },
   {
-   "t": "Irã, Líbano, Gaza e Ásia nuclear",
-   "b": "A guerra com o Irã mantém o petróleo caro. Hezbollah e Hamas resistem ao desarmamento. Kim promete ampliar o arsenal; Índia e Paquistão trocam protestos.",
+   "t": "Oriente Médio e Líbia",
+   "b": "A guerra com o Irã encarece o petróleo; Hezbollah e Hamas resistem ao desarmamento. Na Líbia, os EUA tentam unir exércitos rivais.",
    "l": [
-    "Trânsito em estreitos não se suspende",
     "Conselho da Paz: Res. 2803 (2025)",
-    "Coreia do Norte: no TNP de 1985 a 2003",
-    "Índia, Paquistão e Israel: nunca aderiram"
+    "Líbia: Res. 1973 (2011), Brasil se absteve",
+    "Responsabilidade ao proteger: ideia do Brasil"
    ]
   },
   {
-   "t": "EUA x China: trégua e chips",
-   "b": "A trégua comercial foi prorrogada até 10/7/2027. Mas o Congresso dos EUA limitou chips de IA, e Washington cassou vistos por laços com Pequim.",
+   "t": "Ásia: chips, bases e bombas",
+   "b": "EUA e China prorrogam a trégua comercial até 10/7/2027, mas brigam por chips. O Japão paga recorde por tropas dos EUA, e Kim amplia o arsenal.",
    "l": [
-    "China adia controles sobre terras raras",
     "Art. XXI do GATT: exceção de segurança",
-    "NMF: art. I; tratamento nacional: art. III"
+    "Japão–EUA: tratado de 1960, assimétrico",
+    "Coreia do Norte: no TNP de 1985 a 2003"
    ]
   },
   {
@@ -415,11 +493,11 @@
    "k": "fim",
    "t": "Pegadinhas que caem",
    "l": [
+    "TRIPS: proteção reforçada só a vinhos e destilados",
     "A Carta da ONU proíbe também a ameaça de força",
+    "Líbia, 2011: o Brasil se absteve, não votou contra",
     "Sair da CEDEAO não é sair do franco CFA",
-    "França e China não assinaram Budapeste",
-    "Romper relações diplomáticas não rompe as consulares",
-    "A Coreia do Norte já foi parte do TNP"
+    "França e China não assinaram Budapeste"
    ]
   }
  ]

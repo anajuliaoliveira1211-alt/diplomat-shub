@@ -4,7 +4,7 @@
  "assunto": "Relações Brasil–Argentina",
  "edital": "2",
  "notionUrl": "https://app.notion.com/p/40177560e5fa8069b6f4f65019672154",
- "updatedAt": "2026-10-30",
+ "updatedAt": "2026-12-25",
  "items": [
   {
    "id": "f1",
@@ -221,87 +221,270 @@
    "ano": "2017",
    "prova": "Manhã · Q12 item 4",
    "ctx": "Com referência à evolução recente do Mercado Comum do Sul (MERCOSUL), que já conta com vinte e cinco anos de existência."
+  },
+  {
+   "id": "f9",
+   "t": "f",
+   "q": "Quais são as três bandeiras do peronismo?",
+   "a": "Justiça social, independência econômica e soberania política.",
+   "exp": "Na política externa, elas se traduzem na 'terceira posição', distante tanto dos EUA quanto da URSS."
+  },
+  {
+   "id": "f10",
+   "t": "f",
+   "q": "O que Perón propôs com o novo Pacto ABC, em 1953?",
+   "a": "A união de Argentina, Brasil e Chile, com viés de autonomia diante dos EUA.",
+   "exp": "O Brasil não aderiu. A proposta foi formulada a partir da Ata de Santiago, entre Argentina e Chile."
+  },
+  {
+   "id": "f11",
+   "t": "f",
+   "q": "O que foi o Encontro de Uruguaiana, em abril de 1961?",
+   "a": "A reunião de Jânio Quadros e Arturo Frondizi, que gerou o Convênio de Amizade e Consulta.",
+   "exp": "Uruguaiana é uma cidade gaúcha na fronteira com a Argentina. O encontro não envolveu o Uruguai."
+  },
+  {
+   "id": "f12",
+   "t": "f",
+   "q": "Por que a visita de Figueiredo à Argentina, em 1980, é um marco?",
+   "a": "Foi a primeira de um presidente brasileiro em 45 anos e trouxe o acordo de cooperação nuclear.",
+   "exp": "A visita só foi possível porque o Acordo Tripartite (1979) encerrou o conflito Itaipu–Corpus."
+  },
+  {
+   "id": "f13",
+   "t": "f",
+   "q": "O que mudou entre o Tratado de 1988 e a Ata de Buenos Aires, de 1990?",
+   "a": "O prazo do mercado comum bilateral caiu de dez anos para 31 de dezembro de 1994.",
+   "exp": "O Tratado de Assunção (1991) manteve essa data e incluiu Paraguai e Uruguai."
+  },
+  {
+   "id": "f14",
+   "t": "f",
+   "q": "O que é o realismo periférico?",
+   "a": "A tese de Carlos Escudé de que um país periférico ganha mais ao evitar confrontos com a potência dominante.",
+   "exp": "Inspirou o alinhamento de Menem aos EUA, com apoio à ALCA e participação na Guerra do Golfo."
+  },
+  {
+   "id": "f15",
+   "t": "f",
+   "q": "O que causou o contencioso comercial Brasil–Argentina de 1999?",
+   "a": "A desvalorização do real, em janeiro, enquanto o peso seguia preso ao dólar pela conversibilidade.",
+   "exp": "Os produtos brasileiros ficaram mais baratos, e a Argentina reagiu com barreiras."
+  },
+  {
+   "id": "f16",
+   "t": "f",
+   "q": "O que representam o Consenso de Buenos Aires (2003) e a Ata de Copacabana (2004)?",
+   "a": "A virada de Lula e Kirchner para uma integração com dimensão política e social, além da comercial.",
+   "exp": "A diretriz é resumida como convergência regional, cooperação multissetorial e paciência estratégica."
+  },
+  {
+   "id": "f17",
+   "t": "f",
+   "q": "Como Brasil e Argentina cooperam na área nuclear desde 2008?",
+   "a": "Pela COBEN e pelos reatores de pesquisa: o RMB brasileiro tem como referência o RA-10 argentino.",
+   "exp": "Um dos objetivos é produzir na região o molibdênio-99, usado na medicina nuclear."
+  },
+  {
+   "id": "f18",
+   "t": "f",
+   "q": "Como é o comércio de veículos entre Brasil e Argentina?",
+   "a": "É o principal item da pauta nos dois sentidos, mas segue regime próprio, fora do livre comércio do Mercosul.",
+   "exp": "Em 2025, o comércio bilateral foi de cerca de US$ 31 bilhões, com superávit brasileiro de US$ 5,2 bilhões."
+  },
+  {
+   "id": "m5",
+   "t": "m",
+   "q": "Quem assumiu a presidência argentina logo após a queda de Perón, em setembro de 1955?",
+   "opts": [
+    "Eduardo Lonardi",
+    "Pedro Eugenio Aramburu",
+    "Arturo Frondizi",
+    "Juan Carlos Onganía"
+   ],
+   "ans": 0,
+   "exp": "Lonardi chefiou a 'Revolução Libertadora' e foi substituído por Aramburu em novembro de 1955. Frondizi governou de 1958 a 1962; Onganía, de 1966 a 1970."
+  },
+  {
+   "id": "m6",
+   "t": "m",
+   "q": "O regime de conversibilidade, que fixou a paridade do peso com o dólar, foi obra de:",
+   "opts": [
+    "Domingo Cavallo, no governo Menem",
+    "José López Rega, no governo Isabelita",
+    "Raúl Alfonsín, no Plano Austral",
+    "Néstor Kirchner, em 2003"
+   ],
+   "ans": 0,
+   "exp": "A Lei de Conversibilidade é de 1991, no governo Menem. O modelo ruiu na crise de 2001."
+  },
+  {
+   "id": "m7",
+   "t": "m",
+   "q": "Qual divergência opôs Brasil e Argentina no Mercosul sob Bolsonaro e Alberto Fernández?",
+   "opts": [
+    "O corte da Tarifa Externa Comum",
+    "A adesão da Bolívia à ABACC",
+    "A construção de Itaipu",
+    "A volta ao Pacto ABC"
+   ],
+   "ans": 0,
+   "exp": "Paulo Guedes defendia reduzir a TEC. Buenos Aires temia expor a indústria e agravar a falta de reservas."
+  },
+  {
+   "id": "c13",
+   "t": "c",
+   "s": "A Declaração de Uruguaiana, de 1961, resultou de um encontro entre os presidentes do Brasil e do Uruguai.",
+   "ans": "E",
+   "exp": "Errado. O encontro foi entre Jânio Quadros e o argentino Arturo Frondizi, na cidade gaúcha de Uruguaiana.",
+   "trap": 3
+  },
+  {
+   "id": "c14",
+   "t": "c",
+   "s": "Em 1964, o governo Castelo Branco interceptou no Brasil a tentativa de Perón de voltar à Argentina.",
+   "ans": "C",
+   "exp": "Certo. Perón vinha do exílio na Espanha, foi detido na escala no Rio de Janeiro, em dezembro, e mandado de volta. Só retornou à Argentina nos anos 1970."
+  },
+  {
+   "id": "c15",
+   "t": "c",
+   "s": "O anúncio político do acordo Mercosul–União Europeia, em junho de 2019, ocorreu no governo de Alberto Fernández.",
+   "ans": "E",
+   "exp": "Errado. O presidente argentino era Mauricio Macri. Fernández tomou posse em dezembro de 2019. As negociações foram concluídas em dezembro de 2024, e a assinatura foi em 2026.",
+   "trap": 3
+  },
+  {
+   "id": "c16",
+   "t": "c",
+   "s": "Quando Figueiredo visitou Buenos Aires, em 1980, a Argentina já havia voltado à democracia.",
+   "ans": "E",
+   "exp": "Errado. A ditadura argentina durou até dezembro de 1983, com a posse de Alfonsín. Em 1980, os dois países eram governados por militares.",
+   "trap": 4
+  },
+  {
+   "id": "c17",
+   "t": "c",
+   "s": "O alinhamento da Argentina aos EUA, nos anos 1990, incluiu o apoio à ALCA e a participação na Guerra do Golfo.",
+   "ans": "C",
+   "exp": "Certo. Os dois gestos, ligados ao realismo periférico, causaram desconforto no Brasil."
+  },
+  {
+   "id": "c18",
+   "t": "c",
+   "s": "A crise comercial de 1999 no Mercosul decorreu da desvalorização do peso argentino, que barateou os produtos do país vizinho.",
+   "ans": "E",
+   "exp": "Errado. É o inverso: o real se desvalorizou em janeiro de 1999, e o peso continuou atrelado ao dólar até o fim de 2001.",
+   "trap": 2
+  },
+  {
+   "id": "c19",
+   "t": "c",
+   "s": "O Acordo Tripartite de 1979 compatibilizou Itaipu com o projeto argentino de Corpus e abriu caminho para a cooperação nuclear bilateral.",
+   "ans": "C",
+   "exp": "Certo. Encerrado o litígio do rio Paraná, veio a visita de Figueiredo, em 1980, com o acordo nuclear."
+  },
+  {
+   "id": "c20",
+   "t": "c",
+   "s": "Todo o comércio de automóveis entre Brasil e Argentina é livre de restrições desde a criação do Mercosul.",
+   "ans": "E",
+   "exp": "Errado. O setor automotivo tem regime próprio e ainda não foi incorporado ao livre comércio do bloco.",
+   "trap": 1
   }
  ],
  "resumo": [
   {
    "k": "capa",
-   "b": "Brasil–Argentina: da rivalidade à estabilidade estrutural"
+   "b": "Brasil–Argentina: da rivalidade no Prata à aliança estratégica"
   },
   {
-   "t": "Leitura de Candeas",
-   "b": "O artigo de Alessandro Candeas divide a história bilateral em fases de instabilidade e estabilidade, estrutural ou conjuntural.",
+   "t": "A leitura de Candeas",
+   "b": "A história bilateral vai da instabilidade estrutural à estabilidade construída por cooperação e integração.",
    "l": [
-    "Estrutural: base da relação",
-    "Conjuntural: episódios pontuais",
-    "Cinco fases entre 1810 e 2005"
+    "1810–1898: rivalidade estrutural",
+    "1898–1961: cooperação e rivalidade",
+    "1962–1979: volta a rivalidade",
+    "1979–2005: cooperação e integração"
    ]
   },
   {
-   "t": "1810–1898: rivalidade estrutural",
-   "b": "Após as independências, a relação foi marcada por disputas no Prata e por desconfiança mútua.",
+   "t": "Perón e a terceira posição",
+   "b": "Perón (1946–1955) busca autonomia diante de EUA e URSS e propõe um novo Pacto ABC. Critica o alinhamento do Itamaraty a Washington.",
    "l": [
-    "Instabilidade estrutural",
-    "Predomínio da rivalidade",
-    "Herança da rivalidade ibérica"
+    "Dutra via a Argentina como autoritária",
+    "Pacto ABC: proposta de 1953",
+    "Queda em 1955: Lonardi, depois Aramburu"
    ]
   },
   {
-   "t": "1898–1961: busca de cooperação",
-   "b": "A rivalidade deixa de ser estrutural. Há tentativas de aproximação, alternadas com momentos de tensão.",
+   "t": "De Frondizi às ditaduras",
+   "b": "JK e Frondizi se aproximam pela industrialização. Depois do golpe de 1962, volta a desconfiança.",
    "l": [
-    "Instabilidade conjuntural",
-    "Busca de cooperação",
-    "Rivalidade episódica"
+    "OPA: 1958; Uruguaiana: 1961",
+    "Brasil barra a volta de Perón: 1964",
+    "Onganía abre a disputa por Itaipu"
    ]
   },
   {
-   "t": "1962–1979: rivalidade volta",
-   "b": "Predomina de novo a rivalidade, em torno do aproveitamento hidrelétrico do rio Paraná e da construção de Itaipu.",
+   "t": "1979–1985: a virada",
+   "b": "O Acordo Tripartite encerra o litígio Itaipu–Corpus. Em 1980, Figueiredo faz a primeira visita presidencial em 45 anos.",
    "l": [
-    "Instabilidade conjuntural",
-    "Disputa Itaipu–Corpus",
-    "Regimes militares rivais"
-   ]
-  },
-  {
-   "t": "1979–1988: cooperação",
-   "b": "O Acordo Tripartite (1979) abre caminho para a cooperação. Sarney e Alfonsín dão o passo político.",
-   "l": [
-    "Acordo Tripartite (1979)",
-    "Declaração de Iguaçu (1985)",
-    "PICE (1986)",
-    "Tratado de 1988"
+    "Tripartite: 1979",
+    "Acordo nuclear: 1980",
+    "Alfonsín assume em dezembro de 1983"
    ],
-   "n": "Estabilidade estrutural pela cooperação."
+   "n": "A confiança começou ainda sob regimes militares."
   },
   {
-   "t": "1989–2005: integração",
-   "b": "A cooperação é aprofundada com o Mercosul e com a verificação nuclear mútua.",
+   "t": "Da Ata de Iguaçu ao Mercosul",
+   "b": "Sarney e Alfonsín transformam a distensão em integração, e o prazo do mercado comum é antecipado.",
    "l": [
-    "Tratado de Assunção (1991)",
-    "ABACC e acordo com a AIEA",
-    "Mercosul como projeto comum"
+    "Iguaçu: 1985; PICE: 1986",
+    "Tratado de Integração: 1988",
+    "Ata de Buenos Aires: 1990",
+    "Assunção e ABACC: 1991"
+   ]
+  },
+  {
+   "t": "Anos 1990: alinhamento e atrito",
+   "b": "Menem segue o realismo periférico e se aproxima dos EUA. A queda do real, em 1999, abre o contencioso comercial.",
+   "l": [
+    "Conversibilidade: 1991",
+    "Apoio à ALCA e Guerra do Golfo",
+    "Real cai, peso fica preso ao dólar"
    ],
-   "n": "Estabilidade estrutural pela integração."
+   "n": "A crise de 2001 encerra a paridade."
   },
   {
-   "t": "Como cai na prova",
-   "b": "Questões costumam cobrar a ordem dos marcos e a diferença entre estrutural e conjuntural.",
+   "t": "Lula–Kirchner: paciência estratégica",
+   "b": "A partir de 2003, o Mercosul ganha dimensão social e política, e a cooperação chega à energia.",
    "l": [
-    "Ordem: 1979, 1985, 1986, 1991",
-    "Estrutural ≠ conjuntural",
-    "Itaipu: do conflito à cooperação"
+    "Consenso de Buenos Aires: 2003",
+    "Ata de Copacabana: 2004",
+    "COBEN: 2008; RMB e RA-10",
+    "Garabi–Panambi: projeto parado"
+   ]
+  },
+  {
+   "t": "De Macri a Milei",
+   "b": "A relação oscila com os governos: pauta comercial com Temer e Macri, choque com Bolsonaro e Fernández, frieza com Milei.",
+   "l": [
+    "Mercosul–UE anunciado em 2019, com Macri",
+    "Divergência sobre o corte da TEC",
+    "Cooperação antártica: 2023",
+    "2025: US$ 31 bi, superávit do Brasil"
    ]
   },
   {
    "k": "fim",
    "t": "Pegadinhas que caem",
    "l": [
-    "Estrutural e conjuntural não são sinônimos",
-    "A rivalidade de 1962–79 girava em torno do rio Paraná",
-    "O Mercosul (1991) vem depois de Iguaçu (1985)",
-    "Cooperação (1979–88) precede integração (1989–2005)"
+    "Uruguaiana (1961) foi com a Argentina, não com o Uruguai",
+    "Em 1999 caiu o real, não o peso",
+    "Mercosul–UE em 2019: Macri, não Fernández",
+    "Automóveis têm regime próprio no Mercosul",
+    "Cooperação (1979–88) vem antes da integração"
    ]
   }
  ]

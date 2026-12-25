@@ -4,7 +4,7 @@
  "assunto": "Relações Brasil–Índia e Brasil–África do Sul",
  "edital": "10.1",
  "notionUrl": "https://app.notion.com/p/40f77560e5fa80a6a13fd2f4c305464c",
- "updatedAt": "2026-11-30",
+ "updatedAt": "2026-12-25",
  "items": [
   {
    "id": "f1",
@@ -272,95 +272,198 @@
    "prova": "Manhã · Q25 item 4",
    "ctx": "Política externa do governo Obama.",
    "exp": "O acordo nuclear civil EUA–Índia (2005–2008, 'acordo 123') e a isenção do Grupo de Supridores Nucleares deram à Índia tratamento de fato de potência nuclear fora do TNP, permitindo comércio nuclear civil — o gabarito definitivo de 2014 deu Certo."
+  },
+  {
+   "id": "f13",
+   "t": "f",
+   "q": "Quais acordos marcam a institucionalização Brasil–Índia nos anos 2000?",
+   "a": "Comissão Mista (2002), acordo de defesa (2003), espaço exterior (2004) e Parceria Estratégica (2006).",
+   "exp": "A sequência ajuda na prova: primeiro a comissão, depois os acordos setoriais e, por fim, a parceria estratégica."
+  },
+  {
+   "id": "f14",
+   "t": "f",
+   "q": "Que acordos foram assinados na visita de Bolsonaro à Índia, em janeiro de 2020?",
+   "a": "Entre outros, o Acordo de Cooperação e Facilitação de Investimentos (ACFI), previdência social, assistência jurídica mútua e bioenergia.",
+   "exp": "Bolsonaro foi convidado de honra do Dia da República indiano."
+  },
+  {
+   "id": "f15",
+   "t": "f",
+   "q": "Quais temas dominaram a visita de Lula à Índia, em fevereiro de 2026?",
+   "a": "Inteligência artificial, minerais críticos e ampliação do comércio.",
+   "exp": "A visita incluiu a cúpula sobre inteligência artificial em Nova Délhi."
+  },
+  {
+   "id": "f16",
+   "t": "f",
+   "q": "O que é o Fundo IBAS?",
+   "a": "Um fundo de Índia, Brasil e África do Sul que financia projetos em países mais pobres.",
+   "exp": "É um exemplo de cooperação Sul–Sul com terceiros países, um dos três pilares do IBAS."
+  },
+  {
+   "id": "f17",
+   "t": "f",
+   "q": "Quais foram os primeiros marcos da presença brasileira na África do Sul?",
+   "a": "Consulado na Cidade do Cabo (1918), acordo comercial (1939) e legação em Pretória (1947).",
+   "exp": "A relação é anterior ao regime do apartheid, instituído em 1948."
+  },
+  {
+   "id": "m7",
+   "t": "m",
+   "q": "A Parceria Estratégica entre Brasil e Índia foi estabelecida em:",
+   "opts": [
+    "2006",
+    "1996",
+    "2012",
+    "2020"
+   ],
+   "ans": 0,
+   "exp": "Foi em 2006. Em 1996 houve a visita de FHC à Índia; em 2020, a de Bolsonaro."
+  },
+  {
+   "id": "m8",
+   "t": "m",
+   "q": "O que determinou a Resolução 3379 da Assembleia Geral da ONU (1975), apoiada pelo Brasil?",
+   "opts": [
+    "Que o sionismo é uma forma de racismo",
+    "O embargo de armas à África do Sul",
+    "A independência da Namíbia",
+    "A expulsão da África do Sul da ONU"
+   ],
+   "ans": 0,
+   "exp": "A 3379 equiparou o sionismo ao racismo e foi revogada em 1991. O embargo obrigatório de armas à África do Sul veio com a Resolução 418 do Conselho de Segurança (1977)."
+  },
+  {
+   "id": "c14",
+   "t": "c",
+   "s": "A Resolução 3379 da Assembleia Geral, de 1975, que teve o voto favorável do Brasil, instituiu o embargo de armas contra o regime do apartheid.",
+   "ans": "E",
+   "exp": "Errado. A 3379 tratou do sionismo como forma de racismo. O embargo obrigatório de armas à África do Sul foi imposto pelo Conselho de Segurança, na Resolução 418 (1977).",
+   "trap": 3
+  },
+  {
+   "id": "c15",
+   "t": "c",
+   "s": "A decisão brasileira de aderir ao TNP foi uma reação aos testes nucleares indianos de maio de 1998.",
+   "ans": "E",
+   "exp": "Errado. O governo FHC já havia enviado o tratado ao Congresso em 1997. Os testes indianos ocorreram durante a tramitação, e a adesão se completou em 1998.",
+   "trap": 2
+  },
+  {
+   "id": "c16",
+   "t": "c",
+   "s": "A Índia exporta combustíveis refinados para o Brasil e compra petróleo bruto brasileiro.",
+   "ans": "C",
+   "exp": "Certo. É um traço da complementaridade comercial atual, ao lado dos medicamentos genéricos e da tecnologia indianos."
+  },
+  {
+   "id": "c17",
+   "t": "c",
+   "s": "O acordo de cooperação em defesa entre Brasil e África do Sul é de 2003, mesmo ano da criação do IBAS.",
+   "ans": "C",
+   "exp": "Certo. Os dois são de 2003. A Parceria Estratégica com a África do Sul veio depois, em 2010."
+  },
+  {
+   "id": "c18",
+   "t": "c",
+   "s": "O acordo entre o Mercosul e a SACU, em vigor desde 2016, estabeleceu uma área de livre comércio entre os dois blocos.",
+   "ans": "E",
+   "exp": "Errado. É um acordo de preferências tarifárias fixas, assinado pelo Mercosul em 2008. A área de livre comércio é um objetivo futuro.",
+   "trap": 5
   }
  ],
  "resumo": [
   {
    "k": "capa",
-   "b": "Brasil–Índia e Brasil–África do Sul: a cooperação Sul-Sul"
+   "b": "Brasil–Índia e Brasil–África do Sul: parceiros do Sul Global"
   },
   {
    "t": "Brasil–Índia: origens",
-   "b": "Relações desde 1947–48, limitadas por distância e baixa complementaridade; ambos eram protecionistas.",
+   "b": "Relações desde 1948, logo após a independência indiana. A distância e as economias parecidas limitaram o começo.",
    "l": [
-    "Contatos iniciais: 1947–48",
-    "Pautas econômicas similares",
-    "Cana-de-açúcar em comum"
+    "Dois países protecionistas",
+    "Baixa complementaridade inicial",
+    "Ambições internacionais parecidas"
    ]
   },
   {
-   "t": "Anos 1960–70",
-   "b": "Indira Gandhi busca resistência conjunta ao TNP; UNCTAD II em Nova Délhi (1968) une os dois no tema do desenvolvimento.",
+   "t": "Anos 1960–70: TNP e desenvolvimento",
+   "b": "Indira Gandhi visita o Brasil em 1968, e os dois resistem ao TNP. Atuam juntos na UNCTAD II, em Nova Délhi.",
    "l": [
-    "Crítica ao TNP",
+    "TNP visto como discriminatório",
     "UNCTAD II: 1968",
-    "Acordo nuclear: 1970"
+    "Teste indiano de 1974, no Rajastão"
    ],
-   "n": "Teste indiano de 1974 esfria as relações"
+   "n": "O teste de 1974 esfriou a cooperação nuclear."
   },
   {
-   "t": "Anos 1980–90",
-   "b": "Cooperação em etanol e agricultura; reformas econômicas indianas e visitas de alto nível aproximam os países.",
+   "t": "Anos 1980–90: etanol e reformas",
+   "b": "O Brasil oferece a experiência do Pró-Álcool. As aberturas econômicas dos anos 1990 aproximam os dois países.",
    "l": [
-    "Acordo EMBRAPA",
-    "Rao ao Brasil: 1992",
-    "FHC à Índia: 1996"
+    "Saraiva Guerreiro (1984) e Setúbal (1985)",
+    "Rao no Brasil: 1992",
+    "FHC na Índia: 1996"
    ]
   },
   {
-   "t": "Testes de 1998",
-   "b": "Novos testes nucleares indianos levam o Brasil a reforçar sua posição não proliferadora e a aderir ao TNP.",
+   "t": "1998: testes e TNP",
+   "b": "A Índia faz novos testes em maio, e o Brasil critica. No mesmo ano, o Brasil conclui a adesão ao TNP, iniciada antes dos testes.",
    "l": [
-    "Adesão ao TNP: 1998",
-    "Denúncia do acordo",
-    "Perfil não proliferador"
+    "Tratado enviado ao Congresso em 1997",
+    "Índia segue fora do TNP",
+    "Dois caminhos nucleares distintos"
    ]
   },
   {
-   "t": "Fóruns conjuntos",
-   "b": "Comissão mista criada em 2012; atuação em IBAS, G4, BRICS, BASIC e G20.",
+   "t": "Institucionalização",
+   "b": "Nos anos 2000 a relação ganha estrutura própria e agenda comum em foros globais.",
    "l": [
-    "IBAS: 2003",
-    "G4: reforma do CSNU",
-    "BASIC: clima"
+    "Comissão Mista: 2002; defesa: 2003",
+    "Espaço: 2004",
+    "Parceria Estratégica: 2006",
+    "IBAS, G4, BRICS, BASIC e G20"
    ]
   },
   {
    "t": "Aprofundamento recente",
-   "b": "Visita de Bolsonaro (2020) e acordos de investimentos; Amazônia-1 lançado pela Índia (2021).",
+   "b": "Investimentos, espaço, inteligência artificial e minerais críticos puxam a agenda com a Índia.",
    "l": [
-    "Acordo de Facilitação de Investimentos",
-    "Cooperação espacial",
-    "G20 em Nova Délhi: 2023"
+    "ACFI: 2020",
+    "Amazônia-1 lançado pela Índia: 2021",
+    "Modi no Rio (G20): 2024",
+    "Lula na Índia: fevereiro de 2026"
    ]
   },
   {
-   "t": "Brasil–África do Sul",
-   "b": "Consulado no Cabo (1918), legação em Pretória (1947) e comércio sob o apartheid, em contradição com a política africana.",
+   "t": "África do Sul: apartheid e ambiguidade",
+   "b": "O Brasil condenava o colonialismo, mas manteve comércio com o regime do apartheid. Em 1985, adotou embargos.",
    "l": [
-    "Embargo de armas: 1985",
-    "Apoio sul-africano à UNITA",
-    "Aproximação com a África"
+    "Consulado no Cabo: 1918",
+    "Legação em Pretória: 1947",
+    "Pretória apoiava a UNITA em Angola"
    ]
   },
   {
-   "t": "Pós-apartheid",
-   "b": "A África do Sul adere ao TNP (1991); Mandela visita o Brasil; surgem acordo de defesa, IBAS e Mercosul–SACU.",
+   "t": "Pós-apartheid e parceria",
+   "b": "Com a democracia sul-africana, a relação se torna estratégica e chega à indústria de defesa.",
    "l": [
-    "Mandela: 1991 e 1998",
-    "Defesa: 2003",
-    "Parceria Estratégica: 2010"
-   ]
+    "TNP: África do Sul em 1991",
+    "Defesa e IBAS: 2003",
+    "Parceria Estratégica: 2010",
+    "Ramaphosa no Brasil: 2026"
+   ],
+   "n": "Mercosul–SACU: assinado em 2008, em vigor em 2016."
   },
   {
    "k": "fim",
    "t": "Pegadinhas que caem",
    "l": [
-    "G4 = Brasil, Índia, Alemanha, Japão (não África do Sul)",
-    "TNP: Brasil 1998; África do Sul 1991",
-    "Testes indianos esfriaram, não aprofundaram, a cooperação nuclear",
-    "IBAS (2003) ≠ BRICS",
-    "Brasil teve comércio com o apartheid"
+    "G4 tem Alemanha e Japão, não África do Sul",
+    "Res. 3379 (1975): sionismo, não apartheid",
+    "A adesão ao TNP não nasceu dos testes de 1998",
+    "Mercosul–SACU é preferência, não livre comércio",
+    "Parceria Estratégica: Índia 2006, África do Sul 2010"
    ]
   }
  ]

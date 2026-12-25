@@ -1,0 +1,96 @@
+{
+ "kind": "news",
+ "date": "2026-12-25",
+ "cards": [
+  {
+   "id": "2026-12-25-1",
+   "materia": "Política Internacional",
+   "edital": "13.8; 6; Geografia 3.2",
+   "titulo": "Nova lei agrícola dos EUA quer exportar 'parmesão' e 'brie' americanos e abre disputa com a Europa sobre indicações geográficas",
+   "resumo": "Trump sancionou na quarta (23/12) uma lei agrícola de quase mil páginas, com cerca de US$ 1,4 trilhão em ajuda. Um trecho busca permitir que produtores dos EUA usem 'nomes comuns' de alimentos em mercados externos: brie, camembert, parmesão, feta, gouda, prosciutto. Produtores europeus protestaram na quinta, porque a UE trata esses nomes como indicações geográficas, ligadas à origem e ao modo de fazer. O setor de laticínios americano responde que a UE usa as indicações para barrar concorrentes.",
+   "porque": "A disputa opõe duas visões de propriedade intelectual: para a UE, o nome pertence à região; para os EUA, muitos já viraram termos genéricos. O efeito maior deve aparecer em terceiros mercados, e não na própria Europa. O Brasil está no meio: no acordo Mercosul–UE, o bloco aceitou proteger mais de 350 nomes europeus, com exceções para quem já usava alguns deles, como o parmesão, e obteve proteção para nomes brasileiros, como cachaça e queijo Canastra. No edital, liga comércio internacional e OMC (13.8), EUA (6) e blocos econômicos. Pense nas barreiras não tarifárias: a briga é por regra, não por imposto.",
+   "fonte": "AFP (via MagnifyPost)",
+   "url": "https://www.magnifypost.com/howls-in-europe-as-america-could-allow-brie-exports/",
+   "img": "https://www.magnifypost.com/wp-content/uploads/2026/12/2c858dfd0e4ae77bb52c1f9cf7f8177e6fc4e30d.jpg",
+   "imgCredit": "Foto: AFP",
+   "curso": false,
+   "ce": {
+    "s": "O Acordo TRIPS, da OMC, dá a todos os produtos agrícolas e alimentícios a mesma proteção reforçada que concede às indicações geográficas de vinhos e destilados.",
+    "ans": "E",
+    "exp": "Errado. O art. 22 traz a proteção geral das indicações geográficas, contra o uso que engane o público ou configure concorrência desleal. A proteção reforçada do art. 23, que vale mesmo sem engano ao consumidor, alcança só vinhos e destilados."
+   }
+  },
+  {
+   "id": "2026-12-25-2",
+   "materia": "Política Internacional",
+   "edital": "4; 6; História Mundial",
+   "titulo": "Milei diz que o alinhamento com Trump levará a Argentina a recuperar as Malvinas; Londres insiste na autodeterminação dos ilhéus",
+   "resumo": "Em entrevista na quarta (23/12), Javier Milei afirmou que o alinhamento geopolítico com os EUA permitirá à Argentina 'recuperar' as Malvinas e que o Reino Unido está enfraquecido. Ele descartou uma invasão e defendeu uma entrega negociada, nos moldes de Hong Kong. Washington mantém posição neutra sobre a soberania, mas Trump disse em agosto que revê 'todas as posições'. Segundo The Telegraph, ministros britânicos cogitam vetar a entrada argentina no CPTPP, o acordo comercial do Pacífico.",
+   "porque": "Buenos Aires invoca a integridade territorial e a ocupação britânica de 1833; Londres invoca a autodeterminação e o referendo de 2013, em que 99,8% dos ilhéus quiseram seguir britânicos. O que muda é a aposta: Milei troca a pressão multilateral pelo apoio de Washington, que em 1982 ficou ao lado de Londres. O Brasil é parte interessada, pois apoia historicamente o pleito argentino, tema também do Mercosul, e quer o Atlântico Sul como zona de paz (ZOPACAS, 1986). No edital, liga Argentina (4), EUA (6) e descolonização. Compare com o realismo periférico dos anos Menem.",
+   "fonte": "MercoPress (com The Telegraph)",
+   "url": "https://en.mercopress.com/2026/12/24/milei-says-alignment-with-trump-will-help-argentina-recover-the-falklands",
+   "img": "https://en.mercopress.com/data/cache/noticias/112533/600x315/mileiflks.jpeg",
+   "imgCredit": "Foto: MercoPress",
+   "curso": false,
+   "ce": {
+    "s": "Pela Resolução 2065 (1965), a Assembleia Geral da ONU reconheceu a soberania argentina sobre as Ilhas Malvinas.",
+    "ans": "E",
+    "exp": "Errado. A resolução reconheceu a existência de uma disputa de soberania entre Argentina e Reino Unido e convidou os dois a negociar, levando em conta os interesses da população das ilhas. Não atribuiu a soberania a nenhum deles."
+   }
+  },
+  {
+   "id": "2026-12-25-3",
+   "materia": "Política Internacional",
+   "edital": "6; 10.1; 14",
+   "titulo": "Trump promete decidir 'nas próximas semanas' sobre ação militar em Cuba; Trinidad e Tobago rebaixa laços com Havana e China cobra fim das ameaças",
+   "resumo": "Na véspera de Natal, Trump disse à NBC que descobrirá 'nas próximas duas semanas' se uma intervenção em Cuba é necessária. No mesmo dia, Trinidad e Tobago rebaixou suas relações diplomáticas com Havana e anunciou a retirada do pessoal da embaixada, sem romper as relações consulares; Cuba falou em 'total submissão' aos EUA. Nesta sexta (25/12), a China pediu que Washington cesse as ameaças, os bloqueios e as sanções. Os EUA impõem desde janeiro um cerco petrolífero à ilha.",
+   "porque": "A crise deixou de ser só bilateral. Uma parte da região se aproxima de Washington, a China apoia Havana, e o Brasil, em nota de 23/12, repudiou a ameaça de força. Trinidad faz parte do CARICOM, o que expõe a divisão do Caribe. O calendário pesa: em 3 de janeiro, os democratas assumem o Congresso e podem tentar limitar os poderes de guerra de Trump. Para o Brasil, está em jogo a América Latina como zona de paz, além dos princípios de não intervenção e solução pacífica (CF, art. 4º). No edital, liga EUA (6), China (10.1) e sistema interamericano (14).",
+   "fonte": "DW; Al Jazeera; A News (Reuters)",
+   "url": "https://www.aljazeera.com/news/2026/12/25/trinidad-and-tobago-downgrades-ties-with-cuba-as-us-tensions-mount",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b2de50d-1798169869.jpg?resize=1920%2C1440",
+   "imgCredit": "Foto: Al Jazeera",
+   "curso": false,
+   "ce": {
+    "s": "A Comunidade do Caribe (CARICOM), criada pelo Tratado de Chaguaramas, em 1973, tem Cuba entre seus membros plenos.",
+    "ans": "E",
+    "exp": "Errado. O tratado e a data estão certos (Chaguaramas fica em Trinidad e Tobago), mas Cuba não é membro da CARICOM. Ela participa de outros foros, como a CELAC e a Associação dos Estados do Caribe."
+   }
+  },
+  {
+   "id": "2026-12-25-4",
+   "materia": "Política Internacional",
+   "edital": "10.1; 6; 13.10",
+   "titulo": "Japão pagará recorde de US$ 10,25 bilhões em cinco anos para manter as tropas dos EUA e aumenta em 50% o orçamento de defesa",
+   "resumo": "O governo japonês anunciou nesta sexta (25/12) que gastará 1,66 trilhão de ienes entre os anos fiscais de 2027 e 2031 com as forças americanas no país, 51% a mais que no período anterior. O dinheiro cobre serviços, manutenção e salários de funcionários japoneses nas bases. Os EUA haviam pedido até 3 trilhões. O gabinete aprovou também o orçamento de 2027, com alta de 50% na defesa. Tóquio cita o ambiente regional mais difícil, com China e Coreia do Norte.",
+   "porque": "O caso mostra a cobrança de Trump para que os aliados dividam os custos da segurança, como faz com a OTAN. Mostra também a mudança do Japão: a nova estratégia trata a China como o maior desafio estratégico, e o país se afasta da contenção militar do pós-guerra, simbolizada pelo art. 9º da Constituição de 1947. O que muda é o equilíbrio na Ásia, com mais dissuasão e mais risco de corrida armamentista. O Brasil é afetado de forma indireta: China e Japão são grandes parceiros comerciais, e o Japão é sócio no G4 pela reforma do Conselho de Segurança. No edital, liga Japão e China (10.1), EUA (6) e segurança.",
+   "fonte": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/25/japan-boosts-five-year-spending-on-us-troops-to-record-10-25bn",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/2024-01-10T230809Z_967780653_RC2BD4AB012J_RTRMADP_3_JAPAN-DEFENCE-WOMEN-1798179193.jpg?resize=1920%2C1440",
+   "imgCredit": "Foto: Al Jazeera",
+   "curso": false,
+   "ce": {
+    "s": "O Tratado de Cooperação e Segurança Mútua de 1960 obriga o Japão a defender os Estados Unidos em caso de ataque ao território continental americano.",
+    "ans": "E",
+    "exp": "Errado. O art. V trata de ataques armados nos territórios sob administração do Japão. A relação é assimétrica: os EUA se comprometem com a defesa do Japão, que em troca cede bases (art. VI)."
+   }
+  },
+  {
+   "id": "2026-12-25-5",
+   "materia": "Política Internacional",
+   "edital": "13.1; 9; 13.15",
+   "titulo": "Líbia faz 75 anos de independência dividida: EUA dizem ter plano quase pronto para unir os exércitos, mas o leste entrega o comando ao filho de Haftar",
+   "resumo": "O assessor americano Massad Boulos disse em 21/12 que a iniciativa para integrar as forças do leste e do oeste da Líbia está quase concluída, em fases e com participação de Turquia, Itália e Egito. No mesmo dia, o parlamento do leste nomeou Saddam Haftar para o comando que era do pai, Khalifa Haftar. O Alto Conselho de Estado, em Trípoli, rejeitou a decisão como unilateral. O país está dividido desde a queda de Gaddafi, em 2011, e as eleições previstas para dezembro de 2021 nunca ocorreram.",
+   "porque": "Unir tropas não é o mesmo que reconstruir um Estado: falta acordo sobre quem comanda e com que legitimidade. A crise nasceu da intervenção de 2011, autorizada pela Resolução 1973 e executada pela OTAN em nome da proteção de civis. O Brasil estava no Conselho de Segurança e se absteve. A experiência levou o país a propor, no mesmo ano, a 'responsabilidade ao proteger': a força só como último recurso, com proporcionalidade e prestação de contas. O que pode mudar agora é o risco de nova guerra no Mediterrâneo, com efeito sobre petróleo e migrações. No edital, liga ONU (13.1), África e operações de paz (13.15).",
+   "fonte": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/25/can-libya-overcome-its-divisions-and-build-a-unified-army",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/10/AFP__20240615__34WJ3DY__v1__MidRes__LibyaConflictPolitics-1793002737.jpg?resize=1800%2C1200&quality=80",
+   "imgCredit": "Foto: Al Jazeera",
+   "curso": false,
+   "ce": {
+    "s": "Em 2011, como membro não permanente do Conselho de Segurança, o Brasil votou contra a Resolução 1973, que autorizou o uso da força para proteger civis na Líbia.",
+    "ans": "E",
+    "exp": "Errado. O Brasil se absteve, assim como Alemanha, China, Índia e Rússia. A resolução passou com 10 votos a favor e nenhum contra. A abstenção de um membro permanente não equivale a veto."
+   }
+  }
+ ]
+}
