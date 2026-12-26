@@ -57,7 +57,7 @@
   "geo-glossario-urbano"
  ],
  "kind": "sync",
- "lastRun": "2026-12-25T05:44:40-03:00",
+ "lastRun": "2026-12-26T05:44:47-03:00",
  "processed": {
   "2f60520afdf5455fadd99c10fd26182f": {
    "deck": "hb-america-portuguesa",
@@ -205,7 +205,7 @@
   },
   "3d477560e5fa8061b811ec63d57b5df2": {
    "deck": "geo-industria-brasil",
-   "edited": "2026-10-13T00:00:00Z"
+   "edited": "2026-10-13T19:04:00.099Z"
   },
   "3d577560e5fa8096af27f71b10d46eb1": {
    "deck": "pi-peb-3-geisel-sarney",
@@ -229,7 +229,7 @@
   },
   "40077560e5fa804982a8f0bcfdfc855e": {
    "deck": "hm-fascismos-consolidacao",
-   "edited": "2026-10-21T21:05:16.347Z"
+   "edited": "2026-10-22T00:11:01.654Z"
   },
   "40177560e5fa8069b6f4f65019672154": {
    "deck": "pi-brasil-argentina",

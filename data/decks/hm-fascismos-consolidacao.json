@@ -4,7 +4,7 @@
  "assunto": "Consolidação dos fascismos",
  "edital": "6.3–6.5",
  "notionUrl": "https://app.notion.com/p/40077560e5fa804982a8f0bcfdfc855e",
- "updatedAt": "2026-10-21",
+ "updatedAt": "2026-12-26",
  "items": [
   {
    "id": "f1",
@@ -291,6 +291,97 @@
    "s": "A Copa do Mundo de 1934, sediada pela Itália, foi usada pelo regime fascista como instrumento de propaganda.",
    "ans": "C",
    "exp": "Mussolini quis mostrar a eficiência da organização política e social do regime."
+  },
+  {
+   "id": "f15",
+   "t": "f",
+   "q": "Qual a diferença entre SA, SS e Gestapo?",
+   "a": "SA: tropas de assalto do partido (1921), chefiadas por Ernst Röhm. SS: guarda de Hitler (1925), que passou a controlar os campos. Gestapo: polícia secreta do Estado (1933).",
+   "exp": "SA e SS nasceram no partido; a Gestapo nasceu como órgão estatal."
+  },
+  {
+   "id": "f16",
+   "t": "f",
+   "q": "O que foi a Noite das Facas Longas?",
+   "a": "O expurgo de 30/6 a 2/7 de 1934: Hitler mandou matar Röhm e outros chefes da SA, além de rivais políticos.",
+   "exp": "Tranquilizou o Exército e os conservadores e abriu caminho para a ascensão da SS."
+  },
+  {
+   "id": "f17",
+   "t": "f",
+   "q": "O que foi a Carta del Lavoro?",
+   "a": "Documento de 1927 do regime de Mussolini que fixou os princípios do corporativismo: produção e trabalho subordinados ao interesse nacional.",
+   "exp": "Costuma ser lembrada nos debates sobre a legislação trabalhista da Era Vargas."
+  },
+  {
+   "id": "f18",
+   "t": "f",
+   "q": "Quais foram os passos da expansão alemã tolerados pelo apaziguamento?",
+   "a": "Remilitarização da Renânia (1936), Anschluss com a Áustria (março de 1938) e Sudetos, em Munique (setembro de 1938).",
+   "exp": "A ocupação do resto da Boêmia e da Morávia, em março de 1939, desmoralizou essa política."
+  },
+  {
+   "id": "f19",
+   "t": "f",
+   "q": "Que lei nazista instituiu a esterilização forçada?",
+   "a": "A Lei para a Prevenção de Descendentes com Doenças Hereditárias, de julho de 1933.",
+   "exp": "É anterior às Leis de Nuremberg (1935), que tratam de cidadania e de casamentos."
+  },
+  {
+   "id": "m8",
+   "t": "m",
+   "q": "Quem chefiava a SA quando ela foi expurgada, em 1934?",
+   "opts": [
+    "Ernst Röhm",
+    "Heinrich Himmler",
+    "Hermann Göring",
+    "Joseph Goebbels"
+   ],
+   "ans": 0,
+   "exp": "Röhm foi morto no expurgo. Himmler, chefe da SS, saiu fortalecido."
+  },
+  {
+   "id": "m9",
+   "t": "m",
+   "q": "Que países participaram da Conferência de Munique, em 1938?",
+   "opts": [
+    "Alemanha, Itália, Reino Unido e França",
+    "Alemanha, Reino Unido, França e Tchecoslováquia",
+    "Alemanha, Itália, França e União Soviética",
+    "Alemanha, Reino Unido, Estados Unidos e França"
+   ],
+   "ans": 0,
+   "exp": "A Tchecoslováquia, dona do território cedido, e a União Soviética ficaram de fora."
+  },
+  {
+   "id": "c14",
+   "t": "c",
+   "s": "A Noite das Facas Longas, em 1934, eliminou a cúpula da SS e deixou a SA como principal força paramilitar do regime nazista.",
+   "ans": "E",
+   "exp": "Errado. Foi o contrário: o alvo foi a SA de Röhm, e a SS ganhou autonomia e poder.",
+   "trap": 2
+  },
+  {
+   "id": "c15",
+   "t": "c",
+   "s": "A Tchecoslováquia participou da Conferência de Munique e consentiu, à mesa, com a cessão dos Sudetos.",
+   "ans": "E",
+   "exp": "Errado. O país não foi admitido nas negociações e recebeu a decisão pronta das quatro potências.",
+   "trap": 4
+  },
+  {
+   "id": "c16",
+   "t": "c",
+   "s": "Em 1938, a Itália fascista adotou leis raciais que excluíam judeus do ensino e do serviço público.",
+   "ans": "C",
+   "exp": "Certo. As leis vieram no contexto da aproximação com a Alemanha, mas foram decisão do próprio regime italiano."
+  },
+  {
+   "id": "c17",
+   "t": "c",
+   "s": "A remilitarização da Renânia, em 1936, violou o Tratado de Versalhes e os Acordos de Locarno, sem resposta militar da França ou do Reino Unido.",
+   "ans": "C",
+   "exp": "Certo. A falta de reação encorajou os passos seguintes de Hitler."
   }
  ],
  "resumo": [
@@ -329,19 +420,21 @@
    "t": "Corporativismo x repressão",
    "b": "A Itália integrou capital, trabalho e Estado em corporações; a Alemanha dissolveu sindicatos.",
    "l": [
+    "Itália: Carta del Lavoro (1927)",
     "Itália: corporações sob tutela",
     "Alemanha: Frente Alemã do Trabalho"
    ]
   },
   {
    "t": "Repressão e racismo",
-   "b": "Camisas negras, SA, SS e Gestapo controlavam a sociedade. O arianismo foi pilar do nazismo.",
+   "b": "Camisas negras, SA, SS e Gestapo controlavam a sociedade. Em 1934, o expurgo da SA fortaleceu a SS. O arianismo foi pilar do nazismo.",
    "l": [
+    "Esterilização forçada: lei de 1933",
     "Leis de Nuremberg (1935)",
     "Noite dos Cristais (1938)",
     "Itália: leis raciais só em 1938"
    ],
-   "n": "9–10/11/1938"
+   "n": "Noite das Facas Longas: 30/6/1934"
   },
   {
    "t": "Propaganda e cultura",
@@ -363,11 +456,12 @@
   },
   {
    "t": "Rumo à guerra",
-   "b": "Espaço vital alemão, império romano sonhado por Mussolini e expansão racial japonesa no Eixo.",
+   "b": "Espaço vital alemão, império romano sonhado por Mussolini e expansão japonesa. Londres e Paris apostaram no apaziguamento.",
    "l": [
-    "Lebensraum",
-    "Eixo Roma-Berlim-Tóquio",
-    "Apaziguamento em Munique (1938)"
+    "Renânia (1936), sem reação",
+    "Anschluss (março de 1938)",
+    "Munique: Sudetos sem ouvir Praga",
+    "Março de 1939: fim da ilusão"
    ]
   },
   {
@@ -376,9 +470,9 @@
    "l": [
     "Arendt: Itália não é totalitária plena",
     "Esterilização forçada não é das Leis de Nuremberg",
-    "Itália não perseguiu judeus sistematicamente antes de 1938",
-    "Hitler não oficializou nenhuma Igreja",
-    "Fascismo é unipartidário"
+    "O expurgo de 1934 atingiu a SA, não a SS",
+    "Tchecos e soviéticos ficaram fora de Munique",
+    "Hitler não oficializou nenhuma Igreja"
    ]
   }
  ]

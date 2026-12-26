@@ -1,0 +1,96 @@
+{
+ "kind": "news",
+ "date": "2026-12-26",
+ "cards": [
+  {
+   "id": "2026-12-26-1",
+   "materia": "Política Internacional",
+   "edital": "2; 13.4; Geografia (integração regional)",
+   "titulo": "Brasil envia missão humanitária ao Paraguai a pedido de Assunção; rio Paraguai bate o recorde de 1983",
+   "resumo": "Lula determinou o envio de 38 bombeiros militares do Paraná, do Rio Grande do Sul e da Paraíba, com botes, drones e cães de busca. A missão partiu na sexta (25/12), depois de um pedido formal do governo paraguaio. O Itamaraty coordena a ajuda por meio da Agência Brasileira de Cooperação (ABC) e da embaixada em Assunção, e o Brasil fornece previsões e imagens de satélite. Na noite de 24/12, o rio chegou a 9,02 m na capital, acima dos 9,01 m de 1983; o balanço era de 24 mortos e mais de 45 mil famílias afetadas.",
+   "porque": "É o desdobramento da catástrofe climática declarada em 23/12, e o que interessa aqui é o instrumento: a cooperação humanitária, que o Brasil presta a pedido do país afetado, em respeito à soberania. O gesto combina a prioridade ao entorno sul-americano com o princípio da cooperação entre os povos (CF, art. 4º, IX). Há interesse direto: a mesma cheia atinge o sul de Mato Grosso do Sul, e os dois países dividem a Bacia do Prata, Itaipu e o Mercosul. No edital, liga política externa brasileira (2) e meio ambiente (13.4).",
+   "fonte": "SBT News; O Liberal; MercoPress",
+   "url": "https://sbtnews.sbt.com.br/noticia/mundo/brasil-envia-missao-humanitaria-ao-paraguai-apos-enchentes-historicas",
+   "img": "https://sbtnews.sbt.com.br/imagens/Rio_Paraguai_atinge_nivel_recorde_em_Assuncao_ed9b8b2651.jpg",
+   "imgCredit": "Foto: Reprodução/Reuters (via SBT News)",
+   "curso": false,
+   "ce": {
+    "s": "A Agência Brasileira de Cooperação (ABC), criada em 1987, integra a estrutura do Ministério das Relações Exteriores.",
+    "ans": "C",
+    "exp": "Certo. A ABC faz parte do Itamaraty e coordena a cooperação técnica brasileira, inclusive a Sul-Sul, além de atuar na cooperação humanitária. Não é um banco de fomento nem uma agência ligada à área econômica."
+   }
+  },
+  {
+   "id": "2026-12-26-2",
+   "materia": "Política Internacional",
+   "edital": "13.1; 13.14–13.15",
+   "titulo": "Sudão chama de 'declaração de guerra' os ataques das RSF vindos da Etiópia e pede reunião da União Africana",
+   "resumo": "O chanceler sudanês, Mohieddin Salem, acusou neste sábado (26/12) a Etiópia de agredir o Sudão por meio das Forças de Apoio Rápido (RSF), paramilitares que combatem o Exército desde abril de 2023. Na sexta, o Exército disse ter repelido combatentes que cruzaram a fronteira perto de Gallabat, no estado de Gadarif; a passagem foi fechada. O premiê etíope, Abiy Ahmed, já havia mandado as RSF se afastarem da fronteira, e Adis Abeba nega apoiá-las. Cartum pediu reuniões de emergência da União Africana e da Liga Árabe.",
+   "porque": "Uma guerra civil pode virar guerra entre Estados. O ponto jurídico é a atribuição: um Estado responde por um grupo armado que envia ou em cuja ação se envolve de modo substancial, mas isso precisa ser provado, e aqui há só a acusação de um lado. Os dois países trocam acusações de apoiar rebeldes no vizinho e têm outras disputas, como a faixa de Al-Fashaga e a barragem etíope no Nilo Azul. Para o Brasil, o efeito é indireto, mas o caso testa temas que o país defende: solução pacífica e mediação regional, com a União Africana, membro do G20 desde 2023.",
+   "fonte": "Al Jazeera; Sudan Tribune",
+   "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/afp_6b2f6eeedcff-1798270702.jpg?resize=1920%2C1440",
+   "imgCredit": "Foto: AFP (via Al Jazeera)",
+   "curso": false,
+   "ce": {
+    "s": "Segundo a Resolução 3314 (1974) da Assembleia Geral da ONU, só há agressão quando as forças armadas regulares de um Estado atacam outro.",
+    "ans": "E",
+    "exp": "Errado. O art. 3º, 'g', inclui o envio, por um Estado ou em seu nome, de bandos armados ou mercenários que pratiquem atos de gravidade equivalente, ou o envolvimento substancial nesse envio. A Corte Internacional de Justiça usou esse critério no caso Nicarágua x EUA (1986)."
+   }
+  },
+  {
+   "id": "2026-12-26-3",
+   "materia": "Política Internacional",
+   "edital": "13.6; 6; Direito Internacional",
+   "titulo": "ONU critica plano dos EUA de expulsar refugiados somalis e lembra a regra da não devolução; juiz suspende a medida até 8 de janeiro",
+   "resumo": "O governo Trump determinou que os somalis com status de refugiado, mas sem residência permanente, deixem os EUA até 15/2/2027, sob pena de deportação. O alto comissário da ONU para os Direitos Humanos, Volker Türk, disse em 24/12 estar 'estarrecido' e pediu que o plano seja abandonado. Na véspera, um juiz federal havia suspendido a ordem para cerca de 4.400 pessoas até 8 de janeiro. Washington alega que o grupo representa perigo ao país; a ONU responde que o risco deve ser avaliado caso a caso.",
+   "porque": "O caso opõe o controle migratório, que é competência soberana, ao non-refoulement, a proibição de devolver alguém a um lugar onde corra risco de perseguição. A regra está no art. 33 da Convenção de 1951 e é tida como costume internacional; a exceção por segurança é individual, não coletiva. A Somália tem 5,4 milhões de pessoas em insegurança alimentar. O Brasil não é parte do caso, mas serve de contraste: a Lei 9.474/1997 adota definição ampliada de refugiado, inspirada na Declaração de Cartagena. No edital, liga direitos humanos (13.6), EUA (6) e Direito.",
+   "fonte": "ONU News",
+   "url": "https://news.un.org/en/story/2026/12/1169073",
+   "img": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/23-06-2021-Somali-Maine-05.jpg/image770x420cropped.jpg",
+   "imgCredit": "Foto: ONU News",
+   "curso": false,
+   "ce": {
+    "s": "O princípio do non-refoulement, previsto na Convenção de 1951 sobre o Estatuto dos Refugiados, admite exceção para o refugiado que represente, por motivos sérios, perigo à segurança do país onde se encontra.",
+    "ans": "C",
+    "exp": "Certo. É o art. 33, §2º, que exige análise individual. Já a proibição de devolver alguém a um risco de tortura, do art. 3º da Convenção contra a Tortura (1984), não admite exceção."
+   }
+  },
+  {
+   "id": "2026-12-26-4",
+   "materia": "Política Internacional",
+   "edital": "13.13; Direito Internacional",
+   "titulo": "Convenção da ONU contra o cibercrime chega a 100 assinaturas às vésperas do fim do prazo, mas só quatro países a ratificaram",
+   "resumo": "O Japão assinou em 23/12 e elevou a 100 o total de signatários da Convenção das Nações Unidas contra o Cibercrime, segundo os registros da ONU; o prazo de assinatura acaba em 31/12. Só Azerbaijão, Catar, Vietnã e Nicarágua ratificaram, e são precisas 40 ratificações. No dia 24, Dia Internacional contra o Cibercrime, o UNODC pediu apoio universal e alertou para as 'fazendas de golpes', que traficam pessoas para aplicar fraudes on-line. Os EUA não aparecem na lista de signatários.",
+   "porque": "A Assembleia Geral adotou o texto em 24/12/2024, e a assinatura foi aberta em Hanói, em outubro de 2025. Ele define crimes comuns e facilita a troca de provas eletrônicas. Críticos veem poucas salvaguardas de direitos humanos e risco de vigilância. O Brasil assinou em Hanói, em 25/10/2025, e foi vice-presidente do comitê negociador, mas só se vincula após o aval do Congresso e a ratificação. O país já é parte da Convenção de Budapeste (2001), do Conselho da Europa. No edital: crime transnacional (13.13) e processo de conclusão de tratados.",
+   "fonte": "ONU News; The Diplomatic Insight",
+   "url": "https://news.un.org/en/story/2026/12/1169069",
+   "img": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Embargoed/07-02-2025-UNODC-Cambodia-02.jpg/image770x420cropped.jpg",
+   "imgCredit": "Foto: ONU News",
+   "curso": false,
+   "ce": {
+    "s": "O Estado que não assinar a Convenção da ONU contra o Cibercrime até 31 de dezembro de 2026 não poderá mais tornar-se parte dela.",
+    "ans": "E",
+    "exp": "Errado. Encerrado o prazo de assinatura, o Estado ainda pode entrar por adesão, prevista no art. 64. A adesão produz o mesmo efeito da ratificação para quem não assinou."
+   }
+  },
+  {
+   "id": "2026-12-26-5",
+   "materia": "Política Internacional",
+   "edital": "13.12; 13.14–13.15",
+   "titulo": "Boko Haram mata 56 soldados do Chade perto do Níger, e a União Africana pede resposta regional mais forte",
+   "resumo": "O ataque ocorreu na quinta (24/12), na região do lago Chade, e durou cerca de cinco horas; o Exército chadiano fala em 145 militares feridos e mais de 200 combatentes mortos, números que não têm confirmação independente. O grupo nasceu no nordeste da Nigéria e usa as fronteiras porosas entre Nigéria, Níger, Chade e Camarões. A França condenou a ação, e o presidente da Comissão da União Africana, Mahmoud Ali Youssouf, cobrou apoio internacional.",
+   "porque": "A ameaça é regional, mas a resposta encolheu: o Níger anunciou em 2025 a saída da Força Multinacional Mista, que reúne países da área. O Chade também rompeu o acordo militar com a França em 2024, embora os dois tenham voltado a se aproximar. O pano de fundo é a segurança do Sahel, com juntas militares, recuo francês e disputa por água e terra em volta do lago. O Brasil não está envolvido, mas mantém a posição de repudiar o terrorismo (CF, art. 4º, VIII) e de defender que se combatam também suas causas. No edital: terrorismo (13.12) e segurança (13.14).",
+   "fonte": "BBC News",
+   "url": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo",
+   "img": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/7fa6/live/9b1275a0-0101-11f2-9db5-ed6319a9baa4.jpg",
+   "imgCredit": "Foto: BBC News",
+   "curso": false,
+   "ce": {
+    "s": "A Força Multinacional Mista que combate o Boko Haram na região do lago Chade é uma operação de paz da ONU, formada por capacetes azuis.",
+    "ans": "E",
+    "exp": "Errado. É uma força dos próprios países da região, ligada à Comissão da Bacia do Lago Chade e autorizada pelo Conselho de Paz e Segurança da União Africana em 2015."
+   }
+  }
+ ]
+}

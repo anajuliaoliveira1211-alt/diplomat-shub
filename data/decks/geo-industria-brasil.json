@@ -1,1 +1,388 @@
-{"assunto":"Atividade industrial brasileira","edital":"","items":[{"a":"Até a 2ª metade do século XIX, regiões pouco integradas entre si, ligadas cada uma ao exterior. Por isso não fazia sentido falar em desigualdades regionais.","id":"f1","q":"O que era o 'arquipélago econômico' (Wilson Cano)?","t":"f"},{"a":"Por causa do complexo cafeeiro: trabalho livre e assalariado (oeste paulista, pós-1870), mercado consumidor, ferrovias, rede urbana e acumulação de capital.","id":"f2","q":"Por que São Paulo assumiu a liderança industrial?","t":"f"},{"a":"O Distrito Federal (Rio) tinha ~33% dos estabelecimentos e São Paulo ~16%. O Rio liderava no início do século XX.","id":"f3","q":"O que mostrou o censo industrial de 1907?","t":"f"},{"a":"A partir de 1930 (crise de 1929, substituição de importações), consolidando-se nos anos 1950. Forma-se o modelo centro-periferia, com comando paulista.","id":"f4","q":"Quando a industrialização se consolida e o mercado se integra?","t":"f"},{"a":"A indústria sai da RMSP mas vai para áreas próximas, como o interior paulista, sem desconcentração real.","id":"f5","q":"O que é 'desconcentração concentrada'?","t":"f"},{"a":"A tese de que poucos polos, em um polígono entre BH, Uberlândia, Maringá, Porto Alegre, Florianópolis e São José dos Campos, captaram a maior parte das novas atividades. Não é nem desconcentração plena nem polarização contínua.","id":"f6","q":"O que é o desenvolvimento poligonal (Clélio Campolina Diniz)?","t":"f"},{"a":"Disputa de estados e municípios por investimentos via incentivos tributários. Para Milton Santos, é 'uma guerra global entre lugares'.","id":"f7","q":"O que é guerra fiscal?","t":"f"},{"a":"Em 1959, no governo JK, com articulação de Celso Furtado (ligado à CEPAL). Foi extinta em 2001 (FHC) e recriada em 2007 (Lula).","id":"f8","q":"Quando foi criada a SUDENE e por quem?","t":"f"},{"a":"Montante (de base): início da cadeia, como siderurgia, petroquímica e refino. Jusante: etapas finais, voltadas ao consumidor, como automóveis, confecção e eletrodomésticos.","id":"f9","q":"Qual a diferença entre indústrias de montante e de jusante?","t":"f"},{"a":"A Zona Franca de Manaus, a mineração em Carajás e o alumínio em Barcarena (bauxita) com energia de Tucuruí.","id":"f10","q":"Qual a base industrial do Norte?","t":"f"},{"a":"A indústria perdeu peso no PIB antes de o país enriquecer, e o emprego migrou para o terciário informal, não para o terciário superior.","id":"f11","q":"Por que se fala em desindustrialização precoce no Brasil?","t":"f"},{"a":"Região Concentrada (Sul-Sudeste), Nordeste, Centro-Oeste e Amazônia, em 'O Brasil: território e sociedade no início do século XXI'.","id":"f12","q":"Quais as quatro regiões de Milton Santos e María Laura Silveira?","t":"f"},{"ans":0,"exp":"Cano estudou o complexo cafeeiro paulista.","id":"m1","opts":["Clélio Campolina Diniz","Wilson Cano","Celso Furtado","Milton Santos"],"q":"O 'desenvolvimento poligonal' é tese de:","t":"m"},{"ans":0,"exp":"Ela fornece aço à montadora, que está a jusante.","id":"m2","opts":["Montante","Jusante","Bens de consumo duráveis","Terciário superior"],"q":"Uma siderúrgica é exemplo de indústria de:","t":"m"},{"ans":0,"exp":"Com Celso Furtado à frente.","id":"m3","opts":["1959, governo JK","1964, governo Castelo Branco","1952, governo Vargas","1988, Constituinte"],"q":"A SUDENE foi criada em:","t":"m"},{"ans":"E","exp":"O Rio (DF) liderava, com ~33%, contra ~16% de SP.","id":"c1","s":"No início do século XX, São Paulo já concentrava a maior parte dos estabelecimentos industriais do país, segundo o censo de 1907.","t":"c","trap":2},{"ans":"E","exp":"Foi uma desconcentração concentrada e poligonal; o Sudeste segue com cerca de metade da produção.","id":"c2","s":"A desconcentração industrial dos anos 1990 levou a indústria igualmente a todas as regiões, eliminando a primazia do Sudeste.","t":"c","trap":5},{"ans":"C","exp":"Pressão por custos e conectividade no Sul.","id":"c3","s":"A abertura comercial dos anos 1990 e o Mercosul aceleraram a busca de novas localizações pelas empresas.","t":"c"},{"ans":"C","exp":"Tese de Wilson Cano.","id":"c4","s":"A transição do complexo rural escravista para o complexo cafeeiro com trabalho livre ampliou o mercado consumidor e favoreceu a indústria paulista.","t":"c"},{"ans":"C","exp":"Ex.: Alpargatas em Campina Grande.","id":"c5","s":"Indústrias intensivas em mão de obra tenderam a migrar para regiões de menor custo, como o Nordeste, enquanto as intensivas em capital permaneceram nas regiões mais desenvolvidas.","t":"c"},{"ano":2016,"ans":"C","exp":"É a leitura de Milton Santos: ferrovias, portos e telégrafo levam a máquina da fábrica e do engenho para o próprio território, marcando a passagem do meio natural ao meio técnico, base da economia cafeeira e da indústria nascente.","id":"c6","prova":"1ª fase (caderno 1) · Q28 item 1","s":"A partir da segunda metade do século XIX, a produção e o território se mecanizaram, de forma que às técnicas das máquinas circunscritas à produção sucederam as técnicas das máquinas incluídas no território.","t":"c"},{"ano":2016,"ans":"E","exp":"O começo está certo; o erro está no fim. A concentração de capital no Sudeste veio junto com uma nova divisão regional do trabalho (a 'região concentrada' de Milton Santos), que reorganizou o agrário e o urbano do país, e não à parte dela.","id":"c7","prova":"1ª fase (caderno 1) · Q28 item 2","s":"No decorrer do século XX, o aparelhamento dos portos, a construção de estradas de ferro e as novas formas de participação do país na fase industrial fizeram do Sudeste a região com maior concentração de capital, de modo independente de uma nova regionalização agrária ou urbana brasileira.","t":"c","trap":4},{"ano":2016,"ans":"C","exp":"Brasília, 'meta-síntese' do Plano de Metas, foi pensada para interiorizar o poder, ligar por rodovias o 'arquipélago econômico' e integrar o mercado nacional sob o comando do Centro-Sul industrial.","id":"c8","prova":"1ª fase (caderno 1) · Q28 item 3","s":"Com a construção de Brasília, pretendeu-se superar dificuldades para o Plano de Metas de JK: a falta de uma localização privilegiada do poder para rearranjar as economias regionais em prol da unificação do mercado nacional, o enrijecimento econômico do litoral e o poder concentrado nas antigas ilhas produtivas de café e cana.","t":"c"},{"ano":2016,"ans":"C","exp":"Antes da mecanização do século XIX, predominava o 'meio natural' (ou pré-técnico): engenhos e minas dependiam sobretudo da força de trabalho escravizada, com pouco capital fixo incorporado ao território.","id":"c9","prova":"1ª fase (caderno 1) · Q28 item 4","s":"Nos três primeiros séculos de colonização portuguesa no Brasil, a produção no território era fundada num meio técnico mais dependente do trabalho direto e concreto do homem do que da incorporação de capital à natureza.","t":"c"}],"kind":"deck","materia":"Geografia","notionUrl":"https://app.notion.com/p/3d477560e5fa8061b811ec63d57b5df2","resumo":[{"b":"Do arquipélago econômico à desindustrialização.","k":"capa"},{"b":"Wilson Cano: até a 2ª metade do século XIX, regiões pouco integradas, cada uma ligada ao exterior. Indústrias de bens não duráveis, dispersas.","t":"Arquipélago econômico"},{"b":"Trabalho livre no oeste paulista (pós-1870), mercado consumidor, ferrovias, rede urbana e capital acumulado.","t":"O café puxa São Paulo"},{"b":"Censo industrial de 1907: Distrito Federal com ~33% dos estabelecimentos, SP com ~16%. Depois SP ultrapassa o Rio.","n":"1907","t":"Rio × São Paulo"},{"b":"A partir de 1930, substituição de importações e mercado nacional integrado: modelo centro-periferia com comando paulista.","t":"Integração e comando"},{"b":"Criada em 1959 (JK), com Celso Furtado. Extinta em 2001 (FHC) e recriada em 2007 (Lula).","n":"1959","t":"SUDENE"},{"b":"Anos 70–90: a indústria sai da RMSP mas fica perto. Campolina Diniz chama de desenvolvimento poligonal.","t":"Desconcentração concentrada"},{"b":"Estados e municípios disputam fábricas com incentivos. Milton Santos: 'uma guerra global entre lugares'. Montante (siderurgia) × jusante (montadoras).","t":"Guerra fiscal"},{"b":"Norte: Zona Franca, Carajás, Barcarena e Tucuruí. Centro-Oeste: agroindústria. Desindustrialização precoce, com emprego indo ao informal.","t":"Regiões e hoje"},{"k":"fim","l":["Em 1907 o Rio liderava","Desconcentração foi concentrada e poligonal","SUDENE: extinta em 2001, recriada em 2007"],"t":"Pegadinhas que caem"}],"updatedAt":"2026-12-04"}
+{
+ "assunto": "Atividade industrial brasileira",
+ "edital": "",
+ "items": [
+  {
+   "a": "Até a 2ª metade do século XIX, regiões pouco integradas entre si, ligadas cada uma ao exterior. Por isso não fazia sentido falar em desigualdades regionais.",
+   "id": "f1",
+   "q": "O que era o 'arquipélago econômico' (Wilson Cano)?",
+   "t": "f"
+  },
+  {
+   "a": "Por causa do complexo cafeeiro: trabalho livre e assalariado (oeste paulista, pós-1870), mercado consumidor, ferrovias, rede urbana e acumulação de capital.",
+   "id": "f2",
+   "q": "Por que São Paulo assumiu a liderança industrial?",
+   "t": "f"
+  },
+  {
+   "a": "O Distrito Federal (Rio) tinha ~33% dos estabelecimentos e São Paulo ~16%. O Rio liderava no início do século XX.",
+   "id": "f3",
+   "q": "O que mostrou o censo industrial de 1907?",
+   "t": "f"
+  },
+  {
+   "a": "A partir de 1930 (crise de 1929, substituição de importações), consolidando-se nos anos 1950. Forma-se o modelo centro-periferia, com comando paulista.",
+   "id": "f4",
+   "q": "Quando a industrialização se consolida e o mercado se integra?",
+   "t": "f"
+  },
+  {
+   "a": "A indústria sai da RMSP mas vai para áreas próximas, como o interior paulista, sem desconcentração real.",
+   "id": "f5",
+   "q": "O que é 'desconcentração concentrada'?",
+   "t": "f"
+  },
+  {
+   "a": "A tese de que poucos polos, em um polígono entre BH, Uberlândia, Maringá, Porto Alegre, Florianópolis e São José dos Campos, captaram a maior parte das novas atividades. Não é nem desconcentração plena nem polarização contínua.",
+   "id": "f6",
+   "q": "O que é o desenvolvimento poligonal (Clélio Campolina Diniz)?",
+   "t": "f"
+  },
+  {
+   "a": "Disputa de estados e municípios por investimentos via incentivos tributários. Para Milton Santos, é 'uma guerra global entre lugares'.",
+   "id": "f7",
+   "q": "O que é guerra fiscal?",
+   "t": "f"
+  },
+  {
+   "a": "Em 1959, no governo JK, com articulação de Celso Furtado (ligado à CEPAL). Foi extinta em 2001 (FHC) e recriada em 2007 (Lula).",
+   "id": "f8",
+   "q": "Quando foi criada a SUDENE e por quem?",
+   "t": "f"
+  },
+  {
+   "a": "Montante (de base): início da cadeia, como siderurgia, petroquímica e refino. Jusante: etapas finais, voltadas ao consumidor, como automóveis, confecção e eletrodomésticos.",
+   "id": "f9",
+   "q": "Qual a diferença entre indústrias de montante e de jusante?",
+   "t": "f"
+  },
+  {
+   "a": "A Zona Franca de Manaus, a mineração em Carajás e o alumínio em Barcarena (bauxita) com energia de Tucuruí.",
+   "id": "f10",
+   "q": "Qual a base industrial do Norte?",
+   "t": "f"
+  },
+  {
+   "a": "A indústria perdeu peso no PIB antes de o país enriquecer, e o emprego migrou para o terciário informal, não para o terciário superior.",
+   "id": "f11",
+   "q": "Por que se fala em desindustrialização precoce no Brasil?",
+   "t": "f"
+  },
+  {
+   "a": "Região Concentrada (Sul-Sudeste), Nordeste, Centro-Oeste e Amazônia, em 'O Brasil: território e sociedade no início do século XXI'.",
+   "id": "f12",
+   "q": "Quais as quatro regiões de Milton Santos e María Laura Silveira?",
+   "t": "f"
+  },
+  {
+   "ans": 0,
+   "exp": "Cano estudou o complexo cafeeiro paulista.",
+   "id": "m1",
+   "opts": [
+    "Clélio Campolina Diniz",
+    "Wilson Cano",
+    "Celso Furtado",
+    "Milton Santos"
+   ],
+   "q": "O 'desenvolvimento poligonal' é tese de:",
+   "t": "m"
+  },
+  {
+   "ans": 0,
+   "exp": "Ela fornece aço à montadora, que está a jusante.",
+   "id": "m2",
+   "opts": [
+    "Montante",
+    "Jusante",
+    "Bens de consumo duráveis",
+    "Terciário superior"
+   ],
+   "q": "Uma siderúrgica é exemplo de indústria de:",
+   "t": "m"
+  },
+  {
+   "ans": 0,
+   "exp": "Com Celso Furtado à frente.",
+   "id": "m3",
+   "opts": [
+    "1959, governo JK",
+    "1964, governo Castelo Branco",
+    "1952, governo Vargas",
+    "1988, Constituinte"
+   ],
+   "q": "A SUDENE foi criada em:",
+   "t": "m"
+  },
+  {
+   "ans": "E",
+   "exp": "O Rio (DF) liderava, com ~33%, contra ~16% de SP.",
+   "id": "c1",
+   "s": "No início do século XX, São Paulo já concentrava a maior parte dos estabelecimentos industriais do país, segundo o censo de 1907.",
+   "t": "c",
+   "trap": 2
+  },
+  {
+   "ans": "E",
+   "exp": "Foi uma desconcentração concentrada e poligonal; o Sudeste segue com cerca de metade da produção.",
+   "id": "c2",
+   "s": "A desconcentração industrial dos anos 1990 levou a indústria igualmente a todas as regiões, eliminando a primazia do Sudeste.",
+   "t": "c",
+   "trap": 5
+  },
+  {
+   "ans": "C",
+   "exp": "Pressão por custos e conectividade no Sul.",
+   "id": "c3",
+   "s": "A abertura comercial dos anos 1990 e o Mercosul aceleraram a busca de novas localizações pelas empresas.",
+   "t": "c"
+  },
+  {
+   "ans": "C",
+   "exp": "Tese de Wilson Cano.",
+   "id": "c4",
+   "s": "A transição do complexo rural escravista para o complexo cafeeiro com trabalho livre ampliou o mercado consumidor e favoreceu a indústria paulista.",
+   "t": "c"
+  },
+  {
+   "ans": "C",
+   "exp": "Ex.: Alpargatas em Campina Grande.",
+   "id": "c5",
+   "s": "Indústrias intensivas em mão de obra tenderam a migrar para regiões de menor custo, como o Nordeste, enquanto as intensivas em capital permaneceram nas regiões mais desenvolvidas.",
+   "t": "c"
+  },
+  {
+   "ano": 2016,
+   "ans": "C",
+   "exp": "É a leitura de Milton Santos: ferrovias, portos e telégrafo levam a máquina da fábrica e do engenho para o próprio território, marcando a passagem do meio natural ao meio técnico, base da economia cafeeira e da indústria nascente.",
+   "id": "c6",
+   "prova": "1ª fase (caderno 1) · Q28 item 1",
+   "s": "A partir da segunda metade do século XIX, a produção e o território se mecanizaram, de forma que às técnicas das máquinas circunscritas à produção sucederam as técnicas das máquinas incluídas no território.",
+   "t": "c"
+  },
+  {
+   "ano": 2016,
+   "ans": "E",
+   "exp": "O começo está certo; o erro está no fim. A concentração de capital no Sudeste veio junto com uma nova divisão regional do trabalho (a 'região concentrada' de Milton Santos), que reorganizou o agrário e o urbano do país, e não à parte dela.",
+   "id": "c7",
+   "prova": "1ª fase (caderno 1) · Q28 item 2",
+   "s": "No decorrer do século XX, o aparelhamento dos portos, a construção de estradas de ferro e as novas formas de participação do país na fase industrial fizeram do Sudeste a região com maior concentração de capital, de modo independente de uma nova regionalização agrária ou urbana brasileira.",
+   "t": "c",
+   "trap": 4
+  },
+  {
+   "ano": 2016,
+   "ans": "C",
+   "exp": "Brasília, 'meta-síntese' do Plano de Metas, foi pensada para interiorizar o poder, ligar por rodovias o 'arquipélago econômico' e integrar o mercado nacional sob o comando do Centro-Sul industrial.",
+   "id": "c8",
+   "prova": "1ª fase (caderno 1) · Q28 item 3",
+   "s": "Com a construção de Brasília, pretendeu-se superar dificuldades para o Plano de Metas de JK: a falta de uma localização privilegiada do poder para rearranjar as economias regionais em prol da unificação do mercado nacional, o enrijecimento econômico do litoral e o poder concentrado nas antigas ilhas produtivas de café e cana.",
+   "t": "c"
+  },
+  {
+   "ano": 2016,
+   "ans": "C",
+   "exp": "Antes da mecanização do século XIX, predominava o 'meio natural' (ou pré-técnico): engenhos e minas dependiam sobretudo da força de trabalho escravizada, com pouco capital fixo incorporado ao território.",
+   "id": "c9",
+   "prova": "1ª fase (caderno 1) · Q28 item 4",
+   "s": "Nos três primeiros séculos de colonização portuguesa no Brasil, a produção no território era fundada num meio técnico mais dependente do trabalho direto e concreto do homem do que da incorporação de capital à natureza.",
+   "t": "c"
+  },
+  {
+   "id": "f13",
+   "t": "f",
+   "q": "Qual a diferença entre complexo rural e complexo cafeeiro?",
+   "a": "O rural era quase autossuficiente e baseado na escravidão; o cafeeiro integrava fazenda, ferrovia, bancos, comércio e indústria, com trabalho livre.",
+   "exp": "É a base da explicação de Wilson Cano para a concentração industrial em São Paulo."
+  },
+  {
+   "id": "f14",
+   "t": "f",
+   "q": "O que distingue a descentralização industrial dos anos 1970 da dos anos 1980?",
+   "a": "Nos 1970, foi 'virtuosa', puxada pelo crescimento; nos 1980, veio da crise e das deseconomias de aglomeração nas metrópoles.",
+   "exp": "Nos 1990, a abertura comercial e a guerra fiscal deram novo impulso ao processo."
+  },
+  {
+   "id": "f15",
+   "t": "f",
+   "q": "O que são deseconomias de aglomeração?",
+   "a": "Custos que crescem com a concentração: trânsito, terra cara, salários mais altos, poluição e pressão sindical.",
+   "exp": "Empurram fábricas para fora da metrópole, enquanto sedes e serviços avançados tendem a ficar."
+  },
+  {
+   "id": "f16",
+   "t": "f",
+   "q": "O que caracteriza a indústria do Sul do Brasil?",
+   "a": "Origem ligada à colonização e às matérias-primas locais, com perfil variado; nos anos 1990, ganhou com a proximidade do Mercosul.",
+   "exp": "Exemplos: têxtil em Santa Catarina e vinícolas na Serra Gaúcha."
+  },
+  {
+   "id": "m4",
+   "t": "m",
+   "q": "Que processo o conceito de 'desconcentração concentrada' descreve?",
+   "opts": [
+    "A saída de fábricas da Grande São Paulo para áreas próximas, sobretudo o interior paulista",
+    "A distribuição igual da indústria entre as cinco regiões",
+    "A volta da indústria ao Rio de Janeiro depois de 1960",
+    "A transferência das sedes das empresas para a Amazônia"
+   ],
+   "ans": 0,
+   "exp": "A produção se espalha num raio limitado, e o comando continua em São Paulo."
+  },
+  {
+   "id": "m5",
+   "t": "m",
+   "q": "A energia de qual usina viabilizou o polo de alumínio de Barcarena (PA)?",
+   "opts": [
+    "Tucuruí",
+    "Belo Monte",
+    "Balbina",
+    "Itaipu"
+   ],
+   "ans": 0,
+   "exp": "Tucuruí, no rio Tocantins, começou a operar em 1984. O alumínio exige muita eletricidade."
+  },
+  {
+   "id": "m6",
+   "t": "m",
+   "q": "Que fator explica a instalação de indústrias calçadistas e têxteis no Nordeste a partir dos anos 1990?",
+   "opts": [
+    "Mão de obra mais barata e incentivos fiscais",
+    "Proximidade das jazidas de ferro",
+    "Maior mercado consumidor do país",
+    "Fim dos incentivos estaduais"
+   ],
+   "ans": 0,
+   "exp": "São setores intensivos em mão de obra. Exemplo: Alpargatas em Campina Grande."
+  },
+  {
+   "id": "c10",
+   "t": "c",
+   "s": "A perda de participação de São Paulo na indústria a partir dos anos 1970 representou a volta ao padrão disperso do século XIX.",
+   "ans": "E",
+   "exp": "Errado. No século XIX, as regiões eram pouco integradas; a desconcentração recente ocorre num mercado nacional já integrado e comandado pelo Sudeste.",
+   "trap": 6
+  },
+  {
+   "id": "c11",
+   "t": "c",
+   "s": "O conceito de desenvolvimento poligonal indica que a indústria se espalhou de modo contínuo e homogêneo pelo território brasileiro.",
+   "ans": "E",
+   "exp": "Errado. Para Clélio Campolina Diniz, um número limitado de novos polos captou a maior parte das atividades, quase todos no Centro-Sul.",
+   "trap": 5
+  },
+  {
+   "id": "c12",
+   "t": "c",
+   "s": "A desindustrialização brasileira é chamada de precoce porque a indústria perdeu peso antes de o país atingir renda alta, sem avanço equivalente do terciário superior.",
+   "ans": "C",
+   "exp": "Certo. Nos países ricos, a queda relativa da indústria veio com renda elevada e serviços sofisticados."
+  },
+  {
+   "id": "c13",
+   "t": "c",
+   "s": "A guerra fiscal decorre de uma política industrial centralizada, em que a União define a localização das fábricas.",
+   "ans": "E",
+   "exp": "Errado. É a competição entre estados e municípios por investimentos, com isenções e concessões, marcada justamente pela falta de coordenação nacional.",
+   "trap": 2
+  },
+  {
+   "id": "c14",
+   "t": "c",
+   "s": "Entre as décadas de 1930 e 1970, Minas Gerais cresceu em complementaridade com São Paulo, com o fornecimento de minério e aço.",
+   "ans": "C",
+   "exp": "Certo. Minas cresceu como fornecedora de insumos do parque paulista, um exemplo da divisão regional do trabalho."
+  }
+ ],
+ "kind": "deck",
+ "materia": "Geografia",
+ "notionUrl": "https://app.notion.com/p/3d477560e5fa8061b811ec63d57b5df2",
+ "resumo": [
+  {
+   "k": "capa",
+   "b": "Do arquipélago econômico à desindustrialização: onde fica a indústria no Brasil"
+  },
+  {
+   "t": "Arquipélago econômico",
+   "b": "Até a 2ª metade do século XIX, regiões pouco integradas, cada uma ligada ao exterior. Havia fábricas, mas não um projeto industrial.",
+   "l": [
+    "Bens não duráveis, dispersos no território",
+    "Tecidos em Santa Catarina e Diamantina",
+    "Tese de Wilson Cano"
+   ]
+  },
+  {
+   "t": "O café puxa São Paulo",
+   "b": "No oeste paulista, após 1870, o complexo cafeeiro uniu fazenda, ferrovia, bancos e indústria, com trabalho livre e mercado consumidor.",
+   "l": [
+    "Complexo rural: escravista e autônomo",
+    "Complexo cafeeiro: integrado e assalariado"
+   ]
+  },
+  {
+   "t": "Rio × São Paulo",
+   "b": "O Rio liderava no início do século XX, por sua população e por ser a capital. Depois, São Paulo o ultrapassou.",
+   "l": [
+    "Distrito Federal: cerca de 33%",
+    "São Paulo: cerca de 16%",
+    "1960: a capital vai para Brasília"
+   ],
+   "n": "Censo industrial de 1907"
+  },
+  {
+   "t": "Integração e comando",
+   "b": "A partir de 1930, a substituição de importações integra o mercado nacional, no modelo centro-periferia.",
+   "l": [
+    "1930–1970: fase de concentração",
+    "Minas fornece minério e aço a São Paulo",
+    "SUDENE (1959): resposta à desigualdade"
+   ]
+  },
+  {
+   "t": "Desconcentração concentrada",
+   "b": "Desde os anos 1970, a fábrica sai da Grande São Paulo, mas fica perto. Campolina Diniz fala em desenvolvimento poligonal.",
+   "l": [
+    "Anos 1970: puxada pelo crescimento",
+    "Anos 1980: crise e deseconomias",
+    "Anos 1990: abertura e Mercosul"
+   ]
+  },
+  {
+   "t": "Guerra fiscal",
+   "b": "Estados e municípios disputam fábricas com incentivos. Para Milton Santos, a competitividade vira um atributo dos lugares.",
+   "l": [
+    "Mão de obra intensiva: vai ao Nordeste",
+    "Capital intensivo: fica no Centro-Sul",
+    "Montante: aço; jusante: automóvel"
+   ]
+  },
+  {
+   "t": "Regiões hoje",
+   "b": "O Sudeste ainda reúne cerca de metade da produção industrial, e as demais regiões têm perfis próprios.",
+   "l": [
+    "Norte: Zona Franca, Carajás, Barcarena",
+    "Centro-Oeste: agroindústria",
+    "Nordeste: calçados e têxteis",
+    "Sul: indústria variada e Mercosul"
+   ]
+  },
+  {
+   "t": "Desindustrialização precoce",
+   "b": "A indústria perdeu peso no PIB e no emprego antes de o país enriquecer. O trabalho migrou para a informalidade.",
+   "l": [
+    "Não houve salto do terciário superior",
+    "Paralelo: Rust Belt, nos EUA"
+   ]
+  },
+  {
+   "k": "fim",
+   "t": "Pegadinhas que caem",
+   "l": [
+    "Em 1907, o Rio liderava, não São Paulo",
+    "Desconcentrar não é voltar ao arquipélago",
+    "Poligonal não é homogêneo",
+    "SUDENE: extinta em 2001, recriada em 2007"
+   ]
+  }
+ ],
+ "updatedAt": "2026-12-26"
+}

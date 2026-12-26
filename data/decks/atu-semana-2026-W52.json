@@ -5,7 +5,7 @@
  "edital": "13",
  "week": "2026-W52",
  "notionUrl": "",
- "updatedAt": "2026-12-25",
+ "updatedAt": "2026-12-26",
  "items": [
   {
    "id": "c1",
@@ -409,12 +409,90 @@
    "q": "O que propõe a 'responsabilidade ao proteger', lançada pelo Brasil em 2011?",
    "a": "Que o uso da força para proteger civis seja o último recurso, proporcional e fiscalizado pelo Conselho de Segurança.",
    "exp": "Foi a resposta brasileira à forma como a OTAN aplicou a Resolução 1973 na Líbia. Complementa a 'responsabilidade de proteger' (R2P), de 2005."
+  },
+  {
+   "id": "c27",
+   "t": "c",
+   "s": "A Agência Brasileira de Cooperação (ABC), criada em 1987, integra a estrutura do Ministério das Relações Exteriores.",
+   "ans": "C",
+   "exp": "Certo. A ABC faz parte do Itamaraty e coordena a cooperação técnica brasileira, inclusive a Sul-Sul, além de atuar na cooperação humanitária. Não é um banco de fomento nem uma agência ligada à área econômica.",
+   "ctx": "Brasil envia missão humanitária ao Paraguai a pedido de Assunção; rio Paraguai bate o recorde de 1983"
+  },
+  {
+   "id": "f27",
+   "t": "f",
+   "q": "O que é a ABC e a que órgão pertence?",
+   "a": "É a Agência Brasileira de Cooperação, criada em 1987 e integrante do Itamaraty.",
+   "exp": "Em dezembro de 2026, foi o canal da missão de 38 bombeiros enviada ao Paraguai, a pedido de Assunção."
+  },
+  {
+   "id": "c28",
+   "t": "c",
+   "s": "Segundo a Resolução 3314 (1974) da Assembleia Geral da ONU, só há agressão quando as forças armadas regulares de um Estado atacam outro.",
+   "ans": "E",
+   "exp": "Errado. O art. 3º, 'g', inclui o envio, por um Estado ou em seu nome, de bandos armados ou mercenários que pratiquem atos de gravidade equivalente, ou o envolvimento substancial nesse envio. A Corte Internacional de Justiça usou esse critério no caso Nicarágua x EUA (1986).",
+   "trap": 1,
+   "ctx": "Sudão chama de 'declaração de guerra' os ataques das RSF vindos da Etiópia e pede reunião da União Africana"
+  },
+  {
+   "id": "f28",
+   "t": "f",
+   "q": "Quem são os dois lados da guerra no Sudão, iniciada em abril de 2023?",
+   "a": "As Forças Armadas do Sudão (SAF) e as Forças de Apoio Rápido (RSF), paramilitares.",
+   "exp": "Em 26/12/2026, Cartum acusou a Etiópia de agredi-lo por meio das RSF. Adis Abeba nega apoiá-las."
+  },
+  {
+   "id": "c29",
+   "t": "c",
+   "s": "O princípio do non-refoulement, previsto na Convenção de 1951 sobre o Estatuto dos Refugiados, admite exceção para o refugiado que represente, por motivos sérios, perigo à segurança do país onde se encontra.",
+   "ans": "C",
+   "exp": "Certo. É o art. 33, §2º, que exige análise individual. Já a proibição de devolver alguém a um risco de tortura, do art. 3º da Convenção contra a Tortura (1984), não admite exceção.",
+   "ctx": "ONU critica plano dos EUA de expulsar refugiados somalis e lembra a regra da não devolução; juiz suspende a medida até 8 de janeiro"
+  },
+  {
+   "id": "f29",
+   "t": "f",
+   "q": "De que tratado sobre refugiados os EUA são parte: a Convenção de 1951 ou o Protocolo de 1967?",
+   "a": "Só do Protocolo de 1967. Mas ele obriga a aplicar os arts. 2 a 34 da Convenção, incluindo a não devolução (art. 33).",
+   "exp": "O Protocolo retirou os limites de tempo e de lugar da Convenção de 1951."
+  },
+  {
+   "id": "c30",
+   "t": "c",
+   "s": "O Estado que não assinar a Convenção da ONU contra o Cibercrime até 31 de dezembro de 2026 não poderá mais tornar-se parte dela.",
+   "ans": "E",
+   "exp": "Errado. Encerrado o prazo de assinatura, o Estado ainda pode entrar por adesão, prevista no art. 64. A adesão produz o mesmo efeito da ratificação para quem não assinou.",
+   "trap": 5,
+   "ctx": "Convenção da ONU contra o cibercrime chega a 100 assinaturas às vésperas do fim do prazo, mas só quatro países a ratificaram"
+  },
+  {
+   "id": "f30",
+   "t": "f",
+   "q": "Quantas ratificações a Convenção da ONU contra o Cibercrime exige para entrar em vigor?",
+   "a": "Quarenta. Passa a valer 90 dias depois da 40ª.",
+   "exp": "Em dezembro de 2026, tinha 100 assinaturas e quatro ratificações. O Brasil assinou em 25/10/2025."
+  },
+  {
+   "id": "c31",
+   "t": "c",
+   "s": "A Força Multinacional Mista que combate o Boko Haram na região do lago Chade é uma operação de paz da ONU, formada por capacetes azuis.",
+   "ans": "E",
+   "exp": "Errado. É uma força dos próprios países da região, ligada à Comissão da Bacia do Lago Chade e autorizada pelo Conselho de Paz e Segurança da União Africana em 2015.",
+   "trap": 3,
+   "ctx": "Boko Haram mata 56 soldados do Chade perto do Níger, e a União Africana pede resposta regional mais forte"
+  },
+  {
+   "id": "f31",
+   "t": "f",
+   "q": "Que países são ribeirinhos do lago Chade?",
+   "a": "Nigéria, Níger, Chade e Camarões.",
+   "exp": "A região é base do Boko Haram e de sua dissidência, o ISWAP. O Níger anunciou em 2025 a saída da força regional."
   }
  ],
  "resumo": [
   {
    "k": "capa",
-   "b": "Cuba sob ameaça, tréguas na Ucrânia e no comércio, ONU interina, Malvinas e Líbia"
+   "b": "Cuba sob ameaça, tréguas frágeis, ONU interina, Sudão x Etiópia, refugiados e cibercrime"
   },
   {
    "t": "Cuba: a crise se espalha",
@@ -445,17 +523,17 @@
    ]
   },
   {
-   "t": "ONU interina e El Niño no Prata",
-   "b": "Catherine Pollard, da Guiana, chefia a ONU de 1º/1 a 28/2/2027. No Paraguai, a cheia levou à catástrofe climática e parou a Ponte Bioceânica.",
+   "t": "El Niño no Prata e ONU interina",
+   "b": "O rio Paraguai bateu o recorde de 1983, e o Brasil enviou 38 bombeiros a pedido de Assunção. Na ONU, Catherine Pollard assume de 1º/1 a 28/2/2027.",
    "l": [
-    "Conselho recomenda, Assembleia nomeia",
-    "Pollard: 1ª mulher no posto",
-    "Tratado da Bacia do Prata: 1969, 5 países"
+    "ABC: cooperação dentro do Itamaraty",
+    "Tratado da Bacia do Prata: 1969, 5 países",
+    "Conselho recomenda, Assembleia nomeia"
    ]
   },
   {
-   "t": "Ucrânia: trégua de Natal",
-   "b": "A 1ª de três tréguas de 48 horas começou em 23/12, após ataques que mataram ao menos 20. Não há avanço para uma paz permanente.",
+   "t": "Ucrânia: a trégua acabou",
+   "b": "A trégua de Natal de 48 horas terminou em 25/12, com acusações mútuas de violação. Na madrugada seguinte, mísseis russos atingiram Kiev.",
    "l": [
     "Kushner: garantia depende de pacto europeu",
     "Trégua não é armistício nem tratado de paz",
@@ -463,30 +541,32 @@
    ]
   },
   {
-   "t": "Oriente Médio e Líbia",
-   "b": "A guerra com o Irã encarece o petróleo; Hezbollah e Hamas resistem ao desarmamento. Na Líbia, os EUA tentam unir exércitos rivais.",
+   "t": "Direito em disputa",
+   "b": "A ONU critica o plano dos EUA de expulsar refugiados somalis. A convenção contra o cibercrime tem 100 assinaturas e só quatro ratificações.",
    "l": [
-    "Conselho da Paz: Res. 2803 (2025)",
-    "Líbia: Res. 1973 (2011), Brasil se absteve",
-    "Responsabilidade ao proteger: ideia do Brasil"
+    "Art. 33 da Convenção de 1951: não devolução",
+    "EUA: parte só do Protocolo de 1967",
+    "Cibercrime: exige 40 ratificações",
+    "Brasil assinou em 2025; falta o Congresso"
    ]
   },
   {
-   "t": "Ásia: chips, bases e bombas",
-   "b": "EUA e China prorrogam a trégua comercial até 10/7/2027, mas brigam por chips. O Japão paga recorde por tropas dos EUA, e Kim amplia o arsenal.",
+   "t": "Ásia e Oriente Médio",
+   "b": "EUA e China prorrogam a trégua até 10/7/2027, mas brigam por chips. O Japão paga recorde por tropas dos EUA. A guerra com o Irã encarece o petróleo.",
    "l": [
     "Art. XXI do GATT: exceção de segurança",
     "Japão–EUA: tratado de 1960, assimétrico",
-    "Coreia do Norte: no TNP de 1985 a 2003"
+    "Conselho da Paz: Res. 2803 (2025)"
    ]
   },
   {
-   "t": "África: Sahel, Senegal e Congo",
-   "b": "A Confederação do Sahel fez sua 3ª cúpula, fora da CEDEAO. O FMI aprovou US$ 2 bilhões para o Senegal. No Congo, a FRN, com o M23, ameaça Uvira.",
+   "t": "África: guerras que cruzam fronteiras",
+   "b": "O Sudão acusa a Etiópia de agressão por meio das RSF. O Boko Haram matou 56 soldados no Chade. A Líbia segue dividida, e o Sahel, fora da CEDEAO.",
    "l": [
-    "Mali, Burkina e Níger seguem na UEMOA",
-    "Marco Comum do G20 (2020) para dívidas",
-    "Brasil no Clube de Paris desde 2016"
+    "Res. 3314: agressão inclui bandos armados",
+    "Força do lago Chade não é da ONU",
+    "Líbia: Res. 1973 (2011), Brasil se absteve",
+    "Marco Comum do G20 (2020) para dívidas"
    ]
   },
   {
@@ -496,8 +576,8 @@
     "TRIPS: proteção reforçada só a vinhos e destilados",
     "A Carta da ONU proíbe também a ameaça de força",
     "Líbia, 2011: o Brasil se absteve, não votou contra",
-    "Sair da CEDEAO não é sair do franco CFA",
-    "França e China não assinaram Budapeste"
+    "Fim do prazo de assinatura não impede a adesão",
+    "Sair da CEDEAO não é sair do franco CFA"
    ]
   }
  ]
