@@ -1,0 +1,96 @@
+{
+ "kind": "news",
+ "date": "2026-12-27",
+ "cards": [
+  {
+   "id": "2026-12-27-1",
+   "materia": "Política Internacional",
+   "edital": "2; 10; 16",
+   "titulo": "Brasil assina a compra de dois obuseiros israelenses quatro dias após a queda de Netanyahu e encerra impasse de dois anos",
+   "resumo": "O governo brasileiro contratou dois obuseiros autopropulsados de 155 mm da empresa israelense Elbit Systems, por US$ 7,96 milhões (cerca de R$ 45 milhões). O contrato é de 14/12, quatro dias depois de Gadi Eisenkot assumir no lugar de Benjamin Netanyahu, e veio a público em 25/12. A assinatura estava parada desde 2024, quando o ministro da Defesa, José Múcio, a adiou diante da resistência de petistas e aliados de Lula por causa da guerra em Gaza. Na negociação original, o negócio pode chegar a 36 peças e R$ 1 bilhão.",
+   "porque": "Mostra dois interesses em tensão na política externa: a crítica à conduta de Israel em Gaza e o reequipamento do Exército, que depende de tecnologia estrangeira. Em 2024, o Brasil retirou seu embaixador de Tel Aviv, mas não rompeu relações, e a compra indica que a cooperação em defesa continuou possível. A coincidência com a troca de governo sugere um degelo, embora o contrato não traga essa explicação. No edital, liga política externa brasileira (2), Oriente Médio e segurança (16).",
+   "fonte": "Folha de S.Paulo",
+   "url": "https://www1.folha.uol.com.br/mundo/2026/12/governo-brasileiro-encerra-impasse-e-fecha-compra-de-armas-de-israel-apos-derrota-eleitoral-de-netanyahu.shtml",
+   "img": "https://f.i.uol.com.br/fotografia/2024/04/15/1713207524661d78e43d69c_1713207524_3x2_rt.jpg",
+   "imgCredit": "Foto: Folha de S.Paulo",
+   "curso": false,
+   "ce": {
+    "s": "O Tratado sobre o Comércio de Armas (2013), de que o Brasil é parte, proíbe toda transferência de armas convencionais que envolva um país em conflito armado.",
+    "ans": "E",
+    "exp": "Errado. O art. 6 proíbe transferências em casos definidos, como violação de embargo do Conselho de Segurança ou conhecimento de que as armas serviriam a genocídio, crimes contra a humanidade ou certos crimes de guerra. O fato de haver um conflito, sozinho, não basta."
+   }
+  },
+  {
+   "id": "2026-12-27-2",
+   "materia": "Economia",
+   "edital": "Economia (comércio internacional); Política Internacional 13.8",
+   "titulo": "Argentina entra em 1º de janeiro no acordo Mercosul–Singapura e passa a disputar um mercado de carne liderado pelo Brasil",
+   "resumo": "A Argentina será o último dos quatro fundadores do Mercosul a aplicar o acordo de livre comércio com Singapura, a partir de 1º/1/2027. Ela depositou a ratificação em 30/11; Paraguai, Uruguai e Brasil já o aplicam desde fevereiro, março e agosto de 2026. O Brasil fornece cerca de 72% do volume da carne bovina congelada e desossada que Singapura importa, e as vendas argentinas, ainda pequenas, cresceram 143% de 2024 para 2025. Como Singapura já não cobra tarifa sobre carnes, a disputa será por preço, logística e exigências sanitárias.",
+   "porque": "O caso mostra como funciona um acordo do bloco com vigência bilateral: cada sócio passa a aplicá-lo quando conclui a própria ratificação, sem esperar os demais. O tratado, assinado em 2023, foi o primeiro do Mercosul com um país do Sudeste Asiático e trata também de serviços, investimentos, compras públicas e comércio eletrônico. Para o Brasil, o acesso não diminui, mas aumenta a concorrência com o próprio sócio. No edital, liga integração regional, comércio internacional (13.8) e diversificação de mercados.",
+   "fonte": "Jovem Pan; Aduana News",
+   "url": "https://jovempan.com.br/colunistas/eliseu-caetano/argentina-fecha-livre-comercio-com-singapura-e-disputa-mercado-dominado-pelo-brasil/",
+   "img": "https://jovempan.com.br/wp-content/uploads/sites/2/2024/11/javier-milei.jpg?w=1000&h=600&crop=1",
+   "imgCredit": "Foto: Jovem Pan",
+   "curso": false,
+   "ce": {
+    "s": "O acordo de livre comércio Mercosul–Singapura só passou a valer para os sócios do bloco depois que todos os quatro fundadores do Mercosul o ratificaram.",
+    "ans": "E",
+    "exp": "Errado. A vigência é bilateral: o acordo passou a valer para cada sócio após a sua ratificação. O Paraguai começou em fevereiro de 2026, e a Argentina, a última dos fundadores, só começa em janeiro de 2027."
+   }
+  },
+  {
+   "id": "2026-12-27-3",
+   "materia": "Política Internacional",
+   "edital": "13.15; 13.1; 16",
+   "titulo": "Israel mata o chefe militar do Hezbollah perto de Beirute, a cinco dias do fim do mandato da UNIFIL no Líbano",
+   "resumo": "Um ataque aéreo israelense matou Bilal Abu Issa, chefe do Estado-Maior do Hezbollah, no sábado (26/12), ao sul de Beirute. Foi o ataque mais próximo da capital desde o cessar-fogo de junho, mediado pelos EUA, e o primeiro contra um dirigente desse nível no governo Eisenkot. Israel diz que ele comandava a reconstrução militar do grupo. O acordo de junho vincula a retirada israelense do sul do Líbano ao desarmamento do Hezbollah, que o rejeita e faz protestos contra o governo libanês desde 1º/12.",
+   "porque": "O Líbano está preso a um impasse: Israel não sai enquanto o Hezbollah tiver armas, e o Hezbollah usa a ocupação para justificar as armas. O risco aumenta porque o mandato da UNIFIL acaba em 31/12, com retirada ao longo de 2027 (Resolução 2844), e o Conselho de Segurança só pretende decidir sobre o apoio futuro até março. O tema interessa ao Brasil, que comandou a Força-Tarefa Marítima da missão de 2011 a 2020 e tem grande comunidade de origem libanesa. No edital, liga operações de paz (13.15) e segurança (16).",
+   "fonte": "BBC News; Al Jazeera; The Guardian",
+   "url": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o",
+   "img": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/3a24/live/58f0f0b0-01cf-11f2-857b-116d6e26972c.jpg",
+   "imgCredit": "Foto: BBC News",
+   "curso": false,
+   "ce": {
+    "s": "A Linha Azul, traçada pela ONU em 2000 entre o Líbano e Israel, é a fronteira internacional definitiva reconhecida pelos dois Estados.",
+    "ans": "E",
+    "exp": "Errado. É uma linha de retirada, usada pela ONU para confirmar a saída das tropas israelenses do sul do Líbano em 2000. Ela não define a fronteira, que continua com pontos em disputa."
+   }
+  },
+  {
+   "id": "2026-12-27-4",
+   "materia": "Política Internacional",
+   "edital": "13.1; 16",
+   "titulo": "OSCE fecha acordo de última hora sobre quem a presidirá até 2030 e evita ficar sem comando em 1º de janeiro",
+   "resumo": "Em reunião de emergência em Viena no sábado (26/12), os 57 Estados da Organização para a Segurança e Cooperação na Europa chegaram a um pacote de quatro presidências: Noruega (2027), Azerbaijão (2028), Áustria (2029) e Armênia (2030). A negociação foi conduzida pela Suíça, que deixa o cargo em 31/12, com apoio dos EUA. A Geórgia resistia por ter ficado fora e cedeu em troca de um grupo de trabalho sobre rodízio alfabético. Falta um prazo de silêncio de cinco dias: se ninguém objetar, a decisão é adotada.",
+   "porque": "É o desfecho da crise exposta na reunião de Lugano, no início do mês, quando ainda não havia presidente para 2027. A OSCE é um dos poucos foros de segurança que reúnem Rússia, Ucrânia, EUA e europeus, e por isso pode ter papel na verificação de um cessar-fogo. A regra do consenso garante a presença de todos, mas permite que um só país paralise a organização. O Brasil não participa, mas o caso ajuda a comparar modelos de multilateralismo: consenso na OSCE, veto dos P5 no Conselho de Segurança. No edital, 13.1 e 16.",
+   "fonte": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/26/how-europes-security-organisation-narrowly-avoided-a-breakdown",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/12/reuters_6b303044-1798320196.jpg?resize=1920%2C1440",
+   "imgCredit": "Foto: Al Jazeera",
+   "curso": false,
+   "ce": {
+    "s": "A OSCE, da qual participam os Estados Unidos e a Rússia, prevê em sua carta constitutiva um compromisso de defesa coletiva semelhante ao do artigo 5 da OTAN.",
+    "ans": "E",
+    "exp": "Errado. EUA e Rússia participam, mas a OSCE não é aliança militar nem tem cláusula de defesa coletiva. Nasceu do processo de Helsinque (1975), sem tratado constitutivo, e trabalha com prevenção de conflitos, controle de armas e direitos humanos."
+   }
+  },
+  {
+   "id": "2026-12-27-5",
+   "materia": "Política Internacional",
+   "edital": "13.13; 16; Geografia (fronteiras)",
+   "titulo": "Grupo armado ataca posto de fronteira do Peru com o Brasil na Amazônia e leva armas da polícia",
+   "resumo": "Cerca de 15 homens armados atacaram, na noite de 24/12, o posto de vigilância de San Fernando, no distrito de Yavarí, região de Loreto, na fronteira com o Brasil. A polícia peruana diz que houve confronto, que os sete agentes saíram ilesos e que o grupo, supostamente estrangeiro, fugiu de barco com armas. A rádio RPP dá outra versão, ainda preliminar: os agressores, que seriam brasileiros, teriam rendido os policiais e levado dez fuzis e 3.000 cartuchos. O Peru enviou reforços e abriu investigação.",
+   "porque": "O fato em si é policial, mas revela um processo cobrado na prova: a expansão do crime transnacional na Amazônia, onde os rios servem de rota e a presença do Estado é rala. Nenhum dos dois países controla sozinho essa faixa, o que exige cooperação policial e de inteligência, bilateral e no âmbito da OTCA. A nacionalidade dos autores não foi confirmada. No edital, liga narcotráfico e crime transnacional (13.13), segurança (16) e geografia das fronteiras.",
+   "fonte": "MercoPress; Infobae (EFE)",
+   "url": "https://en.mercopress.com/2026/12/26/armed-group-raids-peru-border-post-with-brazil-and-steals-police-weapons",
+   "img": "https://en.mercopress.com/data/cache/noticias/112552/600x315/frontera-peru.jpg",
+   "imgCredit": "Foto: MercoPress",
+   "curso": false,
+   "ce": {
+    "s": "A fronteira entre Brasil e Peru foi fixada de forma definitiva por tratado de 1909, na gestão do barão do Rio Branco no Itamaraty.",
+    "ans": "C",
+    "exp": "Certo. O tratado de 8 de setembro de 1909 completou a definição dos limites com o Peru, depois do Tratado de Petrópolis (1903) com a Bolívia. Com quase 3.000 km, é a segunda maior fronteira do Brasil, atrás da boliviana."
+   }
+  }
+ ]
+}

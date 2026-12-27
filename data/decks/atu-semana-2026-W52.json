@@ -5,7 +5,7 @@
  "edital": "13",
  "week": "2026-W52",
  "notionUrl": "",
- "updatedAt": "2026-12-26",
+ "updatedAt": "2026-12-27",
  "items": [
   {
    "id": "c1",
@@ -487,12 +487,130 @@
    "q": "Que países são ribeirinhos do lago Chade?",
    "a": "Nigéria, Níger, Chade e Camarões.",
    "exp": "A região é base do Boko Haram e de sua dissidência, o ISWAP. O Níger anunciou em 2025 a saída da força regional."
+  },
+  {
+   "id": "c32",
+   "t": "c",
+   "s": "O Tratado sobre o Comércio de Armas (2013), de que o Brasil é parte, proíbe toda transferência de armas convencionais que envolva um país em conflito armado.",
+   "ans": "E",
+   "exp": "Errado. O art. 6 proíbe transferências em casos definidos, como violação de embargo do Conselho de Segurança ou conhecimento de que as armas serviriam a genocídio, crimes contra a humanidade ou certos crimes de guerra. O fato de haver um conflito, sozinho, não basta.",
+   "trap": 1,
+   "ctx": "Brasil assina a compra de dois obuseiros israelenses quatro dias após a queda de Netanyahu e encerra impasse de dois anos"
+  },
+  {
+   "id": "f32",
+   "t": "f",
+   "q": "Que ressalva política travou por dois anos a compra de obuseiros israelenses pelo Brasil?",
+   "a": "A oposição de petistas e aliados de Lula a comprar armas de Israel durante a guerra em Gaza.",
+   "exp": "O contrato de dois obuseiros da Elbit saiu em 14/12/2026, quatro dias após a troca de Netanyahu por Eisenkot."
+  },
+  {
+   "id": "c33",
+   "t": "c",
+   "s": "O acordo de livre comércio Mercosul–Singapura só passou a valer para os sócios do bloco depois que todos os quatro fundadores do Mercosul o ratificaram.",
+   "ans": "E",
+   "exp": "Errado. A vigência é bilateral: o acordo passou a valer para cada sócio após a sua ratificação. O Paraguai começou em fevereiro de 2026, e a Argentina, a última dos fundadores, só começa em janeiro de 2027.",
+   "trap": 5,
+   "ctx": "Argentina entra em 1º de janeiro no acordo Mercosul–Singapura e passa a disputar um mercado de carne liderado pelo Brasil"
+  },
+  {
+   "id": "f33",
+   "t": "f",
+   "q": "O que significa dizer que o acordo Mercosul–Singapura tem vigência bilateral?",
+   "a": "Que ele vale entre Singapura e cada sócio assim que esse sócio o ratifica, sem esperar os demais.",
+   "exp": "Ordem em 2026–2027: Paraguai (fevereiro), Uruguai (março), Brasil (agosto) e Argentina (janeiro de 2027)."
+  },
+  {
+   "id": "c34",
+   "t": "c",
+   "s": "A Linha Azul, traçada pela ONU em 2000 entre o Líbano e Israel, é a fronteira internacional definitiva reconhecida pelos dois Estados.",
+   "ans": "E",
+   "exp": "Errado. É uma linha de retirada, usada pela ONU para confirmar a saída das tropas israelenses do sul do Líbano em 2000. Ela não define a fronteira, que continua com pontos em disputa.",
+   "trap": 6,
+   "ctx": "Israel mata o chefe militar do Hezbollah perto de Beirute, a cinco dias do fim do mandato da UNIFIL no Líbano"
+  },
+  {
+   "id": "f34",
+   "t": "f",
+   "q": "O que a Resolução 1701 (2006) do Conselho de Segurança prevê para o sul do Líbano?",
+   "a": "Uma área entre a Linha Azul e o rio Litani sem armas além das do Estado libanês e da UNIFIL.",
+   "exp": "Encerrou a guerra de 2006 e ampliou a UNIFIL, cujo mandato termina em 31/12/2026, com retirada ao longo de 2027."
+  },
+  {
+   "id": "c35",
+   "t": "c",
+   "s": "A OSCE, da qual participam os Estados Unidos e a Rússia, prevê em sua carta constitutiva um compromisso de defesa coletiva semelhante ao do artigo 5 da OTAN.",
+   "ans": "E",
+   "exp": "Errado. EUA e Rússia participam, mas a OSCE não é aliança militar nem tem cláusula de defesa coletiva. Nasceu do processo de Helsinque (1975), sem tratado constitutivo, e trabalha com prevenção de conflitos, controle de armas e direitos humanos.",
+   "trap": 6,
+   "ctx": "OSCE fecha acordo de última hora sobre quem a presidirá até 2030 e evita ficar sem comando em 1º de janeiro"
+  },
+  {
+   "id": "f35",
+   "t": "f",
+   "q": "Quais países devem presidir a OSCE de 2027 a 2030, pelo acordo de 26/12/2026?",
+   "a": "Noruega (2027), Azerbaijão (2028), Áustria (2029) e Armênia (2030).",
+   "exp": "O pacote ainda passa por prazo de silêncio de cinco dias, porque a OSCE decide por consenso de 57 Estados."
+  },
+  {
+   "id": "c36",
+   "t": "c",
+   "s": "A fronteira entre Brasil e Peru foi fixada de forma definitiva por tratado de 1909, na gestão do barão do Rio Branco no Itamaraty.",
+   "ans": "C",
+   "exp": "Certo. O tratado de 8 de setembro de 1909 completou a definição dos limites com o Peru, depois do Tratado de Petrópolis (1903) com a Bolívia. Com quase 3.000 km, é a segunda maior fronteira do Brasil, atrás da boliviana.",
+   "ctx": "Grupo armado ataca posto de fronteira do Peru com o Brasil na Amazônia e leva armas da polícia"
+  },
+  {
+   "id": "f36",
+   "t": "f",
+   "q": "Que três protocolos complementam a Convenção de Palermo (2000) contra o crime organizado transnacional?",
+   "a": "Tráfico de pessoas, contrabando de migrantes e fabricação e tráfico ilícitos de armas de fogo.",
+   "exp": "O tema volta com o roubo de fuzis em um posto do Peru na fronteira com o Brasil, em 24/12/2026."
+  },
+  {
+   "id": "m1",
+   "t": "m",
+   "q": "Qual fato da semana de 21 a 27/12/2026 ilustra o princípio constitucional da cooperação entre os povos (Edital 2)?",
+   "opts": [
+    "O envio de bombeiros brasileiros ao Paraguai, a pedido de Assunção",
+    "A compra de dois obuseiros israelenses pelo Exército brasileiro",
+    "O pedido do Senado para usar a Lei de Reciprocidade contra a UE",
+    "A concessão de agrément ao embaixador indicado pelos EUA"
+   ],
+   "ans": 0,
+   "exp": "A ajuda humanitária prestada a pedido do país afetado se liga ao art. 4º, IX, da Constituição. As demais opções tratam de defesa, retaliação comercial e prática diplomática."
+  },
+  {
+   "id": "m2",
+   "t": "m",
+   "q": "Que par de fatos da semana mostra, na mesma ordem, o limite do veto no Conselho de Segurança e o do consenso na OSCE (Edital 13.1)?",
+   "opts": [
+    "A nota do Brasil sobre a paralisia diante de Cuba e a resistência da Geórgia ao pacote de presidências",
+    "A prorrogação da trégua EUA–China e o acordo Mercosul–Singapura",
+    "A cúpula da Confederação do Sahel e o empréstimo do FMI ao Senegal",
+    "O pagamento do Japão pelas tropas dos EUA e a trégua de Natal na Ucrânia"
+   ],
+   "ans": 0,
+   "exp": "No Conselho, o voto contrário de um membro permanente barra a decisão. Na OSCE, a objeção de qualquer um dos 57 Estados basta, e por isso a Geórgia pôde negociar uma contrapartida."
+  },
+  {
+   "id": "m3",
+   "t": "m",
+   "q": "Qual notícia da semana se relaciona mais diretamente com o crime transnacional e a segurança das fronteiras brasileiras (Edital 13.13 e 16)?",
+   "opts": [
+    "O roubo de armas em um posto policial do Peru, na região do Javari",
+    "O ataque das RSF ao Sudão a partir da Etiópia",
+    "A disputa entre EUA e UE sobre nomes de queijos",
+    "A suspensão judicial da expulsão de refugiados somalis"
+   ],
+   "ans": 0,
+   "exp": "O ataque ocorreu em Loreto, na fronteira amazônica com o Brasil. O caso do Sudão envolve segurança e fronteira, mas não brasileiras; os outros tratam de propriedade intelectual e refúgio."
   }
  ],
  "resumo": [
   {
    "k": "capa",
-   "b": "Cuba sob ameaça, tréguas frágeis, ONU interina, Sudão x Etiópia, refugiados e cibercrime"
+   "b": "Cuba sob ameaça, Líbano em crise, OSCE salva no prazo, tréguas frágeis e Brasil–Israel"
   },
   {
    "t": "Cuba: a crise se espalha",
@@ -505,20 +623,21 @@
    "n": "Brasil e EUA destravaram os embaixadores em 22/12."
   },
   {
-   "t": "Argentina e Malvinas",
-   "b": "Milei aposta no alinhamento com Trump para recuperar as ilhas. Lula convidou a vice Villarruel, e não Milei, para a posse.",
+   "t": "Brasil: Israel, Peru e Argentina",
+   "b": "O Exército comprou dois obuseiros israelenses após dois anos de impasse. No Peru, um grupo armado atacou um posto na fronteira. Lula convidou Villarruel, não Milei, para a posse.",
    "l": [
-    "Res. 2065 (1965): há disputa, negociem",
-    "Londres: autodeterminação, voto de 2013",
+    "Brasil–Peru: limites fixados em 1909",
+    "Convenção de Palermo: 3 protocolos",
+    "Malvinas: Res. 2065 pede negociação",
     "Brasil apoia o pleito argentino"
    ]
   },
   {
-   "t": "Comércio: UE, EUA e nomes de queijo",
-   "b": "Lei dos EUA quer liberar 'brie' e 'parmesão' americanos lá fora. No Senado, pedem a Lei de Reciprocidade contra o veto da UE a frango e mel.",
+   "t": "Comércio: Singapura, UE e queijos",
+   "b": "A Argentina entra no acordo Mercosul–Singapura em 1º/1. Os EUA querem liberar 'brie' e 'parmesão' lá fora, e o Senado brasileiro pede reciprocidade contra a UE.",
    "l": [
+    "Mercosul–Singapura: vigência bilateral",
     "TRIPS: art. 22 geral, art. 23 vinhos",
-    "Mercosul–UE protege nomes dos dois lados",
     "Lei 15.122/2025: contramedidas"
    ]
   },
@@ -532,13 +651,14 @@
    ]
   },
   {
-   "t": "Ucrânia: a trégua acabou",
-   "b": "A trégua de Natal de 48 horas terminou em 25/12, com acusações mútuas de violação. Na madrugada seguinte, mísseis russos atingiram Kiev.",
+   "t": "Europa: trégua finda, OSCE respira",
+   "b": "A trégua de Natal de 48 horas acabou em 25/12, e a Rússia voltou a atacar Kiev. Em Viena, a OSCE acertou presidências até 2030 e evitou ficar sem comando.",
    "l": [
-    "Kushner: garantia depende de pacto europeu",
-    "Trégua não é armistício nem tratado de paz",
-    "Budapeste (1994): EUA, Reino Unido e Rússia"
-   ]
+    "Noruega preside a OSCE em 2027",
+    "OSCE: 57 Estados, consenso, sem defesa mútua",
+    "Trégua não é armistício nem tratado de paz"
+   ],
+   "n": "Falta o prazo de silêncio de cinco dias na OSCE."
   },
   {
    "t": "Direito em disputa",
@@ -551,12 +671,13 @@
    ]
   },
   {
-   "t": "Ásia e Oriente Médio",
-   "b": "EUA e China prorrogam a trégua até 10/7/2027, mas brigam por chips. O Japão paga recorde por tropas dos EUA. A guerra com o Irã encarece o petróleo.",
+   "t": "Oriente Médio e Ásia",
+   "b": "Israel matou o chefe militar do Hezbollah perto de Beirute, a dias do fim do mandato da UNIFIL. EUA e China prorrogam a trégua até 10/7/2027, mas brigam por chips.",
    "l": [
+    "Res. 1701: só armas do Estado e da UNIFIL",
+    "Linha Azul é linha de retirada",
     "Art. XXI do GATT: exceção de segurança",
-    "Japão–EUA: tratado de 1960, assimétrico",
-    "Conselho da Paz: Res. 2803 (2025)"
+    "Japão–EUA: tratado de 1960, assimétrico"
    ]
   },
   {
@@ -575,9 +696,9 @@
    "l": [
     "TRIPS: proteção reforçada só a vinhos e destilados",
     "A Carta da ONU proíbe também a ameaça de força",
-    "Líbia, 2011: o Brasil se absteve, não votou contra",
-    "Fim do prazo de assinatura não impede a adesão",
-    "Sair da CEDEAO não é sair do franco CFA"
+    "Linha Azul não é fronteira definitiva",
+    "OSCE não é aliança militar",
+    "Líbia, 2011: o Brasil se absteve, não votou contra"
    ]
   }
  ]
