@@ -1,0 +1,181 @@
+{
+ "kind": "deck",
+ "materia": "Atualidades",
+ "assunto": "Semana de 28/dez a 3/jan",
+ "edital": "13",
+ "week": "2026-W53",
+ "notionUrl": "",
+ "updatedAt": "2026-12-28",
+ "items": [
+  {
+   "id": "c1",
+   "t": "c",
+   "s": "Pelo artigo 51 da Carta da ONU, as medidas tomadas por um Estado no exercício da legítima defesa devem ser comunicadas imediatamente ao Conselho de Segurança.",
+   "ans": "C",
+   "exp": "Certo. O art. 51 reconhece a legítima defesa individual ou coletiva em caso de ataque armado, exige a comunicação imediata ao Conselho e vale até que ele tome as medidas necessárias à paz.",
+   "ctx": "EUA atacam Cuba: Trump anuncia bombardeio a estaleiro no porto de Havana e ameaça ofensiva maior se houver resposta"
+  },
+  {
+   "id": "f1",
+   "t": "f",
+   "q": "Quais são as duas exceções à proibição do uso da força prevista no art. 2º, § 4º, da Carta da ONU?",
+   "a": "A legítima defesa, individual ou coletiva (art. 51), e a ação autorizada pelo Conselho de Segurança (capítulo VII).",
+   "exp": "Em 28/12/2026, os EUA atacaram Cuba alegando ameaça de drones. O ponto em debate é se há ataque armado que justifique a legítima defesa."
+  },
+  {
+   "id": "c2",
+   "t": "c",
+   "s": "No Brasil, se o presidente da República não se manifestar em quinze dias úteis sobre um projeto de lei aprovado pelo Congresso, o silêncio equivale a veto.",
+   "ans": "E",
+   "exp": "Errado. Pelo art. 66, § 3º, da Constituição, o silêncio do presidente por quinze dias úteis importa sanção (sanção tácita). Nos EUA, com o Congresso em sessão, o projeto também vira lei sem assinatura após dez dias, descontados os domingos.",
+   "ctx": "Trump recua e diz que não assinará a lei que restringe chips à China, mas deixará o texto virar lei sem a sua assinatura",
+   "trap": 2
+  },
+  {
+   "id": "f2",
+   "t": "f",
+   "q": "Por que a lei dos EUA sobre exportação de chips pode entrar em vigor sem a assinatura de Trump?",
+   "a": "Porque, com o Congresso em sessão, o projeto não assinado nem vetado em dez dias, descontados os domingos, vira lei.",
+   "exp": "O texto passou por consentimento unânime no Senado e por 331 a 0 na Câmara. No Brasil, o equivalente é a sanção tácita, após quinze dias úteis."
+  },
+  {
+   "id": "c3",
+   "t": "c",
+   "s": "A Constituição de 1988 veda a extradição do brasileiro nato, mas admite a do naturalizado em caso de crime comum praticado antes da naturalização.",
+   "ans": "C",
+   "exp": "Certo. É a regra do art. 5º, LI. O naturalizado também pode ser extraditado por comprovado envolvimento com tráfico ilícito de entorpecentes, nesse caso mesmo depois da naturalização.",
+   "ctx": "Rússia expulsa seis brasileiros presos, entre eles a atleta Letícia Villar, e Brasil entrega Sergey Cherkasov por extradição"
+  },
+  {
+   "id": "f3",
+   "t": "f",
+   "q": "Qual é a diferença entre extradição e expulsão?",
+   "a": "A extradição entrega alguém a outro Estado que quer julgá-lo ou puni-lo; a expulsão retira um estrangeiro do território por decisão do próprio Estado.",
+   "exp": "No caso de 27/12, o Brasil extraditou Sergey Cherkasov, com aval do STF, e a Rússia expulsou seis brasileiros."
+  },
+  {
+   "id": "c4",
+   "t": "c",
+   "s": "Candidata à União Europeia desde 2012, a Sérvia já integra a OTAN, à qual aderiu junto com a Croácia em 2009.",
+   "ans": "E",
+   "exp": "Errado. Em 2009 entraram na OTAN a Croácia e a Albânia. A Sérvia declara neutralidade militar e não é membro da aliança, que bombardeou o país em 1999, na crise do Kosovo.",
+   "ctx": "Sérvia elege presidente Radomir Saičić, nome do movimento estudantil, e encerra 14 anos de domínio de Vučić",
+   "trap": 4
+  },
+  {
+   "id": "f4",
+   "t": "f",
+   "q": "Qual é a situação da Sérvia em relação à União Europeia e à OTAN?",
+   "a": "É candidata à UE desde 2012 e não é membro da OTAN, pois declara neutralidade militar.",
+   "exp": "Em 27/12/2026, Radomir Saičić venceu a eleição presidencial. A UE condiciona avanços a reformas e ao alinhamento às sanções contra a Rússia."
+  },
+  {
+   "id": "c5",
+   "t": "c",
+   "s": "Congelar os ativos de um Estado estrangeiro transfere a propriedade deles ao Estado que aplica a sanção, que pode então dispor livremente dos recursos.",
+   "ans": "E",
+   "exp": "Errado. O congelamento só impede a movimentação; a titularidade continua com o Estado sancionado. Transferir a propriedade seria confisco, medida juridicamente muito mais contestada por causa da imunidade dos bens soberanos.",
+   "ctx": "Reino Unido promete retomar o esforço para usar ativos russos congelados em favor da Ucrânia, travado por risco jurídico",
+   "trap": 6
+  },
+  {
+   "id": "f5",
+   "t": "f",
+   "q": "Por que os europeus usaram os rendimentos dos ativos russos congelados, e não os próprios ativos?",
+   "a": "Porque confiscar bens soberanos esbarra na imunidade de execução e traz risco jurídico para a Euroclear, que guarda a maior parte.",
+   "exp": "São 223 bilhões de libras nos países do G7. O Reino Unido já emprestou 2,26 bilhões de libras a Kiev com base nos lucros."
+  }
+ ],
+ "resumo": [
+  {
+   "k": "capa",
+   "b": "EUA atacam Cuba, recuo de Trump nos chips, acordo com Moscou e virada na Sérvia"
+  },
+  {
+   "t": "EUA atacam Cuba",
+   "b": "Em 28/12, Trump anunciou o bombardeio de um estaleiro em Havana, com caças F-35, para eliminar um suposto programa de drones. Ameaçou ataque maior se Cuba responder.",
+   "l": [
+    "CARICOM oferecera mediação na véspera",
+    "Bloqueio de petróleo à ilha desde janeiro",
+    "Irã foi o primeiro país a condenar"
+   ],
+   "n": "Danos ainda sem confirmação independente em 28/12."
+  },
+  {
+   "t": "O que diz a Carta da ONU",
+   "b": "A regra é a proibição da ameaça e do uso da força. A legítima defesa exige ataque armado e comunicação imediata ao Conselho de Segurança, onde os EUA têm veto.",
+   "l": [
+    "Art. 2º, § 4º: proibição da força",
+    "Art. 51: legítima defesa",
+    "Capítulo VII: ação autorizada pelo Conselho"
+   ]
+  },
+  {
+   "t": "Brasil e a crise cubana",
+   "b": "Em nota de 23/12, antes do ataque, o Itamaraty repudiou as ameaças a Cuba e apontou a paralisia do Conselho de Segurança.",
+   "l": [
+    "CF, art. 4º: não intervenção",
+    "CF, art. 4º: autodeterminação dos povos",
+    "CF, art. 4º: solução pacífica dos conflitos"
+   ]
+  },
+  {
+   "t": "Chips: lei sem assinatura",
+   "b": "Trump não assinará a lei que limita a exportação de chips à China, mas deixará que entre em vigor. O Congresso a aprovou sem votos contrários.",
+   "l": [
+    "Congresso: segurança nacional",
+    "Trump: preservar a trégua com Pequim",
+    "Brasil: sanção tácita em 15 dias úteis"
+   ],
+   "n": "Retaliação chinesa pode mexer com a soja brasileira."
+  },
+  {
+   "t": "Brasil–Rússia: presos e extradição",
+   "b": "Moscou expulsou seis brasileiros, entre eles a atleta Letícia Villar. O Brasil extraditou Sergey Cherkasov, com decisão do STF e base em tratado de 2002.",
+   "l": [
+    "Extradição passiva: julgada pelo STF",
+    "Expulsão: ato unilateral do Estado",
+    "Brasileiro nato nunca é extraditado"
+   ]
+  },
+  {
+   "t": "Sérvia: fim da era Vučić",
+   "b": "Radomir Saičić, apoiado pelo movimento estudantil, venceu com cerca de 85% dos votos. O grupo já tinha maioria no Parlamento desde outubro.",
+   "l": [
+    "Candidata à UE desde 2012",
+    "Neutralidade militar: fora da OTAN",
+    "Não reconhece o Kosovo; o Brasil também não"
+   ]
+  },
+  {
+   "t": "Ativos russos congelados",
+   "b": "Londres quer retomar o plano de usar os ativos soberanos russos para ajudar a Ucrânia. O obstáculo é o risco jurídico para a Euroclear, na Bélgica.",
+   "l": [
+    "Congelar não transfere a propriedade",
+    "Confisco esbarra na imunidade do Estado",
+    "Saída atual: usar só os rendimentos"
+   ]
+  },
+  {
+   "t": "Agenda da virada do ano",
+   "b": "A semana concentra prazos: nova trégua na Ucrânia de 31/12 a 2/1 e mudanças de comando em organismos internacionais em 1º de janeiro.",
+   "l": [
+    "ONU: Catherine Pollard assume como interina",
+    "OSCE: Noruega na presidência em 2027",
+    "UNIFIL: fim do mandato no Líbano",
+    "Mercosul–Singapura vale para a Argentina"
+   ]
+  },
+  {
+   "k": "fim",
+   "t": "Pegadinhas que caem",
+   "l": [
+    "Legítima defesa exige aviso imediato ao Conselho",
+    "Silêncio do presidente é sanção, não veto",
+    "Naturalizado pode ser extraditado; nato, nunca",
+    "Sérvia é candidata à UE, mas não é da OTAN",
+    "Congelar ativos não é confiscar"
+   ]
+  }
+ ]
+}

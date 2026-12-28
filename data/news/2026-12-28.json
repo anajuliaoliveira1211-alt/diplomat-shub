@@ -1,0 +1,96 @@
+{
+ "kind": "news",
+ "date": "2026-12-28",
+ "cards": [
+  {
+   "id": "2026-12-28-1",
+   "materia": "Política Internacional",
+   "edital": "6; 14; 13.1; 2",
+   "titulo": "EUA atacam Cuba: Trump anuncia bombardeio a estaleiro no porto de Havana e ameaça ofensiva maior se houver resposta",
+   "resumo": "Trump anunciou nesta segunda (28/12) um 'ataque de precisão' contra Cuba. Segundo ele e o secretário de Defesa, Pete Hegseth, caças F-35 destruíram um estaleiro naval em Havana onde seriam montados drones aéreos e marítimos. Até a publicação das primeiras matérias, não havia confirmação independente dos danos nem resposta de Havana, que na véspera negara ser ameaça aos EUA. O ataque veio horas depois de a CARICOM se oferecer para mediar e após quase um ano de bloqueio de petróleo à ilha.",
+   "porque": "É o salto da ameaça ao uso efetivo da força, tema central da Carta da ONU: o art. 2º, § 4º proíbe a força, e as exceções são a legítima defesa (art. 51) e a autorização do Conselho de Segurança. Os EUA falam em ameaça de drones, e o Irã, primeiro país a reagir, acusou violação da Carta. O Brasil já havia repudiado as ameaças em nota de 23/12, com base na não intervenção e na autodeterminação; até o fechamento deste card, não localizamos nota sobre o ataque. No edital, liga EUA (6), sistema interamericano (14), ONU (13.1) e política externa brasileira (2).",
+   "fonte": "DW Brasil",
+   "url": "https://www.dw.com/pt-br/trump-anuncia-que-eua-lançaram-ataque-militar-a-cuba/live-80303215",
+   "img": "https://static.dw.com/image/80303430_6.jpg",
+   "imgCredit": "Foto: DW Brasil",
+   "curso": false,
+   "ce": {
+    "s": "Pelo artigo 51 da Carta da ONU, as medidas tomadas por um Estado no exercício da legítima defesa devem ser comunicadas imediatamente ao Conselho de Segurança.",
+    "ans": "C",
+    "exp": "Certo. O art. 51 reconhece a legítima defesa individual ou coletiva em caso de ataque armado, exige a comunicação imediata ao Conselho e vale até que ele tome as medidas necessárias à paz."
+   }
+  },
+  {
+   "id": "2026-12-28-2",
+   "materia": "Política Internacional",
+   "edital": "13.8; 6; 10.1",
+   "titulo": "Trump recua e diz que não assinará a lei que restringe chips à China, mas deixará o texto virar lei sem a sua assinatura",
+   "resumo": "Trump disse no domingo (27/12) que não assinará a Lei de Modernização dos Controles de Exportação, embora aceite que ela entre em vigor. Dias antes, ele havia indicado que assinaria. O Congresso aprovou o texto sem votos contrários: consentimento unânime no Senado e 331 a 0 na Câmara. Trump chamou a lei de 'hostil e insultuosa' à China e citou o risco de perder vendas agrícolas. Pequim diz que a medida ameaça a cadeia global de semicondutores.",
+   "porque": "Mostra a divisão em Washington: o Congresso trata os chips como segurança nacional, e o presidente quer preservar a trégua comercial com Pequim. Ao escrever 'China (Taiwan!)', Trump também tocou na questão de Taiwan, e Taipé respondeu que os dois lados são entidades separadas. O Brasil pode ser afetado: se a China cortar compras agrícolas dos EUA, tende a buscar mais soja e milho em outros fornecedores. No edital, liga comércio e cadeias de suprimento (13.8), EUA (6) e China (10.1).",
+   "fonte": "BBC",
+   "url": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo",
+   "img": "https://ichef.bbci.co.uk/ace/branded_news/1200/cpsprodpb/200f/live/e2ddc060-0241-11f2-8b00-e3013bf1b2ff.jpg",
+   "imgCredit": "Foto: BBC",
+   "curso": false,
+   "ce": {
+    "s": "No Brasil, se o presidente da República não se manifestar em quinze dias úteis sobre um projeto de lei aprovado pelo Congresso, o silêncio equivale a veto.",
+    "ans": "E",
+    "exp": "Errado. Pelo art. 66, § 3º, da Constituição, o silêncio do presidente por quinze dias úteis importa sanção (sanção tácita). Nos EUA, com o Congresso em sessão, o projeto também vira lei sem assinatura após dez dias, descontados os domingos."
+   }
+  },
+  {
+   "id": "2026-12-28-3",
+   "materia": "Política Internacional",
+   "edital": "2; 10.1; 13.13",
+   "titulo": "Rússia expulsa seis brasileiros presos, entre eles a atleta Letícia Villar, e Brasil entrega Sergey Cherkasov por extradição",
+   "resumo": "Seis brasileiros que estavam presos na Rússia chegaram a Brasília no domingo (27/12), entre eles a jogadora Letícia Villar, condenada a cinco anos e dois meses por drogas. Moscou os expulsou por ato unilateral, após negociação diplomática. O Brasil concluiu a extradição do russo Sergey Cherkasov, apontado como agente da inteligência militar russa. A nota dos ministérios das Relações Exteriores e da Justiça cita decisão definitiva do STF e um tratado bilateral de 2002.",
+   "porque": "O caso mostra institutos diferentes atuando juntos. A extradição entrega alguém para ser julgado ou punido e passa pelo STF; a expulsão é ato do Estado que retira o estrangeiro do seu território. O governo não fala em troca, mas a defesa da atleta relatara uma proposta russa nesse sentido. Também havia pressão dos EUA, que queriam a extradição de Cherkasov. No edital, liga política externa brasileira (2), Rússia (10.1) e crime transnacional (13.13), além de Direito e assistência consular.",
+   "fonte": "G1",
+   "url": "https://g1.globo.com/politica/noticia/2026/12/27/atleta-brasileira-presa-na-russia-retorna-ao-brasil-apos-acordo-com-autoridades-russas.ghtml",
+   "img": "https://s2-g1.glbimg.com/vzGkZ3ksih_BlOkGy_zfxv8sDIo=/1200x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/c/NFBUvOTIWupMYALbeAXw/11d9c2e9-e342-4869-9348-4f20d1d2061b.jpg",
+   "imgCredit": "Foto: G1",
+   "curso": false,
+   "ce": {
+    "s": "A Constituição de 1988 veda a extradição do brasileiro nato, mas admite a do naturalizado em caso de crime comum praticado antes da naturalização.",
+    "ans": "C",
+    "exp": "Certo. É a regra do art. 5º, LI. O naturalizado também pode ser extraditado por comprovado envolvimento com tráfico ilícito de entorpecentes, nesse caso mesmo depois da naturalização."
+   }
+  },
+  {
+   "id": "2026-12-28-4",
+   "materia": "Política Internacional",
+   "edital": "13.1; 13.5; 13.6",
+   "titulo": "Sérvia elege presidente Radomir Saičić, nome do movimento estudantil, e encerra 14 anos de domínio de Vučić",
+   "resumo": "O professor de química Radomir Saičić venceu a eleição presidencial de domingo (27/12) com cerca de 85% dos votos. Ele é apoiado pela Lista dos Estudantes, que em outubro já havia conquistado 140 das 250 cadeiras do Parlamento. O partido de Aleksandar Vučić boicotou a disputa, e a participação ficou perto de 33%, segundo os estudantes. A vitória completa a troca de poder iniciada por protestos contra a corrupção.",
+   "porque": "A Sérvia é candidata à União Europeia desde 2012, mas equilibra essa meta com laços com a Rússia. Bruxelas sinaliza que pode avançar o processo se houver reformas e alinhamento às sanções contra Moscou, e o novo presidente quer manter relações com os dois lados. Outro tema sensível é o Kosovo, cuja independência Belgrado não reconhece. O Brasil também não a reconhece. No edital, liga integração regional, democracia e a ordem europeia do pós-Guerra Fria.",
+   "fonte": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/27/serbias-saicic-set-to-win-presidential-election-exit-polls-suggest",
+   "img": "https://i.guim.co.uk/img/media/3c986e7bb658b2e8d6f5b6b4f9c5904a39d4f6f3/1000_34_5737_4589/master/5737.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=dcd537a0a2fdb6119a7ebefd4f158a39",
+   "imgCredit": "Foto: The Guardian",
+   "curso": false,
+   "ce": {
+    "s": "Candidata à União Europeia desde 2012, a Sérvia já integra a OTAN, à qual aderiu junto com a Croácia em 2009.",
+    "ans": "E",
+    "exp": "Errado. Em 2009 entraram na OTAN a Croácia e a Albânia. A Sérvia declara neutralidade militar e não é membro da aliança, que bombardeou o país em 1999, na crise do Kosovo."
+   }
+  },
+  {
+   "id": "2026-12-28-5",
+   "materia": "Política Internacional",
+   "edital": "13.1; 13.8; 16",
+   "titulo": "Reino Unido promete retomar o esforço para usar ativos russos congelados em favor da Ucrânia, travado por risco jurídico",
+   "resumo": "O primeiro-ministro britânico, Andy Burnham, disse no domingo (27/12) que buscará com os europeus uma forma de dar à Ucrânia acesso aos ativos soberanos russos congelados. São 223 bilhões de libras nos países do G7, a maior parte na União Europeia, imobilizados desde 2022. Tentativas anteriores pararam no risco jurídico para a Euroclear, depositária belga que guarda a maior parcela. Londres já emprestou 2,26 bilhões de libras a Kiev com base nos lucros desses ativos.",
+   "porque": "A diferença entre congelar e confiscar está no centro do debate. Congelar impede o uso, mas mantém a propriedade; confiscar bens de um Estado estrangeiro esbarra na imunidade de execução e pode abalar a confiança nas reservas guardadas na Europa. Por isso, a saída usada até agora foi recorrer só aos rendimentos. Para países com grandes reservas externas, como o Brasil, o precedente importa. No edital, liga sanções e segurança (13.1 e 16), sistema financeiro e Direito Internacional.",
+   "fonte": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/27/andy-burnham-raise-efforts-to-hand-frozen-russian-assets-to-kyiv",
+   "img": "https://i.guim.co.uk/img/media/77bba463057f15d31c548acefdba8ed93b11d5fc/951_0_4733_3789/master/4733.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=2992f7b50511d0fbb21fcf63003479b6",
+   "imgCredit": "Foto: The Guardian",
+   "curso": false,
+   "ce": {
+    "s": "Congelar os ativos de um Estado estrangeiro transfere a propriedade deles ao Estado que aplica a sanção, que pode então dispor livremente dos recursos.",
+    "ans": "E",
+    "exp": "Errado. O congelamento só impede a movimentação; a titularidade continua com o Estado sancionado. Transferir a propriedade seria confisco, medida juridicamente muito mais contestada por causa da imunidade dos bens soberanos."
+   }
+  }
+ ]
+}
