@@ -5,7 +5,7 @@
  "edital": "13",
  "week": "2026-W53",
  "notionUrl": "",
- "updatedAt": "2026-12-28",
+ "updatedAt": "2026-12-29",
  "items": [
   {
    "id": "c1",
@@ -84,97 +84,191 @@
    "q": "Por que os europeus usaram os rendimentos dos ativos russos congelados, e não os próprios ativos?",
    "a": "Porque confiscar bens soberanos esbarra na imunidade de execução e traz risco jurídico para a Euroclear, que guarda a maior parte.",
    "exp": "São 223 bilhões de libras nos países do G7. O Reino Unido já emprestou 2,26 bilhões de libras a Kiev com base nos lucros."
+  },
+  {
+   "id": "c6",
+   "t": "c",
+   "s": "A invasão da Baía dos Porcos, em abril de 1961, foi executada por tropas regulares dos Estados Unidos, que ocuparam Havana por alguns dias antes de se retirar.",
+   "ans": "E",
+   "exp": "Errado. A operação foi feita por exilados cubanos treinados e financiados pela CIA, no governo Kennedy, e fracassou em cerca de três dias, na própria praia Girón. Havana nunca foi ocupada.",
+   "ctx": "Petit Journal: ataque a Cuba, zonas de influência, Rubio x Vance e por que Cuba não é a Venezuela",
+   "trap": 3
+  },
+  {
+   "id": "f6",
+   "t": "f",
+   "q": "Por que a posição de Cuba no mapa pesa na estratégia dos EUA?",
+   "a": "Porque a ilha fica na entrada do Golfo do México, acesso marítimo ao rio Mississippi e ao interior dos EUA.",
+   "exp": "Ponto destacado no episódio extra do Petit Journal de 28/12, sobre o ataque a Havana."
+  },
+  {
+   "id": "c7",
+   "t": "c",
+   "s": "Um membro das Nações Unidas que não integra o Conselho de Segurança pode participar, sem direito a voto, da discussão de questão que o Conselho considere afetar especialmente os interesses desse membro.",
+   "ans": "C",
+   "exp": "Certo. É o que prevê o art. 31 da Carta da ONU. O art. 32 estende o convite, também sem voto, ao Estado que for parte em controvérsia submetida ao Conselho. O Brasil pediu para participar da reunião de 29/12 sobre Cuba.",
+   "ctx": "Lula escreve ao Conselho de Segurança e Brasil, Canadá e México pedem respeito à soberania de Cuba; ONU se reúne nesta terça"
+  },
+  {
+   "id": "f7",
+   "t": "f",
+   "q": "Em que documento a América Latina e o Caribe foram proclamados zona de paz?",
+   "a": "Na proclamação da II Cúpula da CELAC, em Havana, em janeiro de 2014.",
+   "exp": "Lula citou a 'zona de paz' na carta de 28/12/2026 ao Conselho de Segurança. No Atlântico Sul, a referência é outra: a ZOPACAS, criada pela ONU em 1986."
+  },
+  {
+   "id": "c8",
+   "t": "c",
+   "s": "Pela Convenção de Viena sobre Relações Diplomáticas, de 1961, o rompimento de relações libera o Estado acreditado do dever de respeitar e proteger os locais da missão do outro Estado.",
+   "ans": "E",
+   "exp": "Errado. O art. 45 determina que, mesmo em caso de rompimento ou de conflito armado, o Estado acreditado respeite e proteja os locais, bens e arquivos da missão. O Estado acreditante pode confiar a guarda deles a um terceiro Estado.",
+   "ctx": "Cuba rompe relações diplomáticas com os EUA, e o ataque divide a América Latina: Argentina e Colômbia apoiam, Brasil e México condenam",
+   "trap": 2
+  },
+  {
+   "id": "f8",
+   "t": "f",
+   "q": "Quando os EUA e Cuba romperam e quando restabeleceram relações diplomáticas?",
+   "a": "Romperam em janeiro de 1961, no fim do governo Eisenhower, e as restabeleceram em julho de 2015, com Obama.",
+   "exp": "Em 28/12/2026, foi Cuba que rompeu, horas após o ataque a Havana."
+  },
+  {
+   "id": "c9",
+   "t": "c",
+   "s": "A Resolução 2758 da Assembleia Geral da ONU, de 1971, reconheceu os representantes da República Popular da China como os únicos legítimos representantes da China nas Nações Unidas.",
+   "ans": "C",
+   "exp": "Certo. A resolução devolveu à República Popular da China o assento chinês, inclusive o permanente no Conselho de Segurança, e afastou os representantes de Chiang Kai-shek. O Brasil estabeleceu relações com Pequim em 1974, no governo Geisel.",
+   "ctx": "Trump se refere a Taiwan como parte da China; Taipé protesta e Pequim cobra respeito ao princípio de 'uma só China'"
+  },
+  {
+   "id": "f9",
+   "t": "f",
+   "q": "O que é a 'ambiguidade estratégica' dos EUA sobre Taiwan?",
+   "a": "Washington reconhece Pequim desde 1979, mas mantém laços não oficiais e venda de armas a Taiwan, sem dizer se a defenderia militarmente.",
+   "exp": "A frase de Trump, 'China (Taiwan!)', de 27/12/2026, destoou dessa linha. O Brasil reconhece Pequim desde 1974."
+  },
+  {
+   "id": "c10",
+   "t": "c",
+   "s": "O artigo 5º do Tratado do Atlântico Norte obriga todos os membros da OTAN a empregar força armada sempre que um aliado sofrer ataque armado.",
+   "ans": "E",
+   "exp": "Errado. Pelo art. 5º, o ataque a um é considerado ataque a todos, mas cada membro presta a assistência que julgar necessária, o que pode ou não incluir o uso da força armada. Já o art. 4º trata apenas de consultas entre os aliados.",
+   "ctx": "Putin admite que míssil russo entrou no espaço aéreo da Finlândia, país da OTAN, e atribui o caso a falha técnica",
+   "trap": 1
+  },
+  {
+   "id": "f10",
+   "t": "f",
+   "q": "Qual é a diferença entre os arts. 4º e 5º do Tratado do Atlântico Norte?",
+   "a": "O art. 4º prevê consultas quando um membro se sente ameaçado; o art. 5º trata da defesa coletiva em caso de ataque armado.",
+   "exp": "A Finlândia, atingida por míssil russo em 23/12/2026, é membro desde 2023; a Suécia entrou em 2024."
+  },
+  {
+   "id": "c11",
+   "t": "c",
+   "s": "O Protocolo de Quioto, de 1997, fixou a meta de manter o aumento da temperatura média global bem abaixo de 2 °C em relação aos níveis pré-industriais, com esforços para limitá-lo a 1,5 °C.",
+   "ans": "E",
+   "exp": "Errado. Essa meta está no art. 2º do Acordo de Paris, de 2015. O Protocolo de Quioto fixou metas de redução de emissões para os países desenvolvidos (Anexo I), sem limite de temperatura.",
+   "ctx": "Relatório liga mudança climática a 19 de 24 eventos extremos estudados em 2026; mês de novembro passou de 2 °C",
+   "trap": 3
+  },
+  {
+   "id": "f11",
+   "t": "f",
+   "q": "Um mês com média 2 °C acima do nível pré-industrial significa descumprir o Acordo de Paris?",
+   "a": "Não. As metas de 2 °C e 1,5 °C se referem à média de longo prazo, não a um mês ou ano isolado.",
+   "exp": "Novembro de 2026 foi o primeiro mês acima de 2 °C, segundo o Copernicus."
   }
  ],
  "resumo": [
   {
    "k": "capa",
-   "b": "EUA atacam Cuba, recuo de Trump nos chips, acordo com Moscou e virada na Sérvia"
+   "b": "EUA atacam Cuba, Havana rompe com Washington e a ONU se reúne"
   },
   {
    "t": "EUA atacam Cuba",
-   "b": "Em 28/12, Trump anunciou o bombardeio de um estaleiro em Havana, com caças F-35, para eliminar um suposto programa de drones. Ameaçou ataque maior se Cuba responder.",
+   "b": "Em 28/12, quatro F-35 bombardearam instalações militares e um estaleiro no porto de Havana. Washington alega um programa de drones; Cuba nega ter armas ofensivas e relata um ferido.",
    "l": [
-    "CARICOM oferecera mediação na véspera",
-    "Bloqueio de petróleo à ilha desde janeiro",
-    "Irã foi o primeiro país a condenar"
+    "Maior ataque dos EUA à ilha desde 1961",
+    "Congresso democrata toma posse em 3/1",
+    "Rússia e China condenaram"
    ],
-   "n": "Danos ainda sem confirmação independente em 28/12."
+   "n": "Baía dos Porcos (1961): exilados treinados pela CIA."
+  },
+  {
+   "t": "Cuba rompe, região se divide",
+   "b": "Havana cortou as relações diplomáticas, restabelecidas em 2015. O ataque rachou a América Latina e dificulta uma resposta comum.",
+   "l": [
+    "Apoiam: Argentina e Colômbia",
+    "Condenam: Brasil, México e Uruguai",
+    "Chile pede diálogo; Peru não condena"
+   ],
+   "n": "Romper relações não acaba com a proteção da embaixada."
+  },
+  {
+   "t": "O Brasil na crise",
+   "b": "Lula escreveu ao Conselho de Segurança, e Brasil, Canadá e México pediram respeito à soberania cubana e ofereceram-se para facilitar o diálogo.",
+   "l": [
+    "CF, art. 4º: não intervenção e autodeterminação",
+    "Zona de paz: CELAC, Havana, 2014",
+    "Crítica ao veto e defesa da reforma"
+   ]
   },
   {
    "t": "O que diz a Carta da ONU",
-   "b": "A regra é a proibição da ameaça e do uso da força. A legítima defesa exige ataque armado e comunicação imediata ao Conselho de Segurança, onde os EUA têm veto.",
+   "b": "A regra é a proibição da ameaça e do uso da força. A legítima defesa exige ataque armado e comunicação imediata ao Conselho, onde os EUA têm veto.",
    "l": [
     "Art. 2º, § 4º: proibição da força",
     "Art. 51: legítima defesa",
-    "Capítulo VII: ação autorizada pelo Conselho"
+    "Art. 31: não membro participa sem voto"
    ]
   },
   {
-   "t": "Brasil e a crise cubana",
-   "b": "Em nota de 23/12, antes do ataque, o Itamaraty repudiou as ameaças a Cuba e apontou a paralisia do Conselho de Segurança.",
+   "t": "EUA–China: chips e Taiwan",
+   "b": "Trump deixará virar lei, sem assinar, o texto que limita chips à China. Na crítica à lei, escreveu 'China (Taiwan!)', e Taipé protestou.",
    "l": [
-    "CF, art. 4º: não intervenção",
-    "CF, art. 4º: autodeterminação dos povos",
-    "CF, art. 4º: solução pacífica dos conflitos"
-   ]
-  },
-  {
-   "t": "Chips: lei sem assinatura",
-   "b": "Trump não assinará a lei que limita a exportação de chips à China, mas deixará que entre em vigor. O Congresso a aprovou sem votos contrários.",
-   "l": [
-    "Congresso: segurança nacional",
-    "Trump: preservar a trégua com Pequim",
-    "Brasil: sanção tácita em 15 dias úteis"
+    "EUA reconhecem Pequim desde 1979",
+    "Brasil reconhece Pequim desde 1974",
+    "Resolução 2758 da ONU: 1971"
    ],
-   "n": "Retaliação chinesa pode mexer com a soja brasileira."
+   "n": "No Brasil, silêncio por 15 dias úteis é sanção tácita."
   },
   {
-   "t": "Brasil–Rússia: presos e extradição",
-   "b": "Moscou expulsou seis brasileiros, entre eles a atleta Letícia Villar. O Brasil extraditou Sergey Cherkasov, com decisão do STF e base em tratado de 2002.",
+   "t": "Rússia e Europa",
+   "b": "Putin admitiu que um míssil russo entrou na Finlândia, membro da OTAN, e falou em falha técnica. Londres quer usar ativos russos congelados em favor de Kiev.",
+   "l": [
+    "Finlândia na OTAN desde 2023",
+    "Art. 4º: consultas; art. 5º: defesa coletiva",
+    "Congelar ativos não é confiscar"
+   ]
+  },
+  {
+   "t": "Brasil–Rússia e Sérvia",
+   "b": "Moscou expulsou seis brasileiros presos, e o Brasil extraditou Sergey Cherkasov. Na Sérvia, Radomir Saičić encerrou a era Vučić.",
    "l": [
     "Extradição passiva: julgada pelo STF",
     "Expulsão: ato unilateral do Estado",
-    "Brasileiro nato nunca é extraditado"
+    "Sérvia: candidata à UE, fora da OTAN"
    ]
   },
   {
-   "t": "Sérvia: fim da era Vučić",
-   "b": "Radomir Saičić, apoiado pelo movimento estudantil, venceu com cerca de 85% dos votos. O grupo já tinha maioria no Parlamento desde outubro.",
+   "t": "Clima em 2026",
+   "b": "A WWA ligou a mudança climática a 19 de 24 eventos extremos estudados. Novembro foi o primeiro mês mais de 2 °C acima do nível pré-industrial.",
    "l": [
-    "Candidata à UE desde 2012",
-    "Neutralidade militar: fora da OTAN",
-    "Não reconhece o Kosovo; o Brasil também não"
-   ]
-  },
-  {
-   "t": "Ativos russos congelados",
-   "b": "Londres quer retomar o plano de usar os ativos soberanos russos para ajudar a Ucrânia. O obstáculo é o risco jurídico para a Euroclear, na Bélgica.",
-   "l": [
-    "Congelar não transfere a propriedade",
-    "Confisco esbarra na imunidade do Estado",
-    "Saída atual: usar só os rendimentos"
-   ]
-  },
-  {
-   "t": "Agenda da virada do ano",
-   "b": "A semana concentra prazos: nova trégua na Ucrânia de 31/12 a 2/1 e mudanças de comando em organismos internacionais em 1º de janeiro.",
-   "l": [
-    "ONU: Catherine Pollard assume como interina",
-    "OSCE: Noruega na presidência em 2027",
-    "UNIFIL: fim do mandato no Líbano",
-    "Mercosul–Singapura vale para a Argentina"
+    "Meta de Paris: média de longo prazo",
+    "El Niño não explica tudo",
+    "Juiz de Fora: papel do clima inconclusivo"
    ]
   },
   {
    "k": "fim",
    "t": "Pegadinhas que caem",
    "l": [
-    "Legítima defesa exige aviso imediato ao Conselho",
+    "Art. 5º da OTAN não obriga a usar força armada",
+    "Meta de 1,5 °C é de Paris, não de Quioto",
+    "Missão diplomática é protegida mesmo após ruptura",
     "Silêncio do presidente é sanção, não veto",
-    "Naturalizado pode ser extraditado; nato, nunca",
-    "Sérvia é candidata à UE, mas não é da OTAN",
-    "Congelar ativos não é confiscar"
+    "Brasileiro nato nunca é extraditado"
    ]
   }
  ]
