@@ -1,0 +1,96 @@
+{
+ "kind": "news",
+ "date": "2026-12-30",
+ "cards": [
+  {
+   "id": "2026-12-30-1",
+   "materia": "Política Internacional",
+   "edital": "13.1; 13.14; 2; 14",
+   "titulo": "Conselho de Segurança termina reunião sobre Cuba sem resolução; Brasil chama de 'ficção' a justificativa dos EUA",
+   "resumo": "A reunião de emergência de 29/12, pedida por Cuba com apoio de Rússia e China, durou cerca de três horas e acabou sem resolução. Rússia e China condenaram o ataque a Havana, a França o questionou e o Reino Unido disse que não pode apoiá-lo; a Colômbia, membro eleito, defendeu Washington. O embaixador americano, Mike Waltz, alegou proteger o país de drones cubanos. Convidado e sem voto, o Brasil, na voz do embaixador Sérgio Danese, chamou a justificativa de 'no mínimo, uma ficção' e disse que sentir-se ameaçado não autoriza agressão.",
+   "porque": "O caso mostra o limite do sistema de segurança coletiva quando o acusado é membro permanente: os EUA podem vetar qualquer resolução contra si, e o debate vira disputa política sem decisão. O discurso brasileiro junta não intervenção, América Latina como zona de paz (CELAC, 2014) e crítica ao abuso do veto, base da defesa da reforma do Conselho. O que muda: cresce o isolamento diplomático dos EUA, até entre aliados europeus, mas sem freio jurídico à ação. Guterres, que deixa o cargo em 31/12, pediu que 'a força da lei' prevaleça sobre a lei da força. No edital: ONU (13.1), reforma (13.14), PEB (2) e sistema interamericano (14).",
+   "fonte": "Agência Brasil; The Guardian",
+   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/justificativa-dos-eua-para-atacar-cuba-e-ficcao-diz-brasil-na-onu",
+   "img": "https://imagens.ebc.com.br/nLlLxspbFDSehKER5H1pQjuC4sc=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/29/image1170x530cropped_2.jpg?itok=pm-Ux7Eg",
+   "imgCredit": "Foto: Agência Brasil",
+   "curso": false,
+   "ce": {
+    "s": "No Conselho de Segurança da ONU, o voto contrário de um membro permanente impede a aprovação de qualquer decisão, inclusive das relativas a questões de procedimento.",
+    "ans": "E",
+    "exp": "Errado. Pelo art. 27 da Carta, as questões de procedimento são decididas pelo voto de nove membros quaisquer, sem veto. O veto vale para as demais questões, que exigem nove votos, incluídos os dos permanentes; na prática, a abstenção não conta como veto."
+   }
+  },
+  {
+   "id": "2026-12-30-2",
+   "materia": "Política Internacional",
+   "edital": "13.8; 2; 5",
+   "titulo": "Brasil aciona a Lei da Reciprocidade contra a União Europeia por causa do bloqueio à carne de aves e ao mel",
+   "resumo": "O Itamaraty e o Ministério da Agricultura pediram o início do processo para adotar contramedidas provisórias contra a UE, anunciado em 29/12. As vendas brasileiras de produtos de origem animal ao bloco estão suspensas desde 3 de setembro, por novas regras sobre antimicrobianos na criação. O governo alega tratamento discriminatório, já que uma auditoria da própria Comissão Europeia foi favorável aos controles brasileiros. Em 9/12, os países da UE não chegaram a acordo para liberar a carne de aves e o mel, e a reavaliação está prevista para janeiro.",
+   "porque": "Na semana passada, o pedido era de senadores; agora é do próprio Executivo. A contramedida ainda não foi aplicada: abriu-se o procedimento, que também serve de pressão antes da reavaliação de janeiro. O Brasil quer preservar o equilíbrio das concessões do Acordo Mercosul–UE, em vigor provisório desde maio, pois a barreira sanitária pode anular o ganho da tarifa menor. O risco é uma escalada comercial. No edital, liga comércio e OMC (13.8), PEB (2) e integração (5), e ajuda a separar medida sanitária legítima de protecionismo disfarçado.",
+   "fonte": "Agência Brasil; G1",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-aciona-lei-da-reciprocidade-contra-uniao-europeia",
+   "img": "https://imagens.ebc.com.br/uI1bK2NMQFwUKbfTJLsSjiQkw1w=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2019-03-06t091520z_360526764_rc1ad7fa4d00_rtrmadp_3_britain-eu-commission.jpg?itok=aV_bYQNe",
+   "imgCredit": "Foto: Agência Brasil",
+   "curso": false,
+   "ce": {
+    "s": "A Lei da Reciprocidade Econômica (Lei nº 15.122/2025) autoriza contramedidas brasileiras apenas em resposta a medidas de países, o que exclui as adotadas por blocos econômicos.",
+    "ans": "E",
+    "exp": "Errado. A lei alcança ações, políticas ou práticas unilaterais de país ou de bloco econômico que prejudiquem a competitividade internacional brasileira. Por isso pode ser usada contra a União Europeia."
+   }
+  },
+  {
+   "id": "2026-12-30-3",
+   "materia": "Política Internacional",
+   "edital": "13.4; 13.8; 5; Geografia",
+   "titulo": "Lei antidesmatamento da União Europeia começa a valer e atinge soja, café e carne do Brasil",
+   "resumo": "Depois de dois anos de adiamento, a UE passou a barrar, em 30/12, produtos vindos de áreas desmatadas após 31/12/2020. A regra (EUDR) cobre soja, café, bovinos, cacau, madeira, óleo de palma, borracha e derivados, e vale já para grandes e médias empresas; as micro e pequenas entram em 30 de junho. Cabe ao importador europeu provar a origem, com dados fornecidos pelo exportador. Segundo o Ministério da Agricultura, esses itens somam cerca de US$ 18 bilhões por ano, ou 72% do que o Brasil vende ao bloco.",
+   "porque": "A UE usa o tamanho do seu mercado para exportar normas ambientais. O governo brasileiro chama a lei de 'unilateral e extraterritorial', porque ela não aceita nem o desmatamento autorizado pelo Código Florestal, que permite abrir parte do imóvel e manter de 20% a 80% de Reserva Legal. O Brasil foi classificado como de 'risco padrão', com fiscalização de ao menos 3% dos importadores. O que muda: rastreamento por lote, cargas separadas e custo maior. No edital, une meio ambiente (13.4), comércio (13.8), relação com a UE (5) e Geografia agrária.",
+   "fonte": "G1",
+   "url": "https://g1.globo.com/economia/agronegocios/noticia/2026/12/30/lei-antidesmatamento-da-ue-comeca-a-valer-nesta-quarta-veja-o-que-muda-para-o-agro-brasileiro.ghtml",
+   "img": "https://s2-g1.glbimg.com/MrCed3xGGlygDHTo_XOO7FNAHF0=/1920x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/9/m/hjRqvUSDi3CSQ74AYbpg/canva-82-.png",
+   "imgCredit": "Foto: G1",
+   "curso": false,
+   "ce": {
+    "s": "Para entrar no mercado europeu sob a lei antidesmatamento da UE, o produto deve vir de área não desmatada após 31 de dezembro de 2020 e também respeitar a legislação do país de produção.",
+    "ans": "C",
+    "exp": "Certo. As duas exigências do Regulamento (UE) 2023/1115 são cumulativas. Por isso, o desmatamento autorizado pela lei brasileira, se posterior à data de corte, também impede a venda."
+   }
+  },
+  {
+   "id": "2026-12-30-4",
+   "materia": "Política Internacional",
+   "edital": "13.1; 13.6; 16",
+   "titulo": "Guerra no Sudão chega à fronteira com a Etiópia, declarada 'Estado agressor' por Cartum; ONU teme conflito regional",
+   "resumo": "O Exército do Sudão diz enfrentar, desde 25/12, combatentes das Forças de Apoio Rápido (RSF) que teriam entrado pela Etiópia na região de Gallabat, no estado de Gedaref. No dia 27, Cartum declarou o vizinho 'Estado agressor' e chamou de volta seu embaixador; Adis Abeba nega apoiar as RSF. Quase 5 mil pessoas fugiram de Gallabat em um só dia, segundo a OIM. Guterres pediu o fim dos ataques transfronteiriços e do apoio externo aos dois lados, e ofereceu cooperar com a União Africana.",
+   "porque": "A guerra opõe desde abril de 2023 o Exército, de Abdel Fattah al-Burhan, às RSF, de Mohamed Hamdan Dagalo (Hemedti), e nasceu da disputa entre os dois chefes militares após a queda de Omar al-Bashir. O que muda é o risco de virar confronto entre Estados no Chifre da África, perto do Mar Vermelho, rota do comércio mundial. Sudão e Etiópia já divergem sobre a área de Al-Fashaga e sobre a barragem do Renascimento, no Nilo Azul. O Brasil é parceiro da Etiópia no BRICS e defende solução negociada. No edital: ONU (13.1), África e segurança (16).",
+   "fonte": "ONU News; BBC",
+   "url": "https://news.un.org/feed/view/pt/story/2026/12/1855255",
+   "img": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/09/28-09-2026_UNDP_Sudan_Farming.jpg/image770x420cropped.jpg",
+   "imgCredit": "Foto: ONU News",
+   "curso": false,
+   "ce": {
+    "s": "A Etiópia, que abriga em Adis Abeba a sede da União Africana, passou a integrar o BRICS em 2024.",
+    "ans": "C",
+    "exp": "Certo. Etiópia, Egito, Irã e Emirados Árabes Unidos ingressaram em janeiro de 2024; a Indonésia entrou em 2025. O Sudão não é membro do grupo."
+   }
+  },
+  {
+   "id": "2026-12-30-5",
+   "materia": "Política Internacional",
+   "edital": "10.1; 16; 13.1",
+   "titulo": "China se aproxima de concluir pista militar em recife disputado com o Vietnã no Mar do Sul da China",
+   "resumo": "Imagens de satélite mostram o avanço de uma base chinesa no recife Antelope, nas ilhas Paracel, a menos de 200 milhas da costa do Vietnã. A pista, de cerca de 3 km, deve ficar pronta em 2027 e poderia receber caças, bombardeiros e aviões de vigilância. Para Gregory Poling, do centro de estudos AMTI, o objetivo é o controle da área e a pressão sobre o Vietnã, que também amplia suas ilhas artificiais. Pequim reivindica cerca de 90% desse mar pela 'linha de nove traços' e afirma que suas atividades têm fins sobretudo civis.",
+   "porque": "A construção muda fatos no terreno sem guerra aberta: consolida presença, vigilância e controle de pesca, petróleo e gás. Em 2016, uma arbitragem movida pelas Filipinas com base na Convenção do Direito do Mar concluiu que os 'direitos históricos' da linha não têm base jurídica, mas a China não aceitou a decisão. O tema envolve os EUA, que têm tratado de defesa com Manila, e uma rota essencial do comércio mundial, por onde passa parte do que o Brasil vende à Ásia. No edital: China (10.1), segurança (16) e Direito Internacional (mar e solução de controvérsias).",
+   "fonte": "The Guardian",
+   "url": "https://www.theguardian.com/world/2026/dec/30/china-nearing-completion-military-runway-disputed-south-china-sea",
+   "img": "https://i.guim.co.uk/img/media/ddc7daec542c8a1b58eeb63d60cbddb8745b0272/0_2093_9715_7768/master/9715.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=50cc0d55efd72060153114437fa9ceba",
+   "imgCredit": "Foto: The Guardian",
+   "curso": false,
+   "ce": {
+    "s": "Em 2016, a Corte Internacional de Justiça julgou a ação das Filipinas contra a China e declarou sem base jurídica os direitos históricos reivindicados por Pequim dentro da 'linha de nove traços'.",
+    "ans": "E",
+    "exp": "Errado. A decisão foi de um tribunal arbitral formado segundo o Anexo VII da Convenção das Nações Unidas sobre o Direito do Mar, com secretaria da Corte Permanente de Arbitragem, e não da CIJ. A China não participou do processo e rejeita o resultado."
+   }
+  }
+ ]
+}

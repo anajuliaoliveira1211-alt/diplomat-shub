@@ -5,7 +5,7 @@
  "edital": "13",
  "week": "2026-W53",
  "notionUrl": "",
- "updatedAt": "2026-12-29",
+ "updatedAt": "2026-12-30",
  "items": [
   {
    "id": "c1",
@@ -178,97 +178,177 @@
    "q": "Um mês com média 2 °C acima do nível pré-industrial significa descumprir o Acordo de Paris?",
    "a": "Não. As metas de 2 °C e 1,5 °C se referem à média de longo prazo, não a um mês ou ano isolado.",
    "exp": "Novembro de 2026 foi o primeiro mês acima de 2 °C, segundo o Copernicus."
+  },
+  {
+   "id": "c12",
+   "t": "c",
+   "s": "No Conselho de Segurança da ONU, o voto contrário de um membro permanente impede a aprovação de qualquer decisão, inclusive das relativas a questões de procedimento.",
+   "ans": "E",
+   "exp": "Errado. Pelo art. 27 da Carta, as questões de procedimento são decididas pelo voto de nove membros quaisquer, sem veto. O veto vale para as demais questões, que exigem nove votos, incluídos os dos permanentes; na prática, a abstenção não conta como veto.",
+   "ctx": "Conselho de Segurança termina reunião sobre Cuba sem resolução; Brasil chama de 'ficção' a justificativa dos EUA",
+   "trap": 1
+  },
+  {
+   "id": "f12",
+   "t": "f",
+   "q": "O que a Assembleia Geral da ONU pode fazer quando o veto paralisa o Conselho de Segurança?",
+   "a": "Com base na resolução 377 (V), 'Unidos pela Paz', de 1950, pode discutir o caso e recomendar medidas coletivas, inclusive em sessão especial de emergência.",
+   "exp": "As recomendações da Assembleia não são obrigatórias, ao contrário das decisões do Conselho. Em 29/12/2026, a reunião sobre Cuba acabou sem resolução."
+  },
+  {
+   "id": "c13",
+   "t": "c",
+   "s": "A Lei da Reciprocidade Econômica (Lei nº 15.122/2025) autoriza contramedidas brasileiras apenas em resposta a medidas de países, o que exclui as adotadas por blocos econômicos.",
+   "ans": "E",
+   "exp": "Errado. A lei alcança ações, políticas ou práticas unilaterais de país ou de bloco econômico que prejudiquem a competitividade internacional brasileira. Por isso pode ser usada contra a União Europeia.",
+   "ctx": "Brasil aciona a Lei da Reciprocidade contra a União Europeia por causa do bloqueio à carne de aves e ao mel",
+   "trap": 1
+  },
+  {
+   "id": "f13",
+   "t": "f",
+   "q": "Que tipos de contramedida a Lei da Reciprocidade Econômica (Lei nº 15.122/2025) permite?",
+   "a": "Restrições à importação de bens e serviços, como tributos e tarifas maiores, e suspensão de concessões comerciais, de investimento e de obrigações sobre propriedade intelectual.",
+   "exp": "A lei nasceu no contexto dos tarifaços dos EUA. Em 29/12/2026, o governo anunciou o pedido para usá-la contra a UE."
+  },
+  {
+   "id": "c14",
+   "t": "c",
+   "s": "Para entrar no mercado europeu sob a lei antidesmatamento da UE, o produto deve vir de área não desmatada após 31 de dezembro de 2020 e também respeitar a legislação do país de produção.",
+   "ans": "C",
+   "exp": "Certo. As duas exigências do Regulamento (UE) 2023/1115 são cumulativas. Por isso, o desmatamento autorizado pela lei brasileira, se posterior à data de corte, também impede a venda.",
+   "ctx": "Lei antidesmatamento da União Europeia começa a valer e atinge soja, café e carne do Brasil"
+  },
+  {
+   "id": "f14",
+   "t": "f",
+   "q": "Por que o Brasil chama a lei antidesmatamento da UE de unilateral e extraterritorial?",
+   "a": "Porque ela impõe um critério europeu à produção em outros países e não aceita o desmatamento legal, permitido pelo Código Florestal.",
+   "exp": "Data de corte: 31/12/2020. A lei passou a valer em 30/12/2026 para grandes e médias empresas e chega às micro e pequenas em 30/6/2027."
+  },
+  {
+   "id": "c15",
+   "t": "c",
+   "s": "A Etiópia, que abriga em Adis Abeba a sede da União Africana, passou a integrar o BRICS em 2024.",
+   "ans": "C",
+   "exp": "Certo. Etiópia, Egito, Irã e Emirados Árabes Unidos ingressaram em janeiro de 2024; a Indonésia entrou em 2025. O Sudão não é membro do grupo.",
+   "ctx": "Guerra no Sudão chega à fronteira com a Etiópia, declarada 'Estado agressor' por Cartum; ONU teme conflito regional"
+  },
+  {
+   "id": "f15",
+   "t": "f",
+   "q": "Quem são os dois lados da guerra civil do Sudão, iniciada em abril de 2023?",
+   "a": "O Exército, chefiado por Abdel Fattah al-Burhan, e as Forças de Apoio Rápido (RSF), de Mohamed Hamdan Dagalo, o Hemedti.",
+   "exp": "As RSF têm origem nas milícias Janjaweed, ligadas às atrocidades em Darfur nos anos 2000. Em 12/2026, Cartum acusou a Etiópia de apoiá-las, o que ela nega."
+  },
+  {
+   "id": "c16",
+   "t": "c",
+   "s": "Em 2016, a Corte Internacional de Justiça julgou a ação das Filipinas contra a China e declarou sem base jurídica os direitos históricos reivindicados por Pequim dentro da 'linha de nove traços'.",
+   "ans": "E",
+   "exp": "Errado. A decisão foi de um tribunal arbitral formado segundo o Anexo VII da Convenção das Nações Unidas sobre o Direito do Mar, com secretaria da Corte Permanente de Arbitragem, e não da CIJ. A China não participou do processo e rejeita o resultado.",
+   "ctx": "China se aproxima de concluir pista militar em recife disputado com o Vietnã no Mar do Sul da China",
+   "trap": 3
+  },
+  {
+   "id": "f16",
+   "t": "f",
+   "q": "Uma ilha artificial construída sobre um recife gera mar territorial próprio?",
+   "a": "Não. Pela Convenção de Montego Bay (art. 60), ilhas artificiais não têm estatuto de ilha nem mar territorial próprio, apenas zonas de segurança.",
+   "exp": "Vale para o debate sobre as bases chinesas no Mar do Sul da China, como a do recife Antelope, nas Paracel."
   }
  ],
  "resumo": [
   {
    "k": "capa",
-   "b": "EUA atacam Cuba, Havana rompe com Washington e a ONU se reúne"
+   "b": "Crise em Cuba chega à ONU, e o Brasil reage às barreiras da União Europeia"
   },
   {
    "t": "EUA atacam Cuba",
-   "b": "Em 28/12, quatro F-35 bombardearam instalações militares e um estaleiro no porto de Havana. Washington alega um programa de drones; Cuba nega ter armas ofensivas e relata um ferido.",
+   "b": "Em 28/12, quatro F-35 bombardearam um estaleiro e instalações militares em Havana. Cuba rompeu relações com Washington, e a América Latina se dividiu.",
    "l": [
-    "Maior ataque dos EUA à ilha desde 1961",
-    "Congresso democrata toma posse em 3/1",
-    "Rússia e China condenaram"
+    "Apoiam: Argentina e Colômbia",
+    "Condenam: Brasil, México e Uruguai",
+    "Relações haviam sido restabelecidas em 2015"
    ],
    "n": "Baía dos Porcos (1961): exilados treinados pela CIA."
   },
   {
-   "t": "Cuba rompe, região se divide",
-   "b": "Havana cortou as relações diplomáticas, restabelecidas em 2015. O ataque rachou a América Latina e dificulta uma resposta comum.",
+   "t": "A ONU sem resolução",
+   "b": "O Conselho de Segurança se reuniu em 29/12 e não aprovou nada. Rússia e China condenaram o ataque; o Reino Unido disse que não pode apoiá-lo.",
    "l": [
-    "Apoiam: Argentina e Colômbia",
-    "Condenam: Brasil, México e Uruguai",
-    "Chile pede diálogo; Peru não condena"
+    "Art. 2º, § 4º: proibição da força",
+    "Art. 51: legítima defesa exige ataque armado",
+    "Art. 27: não há veto em questão de procedimento"
    ],
-   "n": "Romper relações não acaba com a proteção da embaixada."
+   "n": "Saída possível: Assembleia Geral, 'Unidos pela Paz' (1950)."
   },
   {
    "t": "O Brasil na crise",
-   "b": "Lula escreveu ao Conselho de Segurança, e Brasil, Canadá e México pediram respeito à soberania cubana e ofereceram-se para facilitar o diálogo.",
+   "b": "Lula escreveu ao Conselho, e Brasil, Canadá e México pediram respeito à soberania cubana. Na ONU, o Brasil chamou a justificativa americana de 'ficção'.",
    "l": [
-    "CF, art. 4º: não intervenção e autodeterminação",
+    "CF, art. 4º: não intervenção",
     "Zona de paz: CELAC, Havana, 2014",
-    "Crítica ao veto e defesa da reforma"
-   ]
-  },
-  {
-   "t": "O que diz a Carta da ONU",
-   "b": "A regra é a proibição da ameaça e do uso da força. A legítima defesa exige ataque armado e comunicação imediata ao Conselho, onde os EUA têm veto.",
-   "l": [
-    "Art. 2º, § 4º: proibição da força",
-    "Art. 51: legítima defesa",
     "Art. 31: não membro participa sem voto"
    ]
   },
   {
-   "t": "EUA–China: chips e Taiwan",
-   "b": "Trump deixará virar lei, sem assinar, o texto que limita chips à China. Na crítica à lei, escreveu 'China (Taiwan!)', e Taipé protestou.",
+   "t": "Brasil x UE: Reciprocidade",
+   "b": "O governo pediu contramedidas provisórias contra a UE, que mantém suspensa a compra de carne de aves e mel do Brasil desde setembro.",
    "l": [
-    "EUA reconhecem Pequim desde 1979",
-    "Brasil reconhece Pequim desde 1974",
-    "Resolução 2758 da ONU: 1971"
+    "Lei nº 15.122/2025",
+    "Vale contra países e blocos",
+    "UE reavalia o caso em janeiro"
    ],
-   "n": "No Brasil, silêncio por 15 dias úteis é sanção tácita."
+   "n": "O pedido abre o processo; ainda não é retaliação."
+  },
+  {
+   "t": "Lei antidesmatamento e clima",
+   "b": "Desde 30/12, a UE barra soja, café, carne e outros itens de áreas desmatadas após 2020, mesmo com desmatamento legal. Novembro passou de 2 °C de aquecimento.",
+   "l": [
+    "EUDR: Regulamento (UE) 2023/1115",
+    "Brasil: 'risco padrão', 3% de fiscalização",
+    "Meta de Paris: média de longo prazo"
+   ]
+  },
+  {
+   "t": "China: chips, Taiwan e mar",
+   "b": "Trump deixará virar lei o limite à venda de chips e citou Taiwan como parte da China. Pequim avança em pista militar nas ilhas Paracel, disputadas com o Vietnã.",
+   "l": [
+    "Resolução 2758 da ONU: 1971",
+    "Brasil reconhece Pequim desde 1974",
+    "Arbitragem de 2016: Filipinas x China"
+   ],
+   "n": "Quem decidiu em 2016 foi tribunal arbitral, não a CIJ."
   },
   {
    "t": "Rússia e Europa",
-   "b": "Putin admitiu que um míssil russo entrou na Finlândia, membro da OTAN, e falou em falha técnica. Londres quer usar ativos russos congelados em favor de Kiev.",
+   "b": "Putin admitiu que um míssil russo entrou na Finlândia, da OTAN. Londres quer usar ativos russos em favor de Kiev. A Sérvia elegeu Radomir Saičić.",
    "l": [
-    "Finlândia na OTAN desde 2023",
     "Art. 4º: consultas; art. 5º: defesa coletiva",
-    "Congelar ativos não é confiscar"
-   ]
-  },
-  {
-   "t": "Brasil–Rússia e Sérvia",
-   "b": "Moscou expulsou seis brasileiros presos, e o Brasil extraditou Sergey Cherkasov. Na Sérvia, Radomir Saičić encerrou a era Vučić.",
-   "l": [
-    "Extradição passiva: julgada pelo STF",
-    "Expulsão: ato unilateral do Estado",
+    "Congelar ativos não é confiscar",
     "Sérvia: candidata à UE, fora da OTAN"
-   ]
+   ],
+   "n": "Brasil extraditou Cherkasov; Moscou expulsou 6 brasileiros."
   },
   {
-   "t": "Clima em 2026",
-   "b": "A WWA ligou a mudança climática a 19 de 24 eventos extremos estudados. Novembro foi o primeiro mês mais de 2 °C acima do nível pré-industrial.",
+   "t": "Sudão e Etiópia",
+   "b": "Cartum declarou a Etiópia 'Estado agressor' e a acusa de deixar as RSF atacarem a partir do seu território. Adis Abeba nega, e a ONU teme uma guerra regional.",
    "l": [
-    "Meta de Paris: média de longo prazo",
-    "El Niño não explica tudo",
-    "Juiz de Fora: papel do clima inconclusivo"
+    "Exército (Burhan) x RSF (Hemedti)",
+    "Guerra civil desde abril de 2023",
+    "Etiópia: BRICS desde 2024; sede da UA"
    ]
   },
   {
    "k": "fim",
    "t": "Pegadinhas que caem",
    "l": [
+    "Não há veto em questão de procedimento no Conselho",
+    "Mar do Sul da China, 2016: arbitragem, não CIJ",
+    "EUDR barra até o desmatamento legal",
     "Art. 5º da OTAN não obriga a usar força armada",
-    "Meta de 1,5 °C é de Paris, não de Quioto",
-    "Missão diplomática é protegida mesmo após ruptura",
-    "Silêncio do presidente é sanção, não veto",
-    "Brasileiro nato nunca é extraditado"
+    "Missão diplomática é protegida mesmo após ruptura"
    ]
   }
  ]
