@@ -5,7 +5,7 @@
  "edital": "13",
  "week": "2026-W53",
  "notionUrl": "",
- "updatedAt": "2026-12-30",
+ "updatedAt": "2026-12-31",
  "items": [
   {
    "id": "c1",
@@ -256,32 +256,112 @@
    "q": "Uma ilha artificial construída sobre um recife gera mar territorial próprio?",
    "a": "Não. Pela Convenção de Montego Bay (art. 60), ilhas artificiais não têm estatuto de ilha nem mar territorial próprio, apenas zonas de segurança.",
    "exp": "Vale para o debate sobre as bases chinesas no Mar do Sul da China, como a do recife Antelope, nas Paracel."
+  },
+  {
+   "id": "c17",
+   "t": "c",
+   "s": "Pelo Tratado Interamericano de Assistência Recíproca (TIAR), de 1947, nenhum Estado parte é obrigado a empregar a força armada sem o seu consentimento, ainda que as demais medidas aprovadas pelo Órgão de Consulta sejam obrigatórias.",
+   "ans": "C",
+   "exp": "Certo. É a regra do art. 20 do TIAR: as decisões tomadas por dois terços obrigam os Estados partes que ratificaram o tratado, com a única exceção do uso da força armada. O Escudo das Américas é uma coalizão política à parte, fora do TIAR e da OEA.",
+   "ctx": "Treze países do 'Escudo das Américas' assinam declaração com Trump sobre Cuba; Brasil está fora do grupo"
+  },
+  {
+   "id": "f17",
+   "t": "f",
+   "q": "O Escudo das Américas faz parte da OEA?",
+   "a": "Não. É uma coalizão política liderada pelos EUA, criada em março de 2026, fora da OEA e do TIAR. O Brasil não participa.",
+   "exp": "A pauta declarada é combater cartéis e afastar 'influências estrangeiras'. Em 12/2026, 13 países latino-americanos e caribenhos assinaram com os EUA a declaração sobre Cuba."
+  },
+  {
+   "id": "c18",
+   "t": "c",
+   "s": "Nos Estados Unidos, a Seção 301 da Lei de Comércio de 1974 autoriza tarifas contra importações que ameacem a segurança nacional, enquanto a Seção 232 da Lei de Expansão Comercial de 1962 trata de práticas comerciais estrangeiras consideradas desleais.",
+   "ans": "E",
+   "exp": "Errado. Os conceitos estão invertidos. A Seção 232 trata de segurança nacional, com investigação do Departamento de Comércio; a Seção 301 trata de práticas comerciais injustas, com investigação do USTR. O caso dos aviões brasileiros está na Seção 301.",
+   "ctx": "Brasil contesta tarifa de 10% proposta pelos EUA sobre aviões e diz que o custo cairia sobre os próprios americanos",
+   "trap": 2
+  },
+  {
+   "id": "f18",
+   "t": "f",
+   "q": "Quando a Embraer foi criada e quando foi privatizada?",
+   "a": "Criada em 1969, no regime militar, como empresa estatal; privatizada em 1994, no governo Itamar Franco.",
+   "exp": "Com sede em São José dos Campos (SP), nasceu ligada ao CTA e ao ITA. É o alvo principal da tarifa de 10% que o USTR propôs sobre aviões brasileiros."
+  },
+  {
+   "id": "c19",
+   "t": "c",
+   "s": "A exceção de segurança do artigo XXI do GATT, segundo a jurisprudência da OMC, é inteiramente autojulgável: basta que o Estado a invoque para que um painel fique impedido de examinar a medida.",
+   "ans": "E",
+   "exp": "Errado. No caso Rússia – Trânsito (DS512, 2019), o painel afirmou que pode verificar se existem as circunstâncias exigidas pelo artigo, como guerra ou outra grave tensão internacional. O Estado tem margem para definir seus interesses essenciais, mas deve agir de boa-fé.",
+   "ctx": "Trump sanciona lei que proíbe carros chineses nos EUA até pelo menos 2042; Pequim fala em protecionismo",
+   "trap": 5
+  },
+  {
+   "id": "f19",
+   "t": "f",
+   "q": "Que artigo do GATT proíbe, em regra, vetar ou limitar por cotas a importação de um produto?",
+   "a": "O artigo XI, que trata da eliminação geral das restrições quantitativas.",
+   "exp": "A regra prefere tarifas a proibições. As exceções incluem o artigo XX (exceções gerais) e o artigo XXI (segurança), caminho usual para defender vetos como o dos carros chineses."
+  },
+  {
+   "id": "c20",
+   "t": "c",
+   "s": "A Palestina foi admitida como Estado-membro da UNESCO em 2011, embora não seja membro da Organização das Nações Unidas, na qual obteve em 2012 a condição de Estado observador não membro.",
+   "ans": "C",
+   "exp": "Certo. A UNESCO admitiu a Palestina por 107 votos a 14, com 52 abstenções. Agências especializadas têm composição própria, distinta da composição da ONU. Na Assembleia Geral, o status de Estado observador não membro veio com a Resolução 67/19, de 2012.",
+   "ctx": "EUA deixam a UNESCO pela terceira vez e saem devendo US$ 757 milhões, segundo a organização"
+  },
+  {
+   "id": "f20",
+   "t": "f",
+   "q": "Quais foram as três saídas dos EUA da UNESCO?",
+   "a": "No governo Reagan, em 1984; no primeiro mandato de Trump, com efeito em 31/12/2018; e no segundo, com efeito em 31/12/2026.",
+   "exp": "Os retornos ocorreram em 2003 (George W. Bush) e em 2023 (Biden). A dívida vem do corte de verbas após a admissão da Palestina, em 2011."
+  },
+  {
+   "id": "c21",
+   "t": "c",
+   "s": "A Carta das Nações Unidas fixa em cinco anos o mandato do secretário-geral, nomeado pela Assembleia Geral mediante recomendação do Conselho de Segurança, e permite uma única recondução.",
+   "ans": "E",
+   "exp": "Errado. O art. 97 trata apenas da nomeação pela Assembleia Geral, mediante recomendação do Conselho. A Carta não fixa duração nem limite de reconduções: o mandato de cinco anos vem da prática iniciada com a Resolução 11 (I), de 1946.",
+   "ctx": "Guterres deixa a ONU após dez anos, critica a impunidade das potências e diz que o Brasil tem 'autoridade moral'",
+   "trap": 4
+  },
+  {
+   "id": "f21",
+   "t": "f",
+   "q": "O que o art. 99 da Carta da ONU permite ao secretário-geral?",
+   "a": "Levar ao Conselho de Segurança qualquer assunto que, em sua opinião, possa ameaçar a paz e a segurança internacionais.",
+   "exp": "É o principal instrumento político do cargo. Guterres o invocou em dezembro de 2023, por causa da guerra em Gaza."
   }
  ],
  "resumo": [
   {
    "k": "capa",
-   "b": "Crise em Cuba chega à ONU, e o Brasil reage às barreiras da União Europeia"
+   "b": "Cuba divide as Américas, Brasil reage a EUA e UE, e a ONU troca de comando"
   },
   {
    "t": "EUA atacam Cuba",
-   "b": "Em 28/12, quatro F-35 bombardearam um estaleiro e instalações militares em Havana. Cuba rompeu relações com Washington, e a América Latina se dividiu.",
+   "b": "Em 28/12, os EUA bombardearam alvos em Havana, e Cuba rompeu relações. No dia 30, treze países do Escudo das Américas divulgaram declaração com Trump.",
    "l": [
-    "Apoiam: Argentina e Colômbia",
-    "Condenam: Brasil, México e Uruguai",
-    "Relações haviam sido restabelecidas em 2015"
+    "Escudo das Américas: criado em março de 2026",
+    "Argentina e Colômbia apoiam; Brasil está fora",
+    "Brasil, México e Uruguai condenam",
+    "TIAR, art. 20: ninguém é forçado a usar tropas"
    ],
    "n": "Baía dos Porcos (1961): exilados treinados pela CIA."
   },
   {
-   "t": "A ONU sem resolução",
-   "b": "O Conselho de Segurança se reuniu em 29/12 e não aprovou nada. Rússia e China condenaram o ataque; o Reino Unido disse que não pode apoiá-lo.",
+   "t": "A ONU na crise e sem titular",
+   "b": "O Conselho se reuniu em 29/12 e nada aprovou sobre Cuba. Guterres sai após dez anos, e Catherine Pollard assume como interina em 1º/1.",
    "l": [
-    "Art. 2º, § 4º: proibição da força",
+    "Art. 27: não há veto em questão de procedimento",
     "Art. 51: legítima defesa exige ataque armado",
-    "Art. 27: não há veto em questão de procedimento"
+    "Art. 97: Assembleia nomeia, Conselho recomenda",
+    "Art. 99: secretário-geral alerta o Conselho"
    ],
-   "n": "Saída possível: Assembleia Geral, 'Unidos pela Paz' (1950)."
+   "n": "A Carta não fixa a duração do mandato do secretário-geral."
   },
   {
    "t": "O Brasil na crise",
@@ -293,14 +373,15 @@
    ]
   },
   {
-   "t": "Brasil x UE: Reciprocidade",
-   "b": "O governo pediu contramedidas provisórias contra a UE, que mantém suspensa a compra de carne de aves e mel do Brasil desde setembro.",
+   "t": "Brasil x UE e EUA: comércio",
+   "b": "O Brasil pediu contramedidas contra a UE por carne de aves e mel e contestou a tarifa de 10% que os EUA propõem sobre aviões.",
    "l": [
-    "Lei nº 15.122/2025",
-    "Vale contra países e blocos",
-    "UE reavalia o caso em janeiro"
+    "Lei da Reciprocidade: nº 15.122/2025",
+    "Seção 301: práticas desleais (USTR)",
+    "Seção 232: segurança nacional",
+    "Audiência sobre os aviões: 14 de janeiro"
    ],
-   "n": "O pedido abre o processo; ainda não é retaliação."
+   "n": "O pedido contra a UE abre o processo; ainda não é retaliação."
   },
   {
    "t": "Lei antidesmatamento e clima",
@@ -312,9 +393,10 @@
    ]
   },
   {
-   "t": "China: chips, Taiwan e mar",
-   "b": "Trump deixará virar lei o limite à venda de chips e citou Taiwan como parte da China. Pequim avança em pista militar nas ilhas Paracel, disputadas com o Vietnã.",
+   "t": "China: carros, chips, Taiwan e mar",
+   "b": "Trump vetou carros chineses até pelo menos 2042 e citou Taiwan como parte da China. Pequim avança em pista militar nas ilhas Paracel.",
    "l": [
+    "GATT, art. XXI: exceção de segurança",
     "Resolução 2758 da ONU: 1971",
     "Brasil reconhece Pequim desde 1974",
     "Arbitragem de 2016: Filipinas x China"
@@ -332,11 +414,12 @@
    "n": "Brasil extraditou Cherkasov; Moscou expulsou 6 brasileiros."
   },
   {
-   "t": "Sudão e Etiópia",
-   "b": "Cartum declarou a Etiópia 'Estado agressor' e a acusa de deixar as RSF atacarem a partir do seu território. Adis Abeba nega, e a ONU teme uma guerra regional.",
+   "t": "UNESCO e Sudão",
+   "b": "Os EUA deixaram a UNESCO pela terceira vez, em 31/12, com dívida de US$ 757 milhões. Cartum declarou a Etiópia 'Estado agressor', e a ONU teme guerra regional.",
    "l": [
+    "Palestina na UNESCO desde 2011",
+    "Saídas dos EUA: 1984, 2018 e 2026",
     "Exército (Burhan) x RSF (Hemedti)",
-    "Guerra civil desde abril de 2023",
     "Etiópia: BRICS desde 2024; sede da UA"
    ]
   },
@@ -345,10 +428,10 @@
    "t": "Pegadinhas que caem",
    "l": [
     "Não há veto em questão de procedimento no Conselho",
+    "Seção 301 é prática desleal; 232 é segurança nacional",
     "Mar do Sul da China, 2016: arbitragem, não CIJ",
-    "EUDR barra até o desmatamento legal",
-    "Art. 5º da OTAN não obriga a usar força armada",
-    "Missão diplomática é protegida mesmo após ruptura"
+    "Palestina: membro da UNESCO, observadora na ONU",
+    "EUDR barra até o desmatamento legal"
    ]
   }
  ]

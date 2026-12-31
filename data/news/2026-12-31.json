@@ -1,0 +1,94 @@
+{
+ "kind": "news",
+ "date": "2026-12-31",
+ "cards": [
+  {
+   "id": "2026-12-31-1",
+   "materia": "Política Internacional",
+   "edital": "14; 6; 13.1; 2",
+   "titulo": "Treze países do 'Escudo das Américas' assinam declaração com Trump sobre Cuba; Brasil está fora do grupo",
+   "resumo": "Em 29/12, Trump recebeu na Flórida os líderes do Escudo das Américas, coalizão que criou em março de 2026 contra cartéis de drogas e 'influências estrangeiras'. Em declaração divulgada no dia 30, eles 'reconhecem' as preocupações de segurança dos EUA com supostos drones e mísseis em Cuba. Assinaram, além dos EUA, Argentina, Bolívia, Colômbia, Costa Rica, República Dominicana, Equador, El Salvador, Guiana, Honduras, Panamá, Paraguai, Peru e Trinidad e Tobago; o Chile alegou falta de tempo. Havana acusou Washington de comprar cumplicidade.",
+   "porque": "O texto dá aos EUA um apoio político regional que faltou no Conselho de Segurança, mas não cria base jurídica para o ataque: pela Carta, a força só cabe em legítima defesa ou com autorização do Conselho. Note que a declaração 'reconhece preocupações', fórmula mais fraca do que endossar o bombardeio. O que muda: a América do Sul aparece dividida, com três sócios do Mercosul (Argentina, Paraguai e Bolívia) de um lado e o Brasil, que recusou entrar no grupo, de outro. Trump também pediu menos influência externa em portos, energia e cabos submarinos, recado à China. No edital: sistema interamericano, Doutrina Monroe, política externa dos EUA e PEB.",
+   "fonte": "Agência Brasil; The Guardian",
+   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/apos-ataque-cuba-trump-reune-apoio-de-aliados-latino-americanos",
+   "img": "https://imagens.ebc.com.br/XCIySCu8A4Bf3MkeASYHwZN-9yM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/30/2026-12-30t084812z_1_lynxmpembt0f2_rtroptp_4_cuba-crisis-trump-security.jpg?itok=wyfFgkEv",
+   "imgCredit": "Foto: Agência Brasil",
+   "curso": false,
+   "ce": {
+    "s": "Pelo Tratado Interamericano de Assistência Recíproca (TIAR), de 1947, nenhum Estado parte é obrigado a empregar a força armada sem o seu consentimento, ainda que as demais medidas aprovadas pelo Órgão de Consulta sejam obrigatórias.",
+    "ans": "C",
+    "exp": "Certo. É a regra do art. 20 do TIAR: as decisões tomadas por dois terços obrigam os Estados partes que ratificaram o tratado, com a única exceção do uso da força armada. O Escudo das Américas é uma coalizão política à parte, fora do TIAR e da OEA."
+   }
+  },
+  {
+   "id": "2026-12-31-2",
+   "materia": "Economia",
+   "edital": "6; 13.8; 13.3",
+   "titulo": "Brasil contesta tarifa de 10% proposta pelos EUA sobre aviões e diz que o custo cairia sobre os próprios americanos",
+   "resumo": "Em 29/12, o Brasil enviou ao Escritório do Representante Comercial dos EUA (USTR) sua resposta à proposta de tarifas de 10% sobre aeronaves prontas e de novas taxas sobre o açúcar. O governo alega que os jatos regionais brasileiros não têm concorrente fabricado nos EUA e que o comércio aeroespacial favorece os americanos: de janeiro de 2022 a setembro de 2026, o Brasil importou US$ 42,7 bilhões e exportou US$ 10 bilhões. Também rejeita a tese de que não negociou, citando mais de trinta reuniões até julho. Haverá audiência pública em 14 de janeiro, e depois Washington decide.",
+   "porque": "Em novembro, o USTR propôs as tarifas na investigação da Seção 301, que permite aos EUA retaliar por conta própria; esta é a defesa brasileira. O alvo é a Embraer, símbolo da exportação de alto valor agregado, com mais de 2 mil aviões comerciais em operação nos EUA. O que muda: abre-se a fase final antes da decisão, e o Brasil combina defesa técnica, oferta de negociação e diversificação de mercados. Segundo o documento, a parcela dos EUA nas exportações brasileiras caiu de 12% em 2024 para cerca de 10% em 2026. No edital: relações Brasil–EUA, comércio internacional e OMC, unilateralismo contra multilateralismo.",
+   "fonte": "Agência Brasil",
+   "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-alerta-que-tarifa-de-10-sobre-aeronaves-prejudica-eua",
+   "img": "https://imagens.ebc.com.br/5GNoc-rbWaLFP4AvRDfyJLY7vCY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/11/25/bndes_aprova_emprestimo_de_r_1_bilhao_para_embraer_exportar_avioes.jpg?itok=uf7LrfvK",
+   "imgCredit": "Foto: Agência Brasil",
+   "curso": false,
+   "ce": {
+    "s": "Nos Estados Unidos, a Seção 301 da Lei de Comércio de 1974 autoriza tarifas contra importações que ameacem a segurança nacional, enquanto a Seção 232 da Lei de Expansão Comercial de 1962 trata de práticas comerciais estrangeiras consideradas desleais.",
+    "ans": "E",
+    "exp": "Errado. Os conceitos estão invertidos. A Seção 232 trata de segurança nacional, com investigação do Departamento de Comércio; a Seção 301 trata de práticas comerciais injustas, com investigação do USTR. O caso dos aviões brasileiros está na Seção 301."
+   }
+  },
+  {
+   "id": "2026-12-31-3",
+   "materia": "Economia",
+   "edital": "13.8; 6; 10.1",
+   "titulo": "Trump sanciona lei que proíbe carros chineses nos EUA até pelo menos 2042; Pequim fala em protecionismo",
+   "resumo": "Em 30/12, Trump sancionou a lei que proíbe importar, fabricar e vender nos EUA veículos ligados à China, além de certos programas e componentes automotivos; o texto alcança também Rússia, Irã e Coreia do Norte. O veto vale até pelo menos 2042 e pode ser prorrogado pelo Departamento de Comércio. Os defensores citam empregos e segurança nacional, porque os carros coletam dados dos motoristas. A China acusou Washington de ampliar demais o conceito de segurança nacional e prometeu proteger suas empresas.",
+   "porque": "A medida transforma em lei uma restrição que, desde o governo Biden, dependia de regulamento, e por isso tira o tema da mesa de negociação: a Casa Branca não pode trocá-lo sozinha em um acordo. Acontece poucos dias após a prorrogação da trégua comercial e mostra que a disputa segue na tecnologia. A resposta chinesa pode vir por terras raras e minerais críticos. O Brasil pode ser afetado porque montadoras chinesas, como BYD e GWM, já produzem aqui, e o fechamento do mercado americano tende a empurrar exportações e investimentos para outros países. No edital: comércio e cadeias globais, EUA, China e a exceção de segurança na OMC.",
+   "fonte": "g1 (com Reuters); The Guardian",
+   "url": "https://g1.globo.com/carros/noticia/2026/12/31/trump-sanciona-lei-que-proibe-carros-chineses-nos-eua-ate-pelo-menos-2042.ghtml",
+   "img": "https://i.guim.co.uk/img/media/649017674dde6c3c77f41a9ed93d31886236e3a3/657_0_6876_5504/master/6876.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=874f968e12832ddccd2ae5f274da3932",
+   "imgCredit": "Foto: The Guardian",
+   "curso": false,
+   "ce": {
+    "s": "A exceção de segurança do artigo XXI do GATT, segundo a jurisprudência da OMC, é inteiramente autojulgável: basta que o Estado a invoque para que um painel fique impedido de examinar a medida.",
+    "ans": "E",
+    "exp": "Errado. No caso Rússia – Trânsito (DS512, 2019), o painel afirmou que pode verificar se existem as circunstâncias exigidas pelo artigo, como guerra ou outra grave tensão internacional. O Estado tem margem para definir seus interesses essenciais, mas deve agir de boa-fé."
+   }
+  },
+  {
+   "id": "2026-12-31-4",
+   "materia": "Política Internacional",
+   "edital": "13.1; 6; 13.6",
+   "titulo": "EUA deixam a UNESCO pela terceira vez e saem devendo US$ 757 milhões, segundo a organização",
+   "resumo": "A saída dos EUA da UNESCO passou a valer em 31/12, três anos após o país ter voltado no governo Biden. A organização disse à Al Jazeera que Washington deixa uma dívida de US$ 757,1 milhões. Ao anunciar a decisão, em julho de 2025, o governo Trump criticou causas 'divisivas', a ênfase nos Objetivos de Desenvolvimento Sustentável e a admissão da Palestina, de 2011. A UNESCO lamentou e disse que a porta segue aberta.",
+   "porque": "Os EUA ajudaram a fundar a UNESCO e já haviam saído com Reagan, nos anos 1980, e no primeiro mandato de Trump, com efeito no fim de 2018. A dívida nasceu em 2011: leis americanas proíbem financiar agências da ONU que admitam a Palestina como membro pleno. O que muda: a organização perde um grande contribuinte, e abre-se espaço para a China em normas de educação, patrimônio e ética da inteligência artificial, motivo citado para a volta em 2023. O Brasil, defensor do multilateralismo e membro da UNESCO, é afetado pelo enfraquecimento do sistema ONU. No edital: órgãos multilaterais, política externa dos EUA, direitos humanos e cultura.",
+   "fonte": "Al Jazeera",
+   "url": "https://www.aljazeera.com/news/2026/12/31/inside-the-us-exit-from-unesco-and-the-757m-left-unpaid",
+   "curso": false,
+   "ce": {
+    "s": "A Palestina foi admitida como Estado-membro da UNESCO em 2011, embora não seja membro da Organização das Nações Unidas, na qual obteve em 2012 a condição de Estado observador não membro.",
+    "ans": "C",
+    "exp": "Certo. A UNESCO admitiu a Palestina por 107 votos a 14, com 52 abstenções. Agências especializadas têm composição própria, distinta da composição da ONU. Na Assembleia Geral, o status de Estado observador não membro veio com a Resolução 67/19, de 2012."
+   }
+  },
+  {
+   "id": "2026-12-31-5",
+   "materia": "Política Internacional",
+   "edital": "13.1; 13.14; 2",
+   "titulo": "Guterres deixa a ONU após dez anos, critica a impunidade das potências e diz que o Brasil tem 'autoridade moral'",
+   "resumo": "António Guterres encerra em 31/12 seus dez anos como secretário-geral da ONU. Na despedida, defendeu o multilateralismo e afirmou que as violações do direito internacional por membros permanentes do Conselho de Segurança criam um ambiente de impunidade, que estimula outros conflitos. Em entrevista divulgada no dia 30, disse que o Brasil tem 'autoridade moral' por defender a paz, criar pontes e respeitar a Carta. A guianense Catherine Pollard assume como interina em 1º de janeiro, com mandato previsto até 28 de fevereiro.",
+   "porque": "A saída fecha um ciclo marcado por guerra na Ucrânia, conflito em Gaza e crise de verbas, sem que o Conselho tenha chegado a um sucessor efetivo. O caso mostra os limites do cargo: o secretário-geral pode alertar e mediar, mas não tem poder para obrigar os membros permanentes. O que muda: a ONU entra em 2027 com chefia provisória em plena crise de Cuba. Para o Brasil, o elogio reforça a imagem de mediador e a defesa da reforma do Conselho. No edital: ONU (13.1), reforma (13.14) e PEB (2).",
+   "fonte": "g1",
+   "url": "https://g1.globo.com/mundo/noticia/2026/12/30/deixando-a-onu-guterres-diz-que-brasil-tem-autoridade-moral-em-meio-a-tensoes-internacionais.ghtml",
+   "img": "https://s2-g1.glbimg.com/4sQk42HhOt2LI4kJOKmzIpjycVI=/4000x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/Q/EdQrTxQAe050ezI7EaeA/2026-12-16t175435z-168190494-rc249pahdkow-rtrmadp-3-un-secretarygeneral.jpg",
+   "imgCredit": "Foto: g1",
+   "curso": false,
+   "ce": {
+    "s": "A Carta das Nações Unidas fixa em cinco anos o mandato do secretário-geral, nomeado pela Assembleia Geral mediante recomendação do Conselho de Segurança, e permite uma única recondução.",
+    "ans": "E",
+    "exp": "Errado. O art. 97 trata apenas da nomeação pela Assembleia Geral, mediante recomendação do Conselho. A Carta não fixa duração nem limite de reconduções: o mandato de cinco anos vem da prática iniciada com a Resolução 11 (I), de 1946."
+   }
+  }
+ ]
+}
