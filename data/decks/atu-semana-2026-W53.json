@@ -5,7 +5,7 @@
  "edital": "13",
  "week": "2026-W53",
  "notionUrl": "",
- "updatedAt": "2026-12-31",
+ "updatedAt": "2027-01-01",
  "items": [
   {
    "id": "c1",
@@ -334,12 +334,90 @@
    "q": "O que o art. 99 da Carta da ONU permite ao secretário-geral?",
    "a": "Levar ao Conselho de Segurança qualquer assunto que, em sua opinião, possa ameaçar a paz e a segurança internacionais.",
    "exp": "É o principal instrumento político do cargo. Guterres o invocou em dezembro de 2023, por causa da guerra em Gaza."
+  },
+  {
+   "id": "c22",
+   "t": "c",
+   "s": "O Acordo Provisório de Comércio entre o Mercosul e a União Europeia só pode ser aplicado depois de ratificado pelos parlamentos nacionais de todos os Estados-membros da União Europeia.",
+   "ans": "E",
+   "exp": "Errado. O acordo provisório trata de comércio, competência exclusiva da UE, e é aplicado provisoriamente desde 1º de maio de 2026; para a vigência definitiva, falta o Parlamento Europeu. Quem depende dos parlamentos nacionais é o Acordo de Parceria, mais amplo.",
+   "ctx": "Acordo Mercosul–UE entra no 'ano 1' com novo corte de tarifas e cotas maiores, mas a carne brasileira segue barrada",
+   "trap": 6
+  },
+  {
+   "id": "f22",
+   "t": "f",
+   "q": "No acordo Mercosul–UE, qual a diferença entre o Acordo Provisório de Comércio e o Acordo de Parceria?",
+   "a": "O provisório traz só a parte comercial e é aplicado desde 1º/5/2026. O de parceria soma os pilares político e de cooperação e depende também dos parlamentos nacionais.",
+   "exp": "O corte de tarifas do 'ano 1' começou em 1º/1/2027. Uma nova redução ocorre a cada 1º de janeiro."
+  },
+  {
+   "id": "c23",
+   "t": "c",
+   "s": "Os membros não permanentes do Conselho de Segurança são eleitos pela Assembleia Geral, por maioria de dois terços, para mandato de dois anos, e não podem ser reeleitos para o período imediatamente seguinte.",
+   "ans": "C",
+   "exp": "Certo. Mandato e vedação da reeleição imediata estão no art. 23 da Carta; a maioria de dois terços dos presentes e votantes, no art. 18. A cada ano, a Assembleia renova cinco das dez cadeiras.",
+   "ctx": "Conselho de Segurança começa 2027 com cinco novos membros, e Portugal assume a presidência no primeiro mês"
+  },
+  {
+   "id": "f23",
+   "t": "f",
+   "q": "Quais países entraram no Conselho de Segurança em 1º/1/2027?",
+   "a": "Portugal, Áustria, Trinidad e Tobago, Zimbábue e Quirguistão, com mandato até o fim de 2028.",
+   "exp": "Seguem até o fim de 2027: Bahrein, Colômbia, República Democrática do Congo, Letônia e Libéria. Portugal preside em janeiro."
+  },
+  {
+   "id": "c24",
+   "t": "c",
+   "s": "A Resolução 1701 do Conselho de Segurança, adotada após a guerra de 2006 entre Israel e Hezbollah, criou a UNIFIL, primeira operação de paz da ONU no Líbano.",
+   "ans": "E",
+   "exp": "Errado. A UNIFIL foi criada em 1978, pelas resoluções 425 e 426, após a invasão israelense do sul do Líbano. A 1701 pediu o fim das hostilidades e ampliou o efetivo e as tarefas de uma missão que já existia.",
+   "ctx": "Mandato da UNIFIL termina após 48 anos, e capacetes azuis começam a deixar o Líbano",
+   "trap": 3
+  },
+  {
+   "id": "f24",
+   "t": "f",
+   "q": "Qual foi a principal participação do Brasil na UNIFIL?",
+   "a": "O comando da Força-Tarefa Marítima, exercido pela Marinha de 2011 a 2020.",
+   "exp": "Foi a primeira força naval de uma operação de paz da ONU. O mandato da UNIFIL acabou em 31/12/2026, com retirada ao longo de 2027."
+  },
+  {
+   "id": "c25",
+   "t": "c",
+   "s": "O Chile, maior produtor mundial de cobre, nacionalizou a grande mineração do metal em 1971, durante o governo de Salvador Allende.",
+   "ans": "C",
+   "exp": "Certo. A nacionalização foi feita por reforma constitucional, aprovada por unanimidade no Congresso chileno em julho de 1971, e atingiu empresas americanas como Anaconda e Kennecott. A estatal Codelco foi criada em 1976, já sob Pinochet.",
+   "ctx": "EUA taxam o cobre refinado em 15% a partir de 1º de janeiro e dobram a tarifa em 2028; preço do metal dispara"
+  },
+  {
+   "id": "f25",
+   "t": "f",
+   "q": "Qual a nova tarifa dos EUA sobre o cobre refinado e quem é o mais exposto?",
+   "a": "15% desde 1º/1/2027 e 30% a partir de 1º/1/2028. O Chile é o mais exposto: fornece 46% do cobre refinado que os EUA importam.",
+   "exp": "O fundamento é a segurança nacional. O mercado teme escassez e preço alto fora dos EUA."
+  },
+  {
+   "id": "c26",
+   "t": "c",
+   "s": "O Estreito de Ormuz, entre o Irã e a Península Arábica, liga o Golfo Pérsico ao Mar Vermelho e dá acesso direto ao Canal de Suez.",
+   "ans": "E",
+   "exp": "Errado. Ormuz liga o Golfo Pérsico ao Golfo de Omã e, por ele, ao Mar da Arábia. Quem liga o Mar Vermelho ao Golfo de Áden é o estreito de Bab el-Mandeb, na rota do Canal de Suez.",
+   "ctx": "Irã vai reunir chanceleres de cinco países em Teerã enquanto Trump avalia retomar ataques; petróleo volta a subir",
+   "trap": 6
+  },
+  {
+   "id": "f26",
+   "t": "f",
+   "q": "Quais chanceleres o Irã convidou para discutir segurança regional em Teerã?",
+   "a": "Os de Turquia, Paquistão, Egito, Arábia Saudita e Catar.",
+   "exp": "Todos têm canal direto com Washington. Irã e Egito são membros do BRICS."
   }
  ],
  "resumo": [
   {
    "k": "capa",
-   "b": "Cuba divide as Américas, Brasil reage a EUA e UE, e a ONU troca de comando"
+   "b": "Cuba divide as Américas, o Conselho de Segurança muda e o comércio entra em 2027 tenso"
   },
   {
    "t": "EUA atacam Cuba",
@@ -353,17 +431,6 @@
    "n": "Baía dos Porcos (1961): exilados treinados pela CIA."
   },
   {
-   "t": "A ONU na crise e sem titular",
-   "b": "O Conselho se reuniu em 29/12 e nada aprovou sobre Cuba. Guterres sai após dez anos, e Catherine Pollard assume como interina em 1º/1.",
-   "l": [
-    "Art. 27: não há veto em questão de procedimento",
-    "Art. 51: legítima defesa exige ataque armado",
-    "Art. 97: Assembleia nomeia, Conselho recomenda",
-    "Art. 99: secretário-geral alerta o Conselho"
-   ],
-   "n": "A Carta não fixa a duração do mandato do secretário-geral."
-  },
-  {
    "t": "O Brasil na crise",
    "b": "Lula escreveu ao Conselho, e Brasil, Canadá e México pediram respeito à soberania cubana. Na ONU, o Brasil chamou a justificativa americana de 'ficção'.",
    "l": [
@@ -373,23 +440,35 @@
    ]
   },
   {
-   "t": "Brasil x UE e EUA: comércio",
-   "b": "O Brasil pediu contramedidas contra a UE por carne de aves e mel e contestou a tarifa de 10% que os EUA propõem sobre aviões.",
+   "t": "ONU: novo Conselho, sem titular",
+   "b": "Guterres saiu e Catherine Pollard é interina. Em 1º/1 entraram Portugal, Áustria, Trinidad e Tobago, Zimbábue e Quirguistão. Nada foi aprovado sobre Cuba.",
    "l": [
-    "Lei da Reciprocidade: nº 15.122/2025",
-    "Seção 301: práticas desleais (USTR)",
-    "Seção 232: segurança nacional",
-    "Audiência sobre os aviões: 14 de janeiro"
+    "Art. 23: dois anos, sem reeleição imediata",
+    "Art. 27: nove votos; sem veto em procedimento",
+    "Art. 97: Assembleia nomeia, Conselho recomenda",
+    "Presidência: Portugal em janeiro, Rússia em fevereiro"
    ],
-   "n": "O pedido contra a UE abre o processo; ainda não é retaliação."
+   "n": "EUA deixaram a UNESCO pela terceira vez, em 31/12."
   },
   {
-   "t": "Lei antidesmatamento e clima",
-   "b": "Desde 30/12, a UE barra soja, café, carne e outros itens de áreas desmatadas após 2020, mesmo com desmatamento legal. Novembro passou de 2 °C de aquecimento.",
+   "t": "Brasil e Mercosul x UE",
+   "b": "O acordo Mercosul–UE fez o segundo corte de tarifas em 1º/1. Mas a carne brasileira segue barrada, e o Brasil pediu contramedidas. A lei antidesmatamento já vale.",
    "l": [
-    "EUDR: Regulamento (UE) 2023/1115",
-    "Brasil: 'risco padrão', 3% de fiscalização",
-    "Meta de Paris: média de longo prazo"
+    "Acordo provisório: só comércio, desde 1º/5/2026",
+    "Lei da Reciprocidade: nº 15.122/2025",
+    "EUDR: corte em 31/12/2020",
+    "Brasil: 'risco padrão', 3% de fiscalização"
+   ],
+   "n": "Tarifa cai, barreira não tarifária sobe."
+  },
+  {
+   "t": "Tarifas dos EUA: cobre e aviões",
+   "b": "O cobre refinado paga 15% desde 1º/1 e pagará 30% em 2028. O Brasil contesta a tarifa de 10% proposta sobre aviões.",
+   "l": [
+    "Chile: 46% do cobre refinado que os EUA compram",
+    "Seção 232: segurança nacional",
+    "Seção 301: práticas desleais (USTR)",
+    "Audiência sobre os aviões: 14 de janeiro"
    ]
   },
   {
@@ -404,21 +483,21 @@
    "n": "Quem decidiu em 2016 foi tribunal arbitral, não a CIJ."
   },
   {
-   "t": "Rússia e Europa",
-   "b": "Putin admitiu que um míssil russo entrou na Finlândia, da OTAN. Londres quer usar ativos russos em favor de Kiev. A Sérvia elegeu Radomir Saičić.",
+   "t": "Oriente Médio: Irã e Líbano",
+   "b": "Trump avalia novos ataques, e o Irã chama cinco chanceleres a Teerã. No Líbano, o mandato da UNIFIL acabou em 31/12, com retirada ao longo de 2027.",
+   "l": [
+    "Ormuz: Golfo Pérsico–Golfo de Omã",
+    "UNIFIL: 1978; Resolução 1701: 2006",
+    "Linha Azul não é fronteira definitiva",
+    "Marinha do Brasil: força marítima, 2011–2020"
+   ]
+  },
+  {
+   "t": "Rússia, Europa e Sudão",
+   "b": "Putin admitiu que um míssil russo entrou na Finlândia, da OTAN. No Sudão, Cartum declarou a Etiópia 'Estado agressor', e a ONU teme guerra regional.",
    "l": [
     "Art. 4º: consultas; art. 5º: defesa coletiva",
     "Congelar ativos não é confiscar",
-    "Sérvia: candidata à UE, fora da OTAN"
-   ],
-   "n": "Brasil extraditou Cherkasov; Moscou expulsou 6 brasileiros."
-  },
-  {
-   "t": "UNESCO e Sudão",
-   "b": "Os EUA deixaram a UNESCO pela terceira vez, em 31/12, com dívida de US$ 757 milhões. Cartum declarou a Etiópia 'Estado agressor', e a ONU teme guerra regional.",
-   "l": [
-    "Palestina na UNESCO desde 2011",
-    "Saídas dos EUA: 1984, 2018 e 2026",
     "Exército (Burhan) x RSF (Hemedti)",
     "Etiópia: BRICS desde 2024; sede da UA"
    ]
@@ -428,10 +507,10 @@
    "t": "Pegadinhas que caem",
    "l": [
     "Não há veto em questão de procedimento no Conselho",
+    "UNIFIL é de 1978; a Resolução 1701 só a ampliou",
+    "Ormuz não dá no Mar Vermelho: isso é Bab el-Mandeb",
     "Seção 301 é prática desleal; 232 é segurança nacional",
-    "Mar do Sul da China, 2016: arbitragem, não CIJ",
-    "Palestina: membro da UNESCO, observadora na ONU",
-    "EUDR barra até o desmatamento legal"
+    "Acordo provisório Mercosul–UE dispensa parlamentos nacionais"
    ]
   }
  ]

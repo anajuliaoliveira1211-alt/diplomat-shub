@@ -1,0 +1,96 @@
+{
+ "kind": "news",
+ "date": "2027-01-01",
+ "cards": [
+  {
+   "id": "2027-01-01-1",
+   "materia": "Política Internacional",
+   "edital": "5; 13.8; 2; Economia",
+   "titulo": "Acordo Mercosul–UE entra no 'ano 1' com novo corte de tarifas e cotas maiores, mas a carne brasileira segue barrada",
+   "resumo": "Em 1º de janeiro, o Acordo Provisório de Comércio Mercosul–UE, aplicado desde 1º de maio de 2026, fez a segunda rodada de redução de tarifas dos dois lados. Um produto com alíquota-base de 20% e eliminação em cinco etapas, por exemplo, cai de 16% para 12%. As cotas passam a valer pelo ano inteiro: a Portaria Secex nº 564, publicada em 31/12, fixou para 2027 cotas do Mercosul de 33 mil toneladas de carne bovina (tarifa de 7,5%), 333 mil de milho e sorgo e 15 mil de mel. Sem nova decisão da UE, porém, as vendas brasileiras de produtos de origem animal continuam suspensas desde setembro.",
+   "porque": "O corte é automático: o cronograma do acordo manda reduzir a tarifa todo 1º de janeiro. O caso mostra a diferença entre barreira tarifária, que está caindo, e não tarifária (regra sanitária, lei antidesmatamento), que pode anular o ganho. Por isso o Brasil acionou a Lei da Reciprocidade na última semana. Há dois textos: o acordo de comércio, de competência da UE e já aplicado, e o de parceria, com partes política e de cooperação, que ainda depende dos parlamentos nacionais. Liga integração regional (5), comércio (13.8) e PEB (2).",
+   "fonte": "Atlas Público (Portaria Secex nº 564, DOU de 31/12); Efficienza; Siscomex",
+   "url": "https://atlaspublico.com.br/noticias/secex-fixa-cotas-e-tarifas-de-exportacao-do-mercosul-a-116569",
+   "img": "https://efficienza.com.br/wp-content/uploads/2026/12/acordo-mercosul-ue-segunda-reducao-tarifa-1-janeiro-2027.jpg",
+   "imgCredit": "Foto: Efficienza",
+   "curso": false,
+   "ce": {
+    "s": "O Acordo Provisório de Comércio entre o Mercosul e a União Europeia só pode ser aplicado depois de ratificado pelos parlamentos nacionais de todos os Estados-membros da União Europeia.",
+    "ans": "E",
+    "exp": "Errado. O acordo provisório trata de comércio, competência exclusiva da UE, e é aplicado provisoriamente desde 1º de maio de 2026; para a vigência definitiva, falta o Parlamento Europeu. Quem depende dos parlamentos nacionais é o Acordo de Parceria, mais amplo."
+   }
+  },
+  {
+   "id": "2027-01-01-2",
+   "materia": "Política Internacional",
+   "edital": "13.1; 13.14; 2",
+   "titulo": "Conselho de Segurança começa 2027 com cinco novos membros, e Portugal assume a presidência no primeiro mês",
+   "resumo": "Portugal, Áustria, Trinidad e Tobago, Zimbábue e Quirguistão iniciaram em 1º de janeiro mandatos de dois anos no Conselho de Segurança. Substituem Dinamarca, Grécia, Panamá, Somália e Paquistão. Foram eleitos pela Assembleia Geral em junho de 2026; Portugal teve 134 votos e a Alemanha ficou fora. Seguem até o fim de 2027 Bahrein, Colômbia, República Democrática do Congo, Letônia e Libéria. Portugal preside o órgão em janeiro e escolheu como tema a segurança alimentar ligada à liberdade de navegação; a Rússia assume em fevereiro.",
+   "porque": "A nova composição herda as crises de Cuba, Irã, Ucrânia e Sudão e a escolha, ainda travada, do sucessor de Guterres. Os eleitos não têm veto, mas uma resolução exige nove votos entre os quinze, e por isso eles pesam. Os dois países da América Latina e do Caribe, Colômbia e Trinidad e Tobago, assinaram a declaração do Escudo das Américas com Trump sobre Cuba, posição oposta à do Brasil. O Brasil esteve no Conselho pela última vez em 2022–2023 e, com o G4, pede a ampliação das cadeiras permanentes e não permanentes. No edital: ONU (13.1) e sua reforma (13.14).",
+   "fonte": "SAPO/Lusa; ONU News; Executive Digest",
+   "url": "https://sapo.pt/artigo/2027-portugal-regressa-ao-conselho-de-seguranca-da-onu-sem-distinguir-conflitos-6b1e6652cbea75d6ed6d2caf",
+   "img": "https://www.saudemais.tv/uploads/noticias/noticia_0000068632_0000000001.jpg",
+   "imgCredit": "Foto: SAPO",
+   "curso": false,
+   "ce": {
+    "s": "Os membros não permanentes do Conselho de Segurança são eleitos pela Assembleia Geral, por maioria de dois terços, para mandato de dois anos, e não podem ser reeleitos para o período imediatamente seguinte.",
+    "ans": "C",
+    "exp": "Certo. Mandato e vedação da reeleição imediata estão no art. 23 da Carta; a maioria de dois terços dos presentes e votantes, no art. 18. A cada ano, a Assembleia renova cinco das dez cadeiras."
+   }
+  },
+  {
+   "id": "2027-01-01-3",
+   "materia": "Política Internacional",
+   "edital": "13.15; 13.1; 16; 2",
+   "titulo": "Mandato da UNIFIL termina após 48 anos, e capacetes azuis começam a deixar o Líbano",
+   "resumo": "O mandato da Força Interina da ONU no Líbano acabou em 31/12, e a retirada, iniciada em 1º de janeiro, deve durar até um ano. As resoluções 2790 (2025) e 2844 (2026) preveem que a missão mantenha algumas tarefas prioritárias durante a saída. Ao encerrar o mandato, a ONU cobrou o fim das hostilidades, a retirada israelense das áreas ao norte da Linha Azul e o desarmamento de todos os grupos armados. O Conselho de Segurança deve decidir até 31 de março que apoio internacional virá depois.",
+   "porque": "A missão sai sem que a Resolução 1701, de 2006, tenha sido cumprida: Israel ocupa pontos do sul do Líbano, e o Hezbollah rejeita entregar as armas. O que muda é que o Exército libanês perde o apoio que tinha na fronteira, e a mediação tende a passar para o canal conduzido pelos EUA, que se opunham a manter a força. Para o Brasil, encerra-se um capítulo da participação em operações de paz: a Marinha comandou a Força-Tarefa Marítima da UNIFIL de 2011 a 2020. Liga operações de paz (13.15), segurança (16) e PEB (2).",
+   "fonte": "Anadolu; Tribuna do Agreste (com Sputnik)",
+   "url": "https://aa.com.tr/en/middle-east/unifil-concludes-mandate-in-lebanon-begins-one-year-withdrawal-process/4176330",
+   "img": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/31/thumbs_b_c_788d21e812f7d29b1210798a61fda5d6.jpg",
+   "imgCredit": "Foto: Anadolu",
+   "curso": false,
+   "ce": {
+    "s": "A Resolução 1701 do Conselho de Segurança, adotada após a guerra de 2006 entre Israel e Hezbollah, criou a UNIFIL, primeira operação de paz da ONU no Líbano.",
+    "ans": "E",
+    "exp": "Errado. A UNIFIL foi criada em 1978, pelas resoluções 425 e 426, após a invasão israelense do sul do Líbano. A 1701 pediu o fim das hostilidades e ampliou o efetivo e as tarefas de uma missão que já existia."
+   }
+  },
+  {
+   "id": "2027-01-01-4",
+   "materia": "Economia",
+   "edital": "13.8; 6; Economia; Geografia",
+   "titulo": "EUA taxam o cobre refinado em 15% a partir de 1º de janeiro e dobram a tarifa em 2028; preço do metal dispara",
+   "resumo": "A Casa Branca anunciou em 30/12 a tarifa de 15% sobre o cobre refinado, que sobe para 30% em 1º de janeiro de 2028. O argumento é o de segurança nacional: o país importa cerca de metade do que consome e quer reconstruir o refino doméstico. O Chile fornece 46% do cobre refinado importado pelos EUA, seguido de Canadá, República Democrática do Congo, Peru e México. No dia 31, o preço chegou a subir 19% nos EUA, e o de Xangai bateu no limite diário de 9%.",
+   "porque": "O cobre é insumo de redes elétricas, baterias, carros elétricos e centros de dados, e a China domina o refino. A tarifa não cria mais metal: desloca estoques para os EUA e encarece a oferta no resto do mundo. É outro uso da segurança nacional como base de política comercial, depois do veto aos carros chineses. Para o Brasil, que exporta sobretudo concentrado e compra cobre refinado do exterior, o efeito mais provável é indireto, pelo preço. Liga comércio e cadeias de suprimento (13.8), EUA (6), minerais estratégicos e inflação.",
+   "fonte": "Agência Brasil (com Reuters); Al Jazeera",
+   "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-impoe-tarifa-de-15-sobre-importacoes-de-cobre-refinado",
+   "img": "https://imagens.ebc.com.br/_qeB655iLc22YekQu0mm7-_eAqA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/28/2026-12-28t150054z_416328978_rc22hpar15py_rtrmadp_3_usa-trump.jpg?itok=6mt2raAa",
+   "imgCredit": "Foto: Agência Brasil",
+   "curso": false,
+   "ce": {
+    "s": "O Chile, maior produtor mundial de cobre, nacionalizou a grande mineração do metal em 1971, durante o governo de Salvador Allende.",
+    "ans": "C",
+    "exp": "Certo. A nacionalização foi feita por reforma constitucional, aprovada por unanimidade no Congresso chileno em julho de 1971, e atingiu empresas americanas como Anaconda e Kennecott. A estatal Codelco foi criada em 1976, já sob Pinochet."
+   }
+  },
+  {
+   "id": "2027-01-01-5",
+   "materia": "Política Internacional",
+   "edital": "13.10; 13.1; 6; 16",
+   "titulo": "Irã vai reunir chanceleres de cinco países em Teerã enquanto Trump avalia retomar ataques; petróleo volta a subir",
+   "resumo": "Teerã anunciou em 1º de janeiro que receberá os chanceleres de Turquia, Paquistão, Egito, Arábia Saudita e Catar para discutir segurança regional; a data não foi divulgada. Na véspera, Trump disse que ainda não decidiu se retoma grandes operações militares, e o chanceler Abbas Araghchi afirmou que o Irã está pronto para a guerra. O acordo preliminar de junho ruiu em poucas semanas, com ataques iranianos a navios e a volta do bloqueio naval dos EUA. O Brent subiu mais de 5% no dia 31, para perto de US$ 89.",
+   "porque": "O Irã busca um mecanismo de segurança regional sem potências de fora e quer usar países que falam com Washington como mediadores. Os EUA, por sua vez, usam a ameaça militar para forçar a negociação. O que está em jogo é a passagem pelo Estreito de Ormuz e o programa nuclear. O Brasil é afetado pelo preço do petróleo e dos fertilizantes, e Lula defendeu em novembro, em contato com Pezeshkian, saída negociada e livre navegação. Irã e Egito são membros plenos do BRICS. No edital: Oriente Médio, EUA (6), não proliferação (13.10) e segurança (16).",
+   "fonte": "Al Jazeera; BBC News",
+   "url": "https://www.aljazeera.com/news/2027/1/1/iran-to-host-foreign-ministers-of-five-nations-for-regional-security-talks",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2026/05/AA-20260504-41285112-41285102-SPOKESPERSON_FOR_THE_MINISTRY_OF_FOREIGN_AFFAIRS_OF_IRAN_ESMAIL_BAGHAEI-1777896643.jpg?resize=1920%2C1440",
+   "imgCredit": "Foto: Al Jazeera",
+   "curso": false,
+   "ce": {
+    "s": "O Estreito de Ormuz, entre o Irã e a Península Arábica, liga o Golfo Pérsico ao Mar Vermelho e dá acesso direto ao Canal de Suez.",
+    "ans": "E",
+    "exp": "Errado. Ormuz liga o Golfo Pérsico ao Golfo de Omã e, por ele, ao Mar da Arábia. Quem liga o Mar Vermelho ao Golfo de Áden é o estreito de Bab el-Mandeb, na rota do Canal de Suez."
+   }
+  }
+ ]
+}
