@@ -5,7 +5,7 @@
  "edital": "13",
  "week": "2026-W53",
  "notionUrl": "",
- "updatedAt": "2027-01-01",
+ "updatedAt": "2027-01-02",
  "items": [
   {
    "id": "c1",
@@ -412,31 +412,110 @@
    "q": "Quais chanceleres o Irã convidou para discutir segurança regional em Teerã?",
    "a": "Os de Turquia, Paquistão, Egito, Arábia Saudita e Catar.",
    "exp": "Todos têm canal direto com Washington. Irã e Egito são membros do BRICS."
+  },
+  {
+   "id": "c27",
+   "t": "c",
+   "s": "Os Estados Unidos deixaram o acordo nuclear com o Irã (JCPOA) em 2018, depois que o Conselho de Segurança revogou a Resolução 2231, que o havia endossado.",
+   "ans": "E",
+   "exp": "Errado. A saída, em maio de 2018, foi decisão unilateral do governo Trump, com a Resolução 2231 (2015) em vigor. O JCPOA foi assinado em 2015 por Irã, EUA, Reino Unido, França, Rússia, China e Alemanha, com a União Europeia.",
+   "ctx": "EUA e Israel retomam a guerra contra o Irã com ataques de larga escala; Teerã revida e aciona o Conselho de Segurança",
+   "trap": 2
+  },
+  {
+   "id": "f27",
+   "t": "f",
+   "q": "Quando começou a guerra de EUA e Israel contra o Irã, e o que a reacendeu em janeiro de 2027?",
+   "a": "Começou em 28/2/2026, com o ataque que matou Ali Khamenei. Foi retomada em 1º/1/2027, após meses de negociação travada.",
+   "exp": "O impasse era sobre o Estreito de Ormuz e o programa nuclear. O Irã pediu reunião de emergência do Conselho de Segurança."
+  },
+  {
+   "id": "c28",
+   "t": "c",
+   "s": "Na União Europeia, as sanções da Política Externa e de Segurança Comum exigem, em regra, unanimidade no Conselho, ao passo que regulamentos de política comercial podem ser aprovados por maioria qualificada.",
+   "ans": "C",
+   "exp": "Certo. Por isso o fim do gás russo foi aprovado também como regulamento comercial e de energia: Hungria e Eslováquia votaram contra, mas não puderam vetar. Uma sanção, sozinha, dependeria da unanimidade e de renovação periódica.",
+   "ctx": "União Europeia fecha as portas ao gás liquefeito da Rússia; gasoduto é o próximo, no segundo semestre de 2027"
+  },
+  {
+   "id": "f28",
+   "t": "f",
+   "q": "Qual é o calendário da UE para deixar o gás russo?",
+   "a": "GNL: contratos curtos até 25/4/2026 e longos até 31/12/2026. Gasoduto: contratos longos até 30/9/2027, ou 1º/11 se os estoques estiverem em risco.",
+   "exp": "Base: Regulamento (UE) 2026/261, ligado ao plano REPowerEU, de 2022."
+  },
+  {
+   "id": "c29",
+   "t": "c",
+   "s": "O Comitê Internacional da Cruz Vermelha, que pode visitar prisioneiros de guerra nos termos da Terceira Convenção de Genebra, é uma agência especializada das Nações Unidas.",
+   "ans": "E",
+   "exp": "Errado. O CICV é uma organização independente e neutra, com sede em Genebra, fundada em 1863, muito antes da ONU. O direito de visita está no art. 126 da Terceira Convenção de 1949. Na Assembleia Geral, o CICV é observador.",
+   "ctx": "Rússia e Ucrânia trocam 1.400 prisioneiros em dois dias e encerram trégua de Ano-Novo sob acusações mútuas",
+   "trap": 3
+  },
+  {
+   "id": "f29",
+   "t": "f",
+   "q": "Quem mediou a troca de 1.400 prisioneiros entre Rússia e Ucrânia no fim de 2026?",
+   "a": "Os Emirados Árabes Unidos e os Estados Unidos.",
+   "exp": "Foram 700 de cada lado, em 30 e 31/12. Os Emirados integram o BRICS desde 2024."
+  },
+  {
+   "id": "c30",
+   "t": "c",
+   "s": "A CARICOM, criada pelo Tratado de Chaguaramas, de 1973, reúne como membros plenos apenas países de língua oficial inglesa.",
+   "ans": "E",
+   "exp": "Errado. O Suriname, de língua holandesa, entrou em 1995, e o Haiti, de línguas francesa e crioula, em 2002. O tratado de 1973 está certo; ele foi revisto em 2001 para criar o mercado e a economia únicos.",
+   "ctx": "Suriname assume a CARICOM e oferece o bloco como mediador entre EUA e Cuba, mas o Caribe está dividido",
+   "trap": 1
+  },
+  {
+   "id": "f30",
+   "t": "f",
+   "q": "Que país preside a CARICOM desde 1º/1/2027 e o que ofereceu na crise de Cuba?",
+   "a": "O Suriname, com Jennifer Simons, que ofereceu o bloco para facilitar o diálogo entre EUA e Cuba.",
+   "exp": "O bloco está dividido: Trinidad e Tobago se afastou da nota sobre o ataque, e a Guiana reservou sua posição."
+  },
+  {
+   "id": "c31",
+   "t": "c",
+   "s": "A Doutrina Tobar defende negar reconhecimento a governos surgidos de ruptura da ordem constitucional, enquanto a Doutrina Estrada considera que o reconhecimento de governos é uma ingerência nos assuntos internos de outro Estado.",
+   "ans": "C",
+   "exp": "Certo. Carlos Tobar, equatoriano, formulou a sua em 1907; Genaro Estrada, chanceler mexicano, em 1930. Pela Estrada, o Estado apenas mantém ou retira seus diplomatas, sem julgar a legitimidade do governo.",
+   "ctx": "Machado convoca atos por eleições na Venezuela em 23 de janeiro, enquanto Caracas confirma presença na posse de Lula"
+  },
+  {
+   "id": "f31",
+   "t": "f",
+   "q": "Por que o 23 de janeiro é data simbólica na Venezuela?",
+   "a": "Em 23/1/1958 caiu a ditadura de Marcos Pérez Jiménez.",
+   "exp": "No mesmo ano, AD, COPEI e URD firmaram o Pacto de Punto Fijo, base da democracia até a era Chávez."
   }
  ],
  "resumo": [
   {
    "k": "capa",
-   "b": "Cuba divide as Américas, o Conselho de Segurança muda e o comércio entra em 2027 tenso"
+   "b": "Guerra volta ao Irã, Cuba divide as Américas e o comércio entra em 2027 tenso"
   },
   {
    "t": "EUA atacam Cuba",
    "b": "Em 28/12, os EUA bombardearam alvos em Havana, e Cuba rompeu relações. No dia 30, treze países do Escudo das Américas divulgaram declaração com Trump.",
    "l": [
     "Escudo das Américas: criado em março de 2026",
-    "Argentina e Colômbia apoiam; Brasil está fora",
-    "Brasil, México e Uruguai condenam",
+    "Argentina e Colômbia apoiam; Brasil e México condenam",
+    "CARICOM dividida; Suriname preside e oferece diálogo",
     "TIAR, art. 20: ninguém é forçado a usar tropas"
    ],
    "n": "Baía dos Porcos (1961): exilados treinados pela CIA."
   },
   {
-   "t": "O Brasil na crise",
-   "b": "Lula escreveu ao Conselho, e Brasil, Canadá e México pediram respeito à soberania cubana. Na ONU, o Brasil chamou a justificativa americana de 'ficção'.",
+   "t": "O Brasil na região",
+   "b": "Na ONU, o Brasil chamou de 'ficção' a justificativa dos EUA para atacar Cuba. A Venezuela, sem data para eleições, confirmou presença na posse de Lula, dia 5.",
    "l": [
     "CF, art. 4º: não intervenção",
     "Zona de paz: CELAC, Havana, 2014",
-    "Art. 31: não membro participa sem voto"
+    "Art. 31: não membro participa sem voto",
+    "Machado chama atos para 23/1; Delcy é interina"
    ]
   },
   {
@@ -484,23 +563,25 @@
   },
   {
    "t": "Oriente Médio: Irã e Líbano",
-   "b": "Trump avalia novos ataques, e o Irã chama cinco chanceleres a Teerã. No Líbano, o mandato da UNIFIL acabou em 31/12, com retirada ao longo de 2027.",
+   "b": "EUA e Israel retomaram em 1º/1 os ataques ao Irã, que revidou e acionou o Conselho de Segurança. No Líbano, o mandato da UNIFIL acabou em 31/12.",
    "l": [
-    "Ormuz: Golfo Pérsico–Golfo de Omã",
-    "UNIFIL: 1978; Resolução 1701: 2006",
-    "Linha Azul não é fronteira definitiva",
-    "Marinha do Brasil: força marítima, 2011–2020"
-   ]
+    "Guerra começou em 28/2/2026",
+    "AIEA pede informações sobre Fordow",
+    "JCPOA: 2015; saída dos EUA: 2018",
+    "UNIFIL: 1978; Resolução 1701: 2006"
+   ],
+   "n": "Ormuz: Golfo Pérsico–Golfo de Omã."
   },
   {
    "t": "Rússia, Europa e Sudão",
-   "b": "Putin admitiu que um míssil russo entrou na Finlândia, da OTAN. No Sudão, Cartum declarou a Etiópia 'Estado agressor', e a ONU teme guerra regional.",
+   "b": "A UE barrou o GNL russo em 1º/1. Rússia e Ucrânia trocaram 1.400 presos, com trégua curta. Cartum declarou a Etiópia 'Estado agressor'.",
    "l": [
-    "Art. 4º: consultas; art. 5º: defesa coletiva",
-    "Congelar ativos não é confiscar",
-    "Exército (Burhan) x RSF (Hemedti)",
-    "Etiópia: BRICS desde 2024; sede da UA"
-   ]
+    "Gasoduto russo: fim entre 30/9 e 1º/11/2027",
+    "Mediação: Emirados e EUA",
+    "Míssil russo na Finlândia: art. 4º x art. 5º da OTAN",
+    "Sudão: Exército (Burhan) x RSF (Hemedti)"
+   ],
+   "n": "Congelar ativos não é confiscar."
   },
   {
    "k": "fim",
@@ -508,9 +589,9 @@
    "l": [
     "Não há veto em questão de procedimento no Conselho",
     "UNIFIL é de 1978; a Resolução 1701 só a ampliou",
-    "Ormuz não dá no Mar Vermelho: isso é Bab el-Mandeb",
-    "Seção 301 é prática desleal; 232 é segurança nacional",
-    "Acordo provisório Mercosul–UE dispensa parlamentos nacionais"
+    "Cruz Vermelha (CICV) não é agência da ONU",
+    "CARICOM não é só anglófona: há Suriname e Haiti",
+    "Seção 301 é prática desleal; 232 é segurança nacional"
    ]
   }
  ]

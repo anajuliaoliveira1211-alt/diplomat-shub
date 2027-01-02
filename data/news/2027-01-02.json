@@ -1,0 +1,96 @@
+{
+ "kind": "news",
+ "date": "2027-01-02",
+ "cards": [
+  {
+   "id": "2027-01-02-1",
+   "materia": "Política Internacional",
+   "edital": "13.10; 13.1; 6; 2",
+   "titulo": "EUA e Israel retomam a guerra contra o Irã com ataques de larga escala; Teerã revida e aciona o Conselho de Segurança",
+   "resumo": "Na noite de 1º de janeiro, EUA e Israel lançaram ataques conjuntos contra o Irã, depois de meses de negociação travada sobre o Estreito de Ormuz e o programa nuclear. Foram atingidos comandantes, lançadores de mísseis, defesas aéreas e, segundo o Irã, a instalação nuclear de Fordow. A mídia estatal confirmou a morte de Saeed Jalili, ex-negociador nuclear; a situação do líder supremo, Mojtaba Khamenei, apontado como alvo, é desconhecida. O Irã disparou mísseis contra Israel e outros pontos da região e pediu reunião de emergência do Conselho de Segurança.",
+   "porque": "A guerra começou em 28 de fevereiro de 2026, com o ataque que matou Ali Khamenei. Trump diz querer impedir que o Irã tenha armas nucleares; o Irã nega buscá-las. A AIEA pediu informações sobre Fordow, e as autoridades iranianas afirmam que não há risco radioativo. Para a prova, pense na proibição do uso da força (Carta da ONU, art. 2º, § 4º) e no limite da legítima defesa (art. 51). O Brasil condenou os ataques de junho de 2025 e de fevereiro de 2026 e sente o efeito no combustível: o Brent já tinha fechado o dia 31 perto de US$ 90, e o governo mantém subsídio ao diesel. Liga não proliferação (13.10), ONU (13.1), EUA (6) e PEB (2).",
+   "fonte": "G1 (com AFP e Reuters); Agência Brasil; BBC News; Al Jazeera",
+   "url": "https://g1.globo.com/mundo/noticia/2027/01/02/ira-pede-reuniao-de-emergencia-do-conselho-de-seguranca-da-onu-apos-ataque-dos-eua-e-israel.ghtml",
+   "img": "https://s2-g1.glbimg.com/6euQzdj2obe2KHGPGmbueYAjWnk=/5728x0/filters:format(jpeg)/https://i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2027/F/e/fkTOxuS0GQFDUPBNp4SQ/2027-01-01t232355z-156052137-rc2zjpapc5t5-rtrmadp-3-iran-crisis-usa-israel.jpg",
+   "imgCredit": "Foto: G1",
+   "curso": false,
+   "ce": {
+    "s": "Os Estados Unidos deixaram o acordo nuclear com o Irã (JCPOA) em 2018, depois que o Conselho de Segurança revogou a Resolução 2231, que o havia endossado.",
+    "ans": "E",
+    "exp": "Errado. A saída, em maio de 2018, foi decisão unilateral do governo Trump, com a Resolução 2231 (2015) em vigor. O JCPOA foi assinado em 2015 por Irã, EUA, Reino Unido, França, Rússia, China e Alemanha, com a União Europeia."
+   }
+  },
+  {
+   "id": "2027-01-02-2",
+   "materia": "Política Internacional",
+   "edital": "13.8; 13.1; Geografia (energia); Economia",
+   "titulo": "União Europeia fecha as portas ao gás liquefeito da Rússia; gasoduto é o próximo, no segundo semestre de 2027",
+   "resumo": "Desde 1º de janeiro, nenhum país da União Europeia pode importar gás natural liquefeito (GNL) russo, nem por contratos de longo prazo. A regra está no Regulamento (UE) 2026/261, parte do plano REPowerEU, lançado em 2022 após a invasão da Ucrânia. A Rússia ainda era a segunda maior fornecedora de GNL do bloco, com 15% das importações de janeiro a novembro de 2026, atrás dos EUA, com 63%. O gás por gasoduto em contratos longos pode entrar até 30 de setembro, ou 1º de novembro se os estoques estiverem em risco.",
+   "porque": "A UE quer tirar receita de Moscou e reduzir uma dependência que virou arma política. Mas troca um fornecedor por outro: agora pesa mais o gás dos EUA, e os estoques estão baixos, com o Catar prejudicado pela crise de Ormuz. Hungria e Eslováquia contestam a proibição no Tribunal de Justiça da UE. A Rússia promete desviar as cargas para a Ásia, mas faltam navios quebra-gelo. O Brasil também importa GNL, usado em termelétricas, e pode ser afetado pelo preço. Liga comércio e cadeias de suprimento (13.8), energia na Geografia e integração europeia.",
+   "fonte": "Euronews; EU Perspectives",
+   "url": "https://pt.euronews.com/2027/01/01/uniao-europeia-proibe-gas-natural-liquefeito-russo-mas-contas-continuam-altas",
+   "img": "https://images.euronews.com/articles/stories/10/01/86/77/1200x675_cmsv2_a7164864-2255-5ff7-bf7e-dcf018e4d26d-10018677.jpg",
+   "imgCredit": "Foto: Euronews",
+   "curso": false,
+   "ce": {
+    "s": "Na União Europeia, as sanções da Política Externa e de Segurança Comum exigem, em regra, unanimidade no Conselho, ao passo que regulamentos de política comercial podem ser aprovados por maioria qualificada.",
+    "ans": "C",
+    "exp": "Certo. Por isso o fim do gás russo foi aprovado também como regulamento comercial e de energia: Hungria e Eslováquia votaram contra, mas não puderam vetar. Uma sanção, sozinha, dependeria da unanimidade e de renovação periódica."
+   }
+  },
+  {
+   "id": "2027-01-02-3",
+   "materia": "Política Internacional",
+   "edital": "13.1; 13.11; 16",
+   "titulo": "Rússia e Ucrânia trocam 1.400 prisioneiros em dois dias e encerram trégua de Ano-Novo sob acusações mútuas",
+   "resumo": "Em 30 e 31 de dezembro, cada lado entregou 700 militares, em duas trocas mediadas pelos Emirados Árabes Unidos e pelos EUA. A segunda coincidiu com o início de uma trégua de 48 horas. A intensidade dos combates caiu, mas a Rússia acusou Kiev de 420 violações, e a Ucrânia relatou seis civis mortos durante a pausa. Com o fim da trégua, os alertas de mísseis voltaram. Outra pausa está prevista para 6 a 8 de janeiro, no Natal ortodoxo, e uma nova rodada de negociações é esperada em Abu Dhabi ainda neste mês.",
+   "porque": "Trocas e tréguas curtas são medidas de construção de confiança: avançam porque não tocam no essencial, que é território e garantias de segurança. O que muda, na prática, é a situação dos presos; a guerra continua. Os Emirados, membros do BRICS desde 2024, ganham peso como mediadores, com 31 operações apoiadas. O Brasil defende cessar-fogo e negociação com os dois lados e propôs com a China, em 2024, seis pontos nesse sentido. Liga ONU e segurança coletiva (13.1), direito humanitário (13.11) e segurança (16).",
+   "fonte": "Forças Terrestres (com Reuters e AFP); O Cafezinho; Al Jazeera",
+   "url": "https://www.forte.jor.br/2027/01/01/russia-e-ucrania-trocam-1-400-prisioneiros-de-guerra-em-dois-dias/",
+   "img": "https://www.forte.jor.br/wp-content/uploads/2027/01/defesa-77110-scaled.jpg",
+   "imgCredit": "Foto: Forças Terrestres",
+   "curso": false,
+   "ce": {
+    "s": "O Comitê Internacional da Cruz Vermelha, que pode visitar prisioneiros de guerra nos termos da Terceira Convenção de Genebra, é uma agência especializada das Nações Unidas.",
+    "ans": "E",
+    "exp": "Errado. O CICV é uma organização independente e neutra, com sede em Genebra, fundada em 1863, muito antes da ONU. O direito de visita está no art. 126 da Terceira Convenção de 1949. Na Assembleia Geral, o CICV é observador."
+   }
+  },
+  {
+   "id": "2027-01-02-4",
+   "materia": "Política Internacional",
+   "edital": "5; 14; 13.1",
+   "titulo": "Suriname assume a CARICOM e oferece o bloco como mediador entre EUA e Cuba, mas o Caribe está dividido",
+   "resumo": "A presidente do Suriname, Jennifer Simons, assumiu em 1º de janeiro a presidência rotativa da Comunidade do Caribe (CARICOM), de 15 membros, por cerca de seis meses. Ela disse que o bloco está pronto para facilitar o diálogo entre Washington e Havana após o ataque de 28 de dezembro e lembrou que o Caribe é zona de paz. Mas Trinidad e Tobago se afastou da nota em que o bloco lamentou a ação dos EUA, e a Guiana reservou sua posição. Os líderes se reúnem em Paramaribo de 18 a 21 de fevereiro.",
+   "porque": "Blocos pequenos têm peso quando votam juntos na ONU e na OEA; a divisão sobre Cuba enfraquece essa vantagem. Trinidad e Tobago, aliás, acaba de entrar no Conselho de Segurança. A agenda de Simons inclui ainda Haiti, segurança alimentar e dinheiro para o clima. O Brasil tem interesse direto: faz fronteira com Suriname e Guiana, divide com eles a OTCA e também condenou o ataque a Cuba. Liga integração regional (5), sistema interamericano (14) e ONU (13.1).",
+   "fonte": "The Rio Times",
+   "url": "https://www.riotimesonline.com/suriname-leader-now-chairs-caribbean-bloc/",
+   "img": "https://www.riotimesonline.com/wp-content/uploads/2026/12/simons-speaker-unasur-2015-scaled.jpg",
+   "imgCredit": "Foto: The Rio Times",
+   "curso": false,
+   "ce": {
+    "s": "A CARICOM, criada pelo Tratado de Chaguaramas, de 1973, reúne como membros plenos apenas países de língua oficial inglesa.",
+    "ans": "E",
+    "exp": "Errado. O Suriname, de língua holandesa, entrou em 1995, e o Haiti, de línguas francesa e crioula, em 2002. O tratado de 1973 está certo; ele foi revisto em 2001 para criar o mercado e a economia únicos."
+   }
+  },
+  {
+   "id": "2027-01-02-5",
+   "materia": "Política Internacional",
+   "edital": "2; 14; 13.6",
+   "titulo": "Machado convoca atos por eleições na Venezuela em 23 de janeiro, enquanto Caracas confirma presença na posse de Lula",
+   "resumo": "Em mensagem de Ano-Novo, a líder opositora María Corina Machado chamou protestos para 23 de janeiro, dentro e fora do país, para exigir a data da eleição presidencial em 2027. A presidente interina, Delcy Rodríguez, no cargo desde que forças dos EUA capturaram Maduro, em janeiro de 2026, promete votação, mas sem calendário. Em paralelo, o embaixador venezuelano em Brasília confirmou que o país estará na posse de Lula, no dia 5; não disse se Delcy virá.",
+   "porque": "Um ano depois da captura, a Venezuela tem governo interino, diálogo apoiado pelos EUA e nenhuma data para votar. O dia escolhido tem peso histórico: em 23 de janeiro de 1958 caiu o ditador Marcos Pérez Jiménez. O Brasil não reconheceu a vitória declarada por Maduro em 2024, mas condenou a operação dos EUA, e agora reconstrói a relação: negocia tarifas sobre carros, energia e a dívida com o BNDES. É a combinação de não intervenção com pragmatismo na vizinhança. Liga PEB (2), sistema interamericano (14) e direitos humanos (13.6).",
+   "fonte": "Al Jazeera; The Rio Times",
+   "url": "https://www.aljazeera.com/news/2027/1/1/venezuelan-opposition-leader-machado-calls-for-protests-demanding-elections",
+   "img": "https://www.aljazeera.com/wp-content/uploads/2027/01/Screenshot-2027-01-01-at-1.02.54-PM-1798826604.png?resize=1920%2C1440",
+   "imgCredit": "Foto: Al Jazeera",
+   "curso": false,
+   "ce": {
+    "s": "A Doutrina Tobar defende negar reconhecimento a governos surgidos de ruptura da ordem constitucional, enquanto a Doutrina Estrada considera que o reconhecimento de governos é uma ingerência nos assuntos internos de outro Estado.",
+    "ans": "C",
+    "exp": "Certo. Carlos Tobar, equatoriano, formulou a sua em 1907; Genaro Estrada, chanceler mexicano, em 1930. Pela Estrada, o Estado apenas mantém ou retira seus diplomatas, sem julgar a legitimidade do governo."
+   }
+  }
+ ]
+}
